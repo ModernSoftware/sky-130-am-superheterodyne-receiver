@@ -1,0 +1,10 @@
+{
+  "screen": "vdd_high",
+  "profile": "reference",
+  "audio_peak_v": 0.05769292230842003,
+  "thd_2_to_5_percent": 35.07018894614087,
+  "detector_drive_range_v": [
+    0.01504581762618869,
+    1.722662543556828
+  ]
+}

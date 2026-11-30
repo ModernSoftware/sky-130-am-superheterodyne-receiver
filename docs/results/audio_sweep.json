@@ -1,0 +1,37 @@
+[
+  {
+    "frequency_hz": 500,
+    "audio_peak_v": 0.06150025875916162,
+    "thd_percent": 2.4825886798842567
+  },
+  {
+    "frequency_hz": 1000,
+    "audio_peak_v": 0.06082333567954409,
+    "thd_percent": 2.4357742100777013
+  },
+  {
+    "frequency_hz": 2000,
+    "audio_peak_v": 0.05820980264713736,
+    "thd_percent": 2.300102359895168
+  },
+  {
+    "frequency_hz": 3000,
+    "audio_peak_v": 0.053911272532123876,
+    "thd_percent": 2.139705085832847
+  },
+  {
+    "frequency_hz": 5000,
+    "audio_peak_v": 0.03855313375087474,
+    "thd_percent": 1.6205631869975978
+  },
+  {
+    "frequency_hz": 7000,
+    "audio_peak_v": 0.019868306889771696,
+    "thd_percent": 0.9329162652708766
+  },
+  {
+    "frequency_hz": 10000,
+    "audio_peak_v": 0.0064502125385859635,
+    "thd_percent": 0.35944550517290946
+  }
+]

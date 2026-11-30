@@ -1,0 +1,12 @@
+v {xschem version=3.4.4 file_version=1.2}
+G {}
+K {type=coupling
+format="@name @L1 @L2 @value"
+template="name=K1 L1=LA L2=LB value=0.98"}
+V {}
+S {}
+E {}
+L 4 -15 -8 -15 8 {}
+L 4 -8 -8 -8 8 {}
+T {@name  @L1 / @L2} 0 -15 0 0 0.22 0.22 {}
+T {k = @value} 0 5 0 0 0.22 0.22 {}

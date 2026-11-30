@@ -1,0 +1,16 @@
+{
+  "rf_dbc_vs_fit_max_error_db": 0.0002508916597250277,
+  "audio_peak_vs_fit_error_db": 2.2111487693596727e-06,
+  "native_fft_bins": 32769,
+  "bin_spacing_hz": 500.007629510719,
+  "pass": true,
+  "provenance": {
+    "sha256": "887a87c649059ab4ca6e5acfa9d333e14680b7696afb399389c434f498f3558f",
+    "simulator_elapsed_seconds": 7.398951207998834,
+    "ngspice": "ngspice-44.2 : Circuit level simulation program",
+    "models": {
+      "kind": "upstream_core_mos_only",
+      "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+    }
+  }
+}

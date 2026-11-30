@@ -1,0 +1,940 @@
+{
+  "ss": {
+    "ac": {
+      "peak_hz": 454233.3333332727,
+      "gain_peak_db": 15.470207990147344,
+      "gain_455k_db": 15.421311107276114,
+      "low_3db_hz": 449669.5076340364,
+      "high_3db_hz": 459768.1273195266,
+      "bandwidth_hz": 10098.619685490208,
+      "peaks_within_3db": 1,
+      "rejection_db_relative_455k": {
+        "-50000": 60.2876174436707,
+        "-20000": 34.513022004434816,
+        "-10000": 15.642990679670637,
+        "-9000": 12.924134911546318,
+        "-5000": 2.364103960153578,
+        "5000": 3.396296735977929,
+        "9000": 13.91494427304568,
+        "10000": 16.416759576781466,
+        "20000": 33.53739182607876,
+        "50000": 55.87781463832805
+      },
+      "bias_v": {
+        "xic1.rf_test": 0.9000000000000002,
+        "xic1.if_drive": 0.6526193241734292,
+        "xic1.if_return": 0.6616081734802612,
+        "xic1.if_out": 0.6616081734791948,
+        "xic1.xcore.boost1": 0.6686378113679154,
+        "xic1.xcore.det_in": 0.6686378113679325,
+        "xic1.xcore.xdet.env": 0.1145218358333078,
+        "xic1.xcore.xdet.lp": 0.1145218358333078,
+        "audio": 1.420212625516796
+      },
+      "supply_current_a": 5.91027788930755e-05,
+      "corner": "ss",
+      "provenance": {
+        "sha256": "df9a1d95e1d6ad14cffefa615ac727c46dd28fcffd99f7f1dc8cd852f0e24dc7",
+        "simulator_elapsed_seconds": 0.41769962000034866,
+        "ngspice": "ngspice-44.2 : Circuit level simulation program",
+        "models": {
+          "kind": "upstream_core_mos_only",
+          "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+        }
+      }
+    },
+    "audio": {
+      "audio_peak_v": 0.027904623718478638,
+      "audio_dc_v": 1.4610211435558342,
+      "thd_2_to_5_percent": 2.593051591702609,
+      "carrier_ripple_dbc": -42.01937052899651,
+      "detector_drive_range_v": [
+        0.3910940659945012,
+        0.9476814436462142
+      ]
+    },
+    "parameter_overrides": {},
+    "signal_overrides": {}
+  },
+  "ff": {
+    "ac": {
+      "peak_hz": 454399.9999999392,
+      "gain_peak_db": 21.609551702084154,
+      "gain_455k_db": 21.576557916978604,
+      "low_3db_hz": 449840.01993040706,
+      "high_3db_hz": 459808.3084221892,
+      "bandwidth_hz": 9968.28849178215,
+      "peaks_within_3db": 1,
+      "rejection_db_relative_455k": {
+        "-50000": 60.18878856520057,
+        "-20000": 34.483412425191396,
+        "-10000": 15.802049463291052,
+        "-9000": 13.134717923587688,
+        "-5000": 2.688081238714215,
+        "5000": 3.332170499173852,
+        "9000": 13.732549423711024,
+        "10000": 16.22792044231984,
+        "20000": 33.355412304922744,
+        "50000": 55.72097048474457
+      },
+      "bias_v": {
+        "xic1.rf_test": 0.9000000000000002,
+        "xic1.if_drive": 0.6567332876568345,
+        "xic1.if_return": 0.6685992488516489,
+        "xic1.if_out": 0.668599248850569,
+        "xic1.xcore.boost1": 0.6711537243051282,
+        "xic1.xcore.det_in": 0.6711537243051211,
+        "xic1.xcore.xdet.env": 0.143588721002387,
+        "xic1.xcore.xdet.lp": 0.1435887210023869,
+        "audio": 1.391372365950969
+      },
+      "supply_current_a": 8.5229262809376e-05,
+      "corner": "ff",
+      "provenance": {
+        "sha256": "61ede72cf57ac856da9c2ea5cd82cf29c8675a9a98f11a92f6c981f83f8200f5",
+        "simulator_elapsed_seconds": 0.32061582599999383,
+        "ngspice": "ngspice-44.2 : Circuit level simulation program",
+        "models": {
+          "kind": "upstream_core_mos_only",
+          "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+        }
+      }
+    },
+    "audio": {
+      "audio_peak_v": 0.06399498511172334,
+      "audio_dc_v": 1.5755474170585333,
+      "thd_2_to_5_percent": 26.00843310924895,
+      "carrier_ripple_dbc": -45.430427575517015,
+      "detector_drive_range_v": [
+        0.02155086818849239,
+        1.568012386867995
+      ]
+    },
+    "parameter_overrides": {},
+    "signal_overrides": {}
+  },
+  "sf": {
+    "ac": {
+      "peak_hz": 454299.9999999393,
+      "gain_peak_db": 18.269657145111896,
+      "gain_455k_db": 18.227847640151253,
+      "low_3db_hz": 449738.5448044806,
+      "high_3db_hz": 459784.8841203477,
+      "bandwidth_hz": 10046.339315867051,
+      "peaks_within_3db": 1,
+      "rejection_db_relative_455k": {
+        "-50000": 60.239208164308,
+        "-20000": 34.49177069858659,
+        "-10000": 15.698952359640428,
+        "-9000": 13.001931686933693,
+        "-5000": 2.4965158121986963,
+        "5000": 3.369793679045742,
+        "9000": 13.838277886737082,
+        "10000": 16.33699429819486,
+        "20000": 33.458157869032696,
+        "50000": 55.807476948558644
+      },
+      "bias_v": {
+        "xic1.rf_test": 0.9000000000000002,
+        "xic1.if_drive": 0.6190785690336043,
+        "xic1.if_return": 0.6300782193122176,
+        "xic1.if_out": 0.6300782193112013,
+        "xic1.xcore.boost1": 0.6321088686806604,
+        "xic1.xcore.det_in": 0.6321088686806865,
+        "xic1.xcore.xdet.env": 0.123863053513687,
+        "xic1.xcore.xdet.lp": 0.123863053513687,
+        "audio": 1.432078586475573
+      },
+      "supply_current_a": 6.562788785617621e-05,
+      "corner": "sf",
+      "provenance": {
+        "sha256": "06f2bc9b745455349c445b816f8b15f2d9a6875b647950ec12f9f37505e86e13",
+        "simulator_elapsed_seconds": 0.3173341329984396,
+        "ngspice": "ngspice-44.2 : Circuit level simulation program",
+        "models": {
+          "kind": "upstream_core_mos_only",
+          "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+        }
+      }
+    },
+    "audio": {
+      "audio_peak_v": 0.05280809362626881,
+      "audio_dc_v": 1.5234595773881194,
+      "thd_2_to_5_percent": 2.2455222019524066,
+      "carrier_ripple_dbc": -44.22377091378327,
+      "detector_drive_range_v": [
+        0.1313086912691706,
+        1.14846445783385
+      ]
+    },
+    "parameter_overrides": {},
+    "signal_overrides": {}
+  },
+  "fs": {
+    "ac": {
+      "peak_hz": 454299.9999999393,
+      "gain_peak_db": 19.243126885063365,
+      "gain_455k_db": 19.201944708542293,
+      "low_3db_hz": 449758.31010344095,
+      "high_3db_hz": 459786.45044275804,
+      "bandwidth_hz": 10028.140339317091,
+      "peaks_within_3db": 1,
+      "rejection_db_relative_455k": {
+        "-50000": 60.248751521847225,
+        "-20000": 34.50998284726147,
+        "-10000": 15.736291238501368,
+        "-9000": 13.043470132246394,
+        "-5000": 2.5316028207221883,
+        "5000": 3.366741837651748,
+        "9000": 13.827769093158219,
+        "10000": 16.326978270608308,
+        "20000": 33.45381826625524,
+        "50000": 55.80825045510527
+      },
+      "bias_v": {
+        "xic1.rf_test": 0.9000000000000002,
+        "xic1.if_drive": 0.6910618411426129,
+        "xic1.if_return": 0.7007597430880655,
+        "xic1.if_out": 0.7007597430869339,
+        "xic1.xcore.boost1": 0.7085441892719757,
+        "xic1.xcore.det_in": 0.708544189271979,
+        "xic1.xcore.xdet.env": 0.1341149128500326,
+        "xic1.xcore.xdet.lp": 0.1341149128500325,
+        "audio": 1.378168711967755
+      },
+      "supply_current_a": 7.55826011521955e-05,
+      "corner": "fs",
+      "provenance": {
+        "sha256": "adfaa4a8dd63a3d1d52f79d355b8e07a9f89d1780a25e7b8b3864950c70788e0",
+        "simulator_elapsed_seconds": 0.3235801339997124,
+        "ngspice": "ngspice-44.2 : Circuit level simulation program",
+        "models": {
+          "kind": "upstream_core_mos_only",
+          "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+        }
+      }
+    },
+    "audio": {
+      "audio_peak_v": 0.06816555934620747,
+      "audio_dc_v": 1.4980813633970804,
+      "thd_2_to_5_percent": 2.381056878502149,
+      "carrier_ripple_dbc": -44.36002116347713,
+      "detector_drive_range_v": [
+        0.1202365277192161,
+        1.320897208445956
+      ]
+    },
+    "parameter_overrides": {},
+    "signal_overrides": {}
+  },
+  "cold": {
+    "ac": {
+      "peak_hz": 454199.9999999393,
+      "gain_peak_db": 13.489966440212633,
+      "gain_455k_db": 13.436519992954027,
+      "low_3db_hz": 449629.62737283215,
+      "high_3db_hz": 459759.95836317027,
+      "bandwidth_hz": 10130.330990338116,
+      "peaks_within_3db": 1,
+      "rejection_db_relative_455k": {
+        "-50000": 60.31086610378049,
+        "-20000": 34.52188683681501,
+        "-10000": 15.6100072811922,
+        "-9000": 12.878959345580203,
+        "-5000": 2.2864732700235777,
+        "5000": 3.4082740540386585,
+        "9000": 13.95381123625071,
+        "10000": 16.457247138381277,
+        "20000": 33.57727604103367,
+        "50000": 55.91277855329738
+      },
+      "bias_v": {
+        "xic1.rf_test": 0.9000000000000002,
+        "xic1.if_drive": 0.6368547415502519,
+        "xic1.if_return": 0.6445515936585154,
+        "xic1.if_out": 0.6445515936574822,
+        "xic1.xcore.boost1": 0.6517718287554715,
+        "xic1.xcore.det_in": 0.6517718287554491,
+        "xic1.xcore.xdet.env": 0.0912911622959175,
+        "xic1.xcore.xdet.lp": 0.09129116229591748,
+        "audio": 1.419034407296325
+      },
+      "supply_current_a": 5.205019283086608e-05,
+      "corner": "tt",
+      "provenance": {
+        "sha256": "cad4682d62341f8b4c46ae4574e50a548a96d783d1c5759506cc5187fe703007",
+        "simulator_elapsed_seconds": 0.5507812050000211,
+        "ngspice": "ngspice-44.2 : Circuit level simulation program",
+        "models": {
+          "kind": "upstream_core_mos_only",
+          "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+        }
+      }
+    },
+    "audio": {
+      "audio_peak_v": 0.01856604390064105,
+      "audio_dc_v": 1.4447569545774315,
+      "thd_2_to_5_percent": 4.012187732583401,
+      "carrier_ripple_dbc": -41.17026940526677,
+      "detector_drive_range_v": [
+        0.4657078218839921,
+        0.8390371866789748
+      ]
+    },
+    "parameter_overrides": {
+      "TEMP_C": -20
+    },
+    "signal_overrides": {}
+  },
+  "hot": {
+    "ac": {
+      "peak_hz": 454433.3333332725,
+      "gain_peak_db": 21.91280216604294,
+      "gain_455k_db": 21.884218412153807,
+      "low_3db_hz": 449872.3997181809,
+      "high_3db_hz": 459816.13875309605,
+      "bandwidth_hz": 9943.739034915168,
+      "peaks_within_3db": 1,
+      "rejection_db_relative_455k": {
+        "-50000": 60.13645570843424,
+        "-20000": 34.43996091595771,
+        "-10000": 15.793780395620121,
+        "-9000": 13.13844582479162,
+        "-5000": 2.75246019329386,
+        "5000": 3.3214744709468143,
+        "9000": 13.690204732538527,
+        "10000": 16.181813707565404,
+        "20000": 33.299798931633,
+        "50000": 55.66448013594834
+      },
+      "bias_v": {
+        "xic1.rf_test": 0.9000000000000002,
+        "xic1.if_drive": 0.6794454985542587,
+        "xic1.if_return": 0.6918835406704026,
+        "xic1.if_out": 0.6918835406692807,
+        "xic1.xcore.boost1": 0.6945709213125895,
+        "xic1.xcore.det_in": 0.6945709213125739,
+        "xic1.xcore.xdet.env": 0.176136992074952,
+        "xic1.xcore.xdet.lp": 0.176136992074952,
+        "audio": 1.389197340170056
+      },
+      "supply_current_a": 9.924412938596346e-05,
+      "corner": "tt",
+      "provenance": {
+        "sha256": "694719cf34f6f06d5ed898aa000508608ea90b60ae5faf32716a92f2f04d0881",
+        "simulator_elapsed_seconds": 0.5076707159987564,
+        "ngspice": "ngspice-44.2 : Circuit level simulation program",
+        "models": {
+          "kind": "upstream_core_mos_only",
+          "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+        }
+      }
+    },
+    "audio": {
+      "audio_peak_v": 0.06422943549755913,
+      "audio_dc_v": 1.569507773646216,
+      "thd_2_to_5_percent": 23.060291848224526,
+      "carrier_ripple_dbc": -44.380415472205506,
+      "detector_drive_range_v": [
+        0.03380507722380321,
+        1.604163676869316
+      ]
+    },
+    "parameter_overrides": {
+      "TEMP_C": 85
+    },
+    "signal_overrides": {}
+  },
+  "vdd_low": {
+    "ac": {
+      "peak_hz": 454199.9999999393,
+      "gain_peak_db": 13.234088914284854,
+      "gain_455k_db": 13.181789098479666,
+      "low_3db_hz": 449628.6506582621,
+      "high_3db_hz": 459762.2712146855,
+      "bandwidth_hz": 10133.62055642344,
+      "peaks_within_3db": 1,
+      "rejection_db_relative_455k": {
+        "-50000": 60.306289624021915,
+        "-20000": 34.516976267065424,
+        "-10000": 15.604498283057506,
+        "-9000": 12.87350539779947,
+        "-5000": 2.286648948320611,
+        "5000": 3.4053820383290514,
+        "9000": 13.950717068369846,
+        "10000": 16.453983786726067,
+        "20000": 33.57330386860909,
+        "50000": 55.90851920423607
+      },
+      "bias_v": {
+        "xic1.rf_test": 0.8550000000000002,
+        "xic1.if_drive": 0.6142495887362713,
+        "xic1.if_return": 0.6226623518219301,
+        "xic1.if_out": 0.6226623518209209,
+        "xic1.xcore.boost1": 0.6288823907735122,
+        "xic1.xcore.det_in": 0.6288823907735119,
+        "xic1.xcore.xdet.env": 0.1028932202148331,
+        "xic1.xcore.xdet.lp": 0.1028932202148331,
+        "audio": 1.355863369600627
+      },
+      "supply_current_a": 5.13727772368545e-05,
+      "corner": "tt",
+      "provenance": {
+        "sha256": "8a80df41b6dc4ae9f4d1f38e06f9d6f4e5295d3a56f22d771ab0469301ec0592",
+        "simulator_elapsed_seconds": 0.31890684200152464,
+        "ngspice": "ngspice-44.2 : Circuit level simulation program",
+        "models": {
+          "kind": "upstream_core_mos_only",
+          "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+        }
+      }
+    },
+    "audio": {
+      "audio_peak_v": 0.01584085696636255,
+      "audio_dc_v": 1.3771239478065063,
+      "thd_2_to_5_percent": 4.8949534063246904,
+      "carrier_ripple_dbc": -40.31604903879205,
+      "detector_drive_range_v": [
+        0.4504895139980274,
+        0.8084089454625394
+      ]
+    },
+    "parameter_overrides": {
+      "VDDVAL": 1.71
+    },
+    "signal_overrides": {}
+  },
+  "vdd_high": {
+    "ac": {
+      "peak_hz": 454433.3333332725,
+      "gain_peak_db": 22.692357696022796,
+      "gain_455k_db": 22.663232215007998,
+      "low_3db_hz": 449887.0383751231,
+      "high_3db_hz": 459815.67870244524,
+      "bandwidth_hz": 9928.640327322122,
+      "peaks_within_3db": 1,
+      "rejection_db_relative_455k": {
+        "-50000": 60.1593215393428,
+        "-20000": 34.47073099049542,
+        "-10000": 15.837950178382666,
+        "-9000": 13.184419597508239,
+        "-5000": 2.77721464262979,
+        "5000": 3.3211396373191775,
+        "9000": 13.68811207373631,
+        "10000": 16.18106673656557,
+        "20000": 33.307533314525685,
+        "50000": 55.67823636939325
+      },
+      "bias_v": {
+        "xic1.rf_test": 0.9450000000000002,
+        "xic1.if_drive": 0.6957801460024484,
+        "xic1.if_return": 0.7081848651653386,
+        "xic1.if_out": 0.7081848651641991,
+        "xic1.xcore.boost1": 0.7117180088669102,
+        "xic1.xcore.det_in": 0.7117180088669184,
+        "xic1.xcore.xdet.env": 0.1563567573279356,
+        "xic1.xcore.xdet.lp": 0.1563567573279356,
+        "audio": 1.455031570526052
+      },
+      "supply_current_a": 9.770511310660313e-05,
+      "corner": "tt",
+      "provenance": {
+        "sha256": "953f048140d21f0eb2ada7225deb28bf55c2ccef89a87134516f5276adb429a1",
+        "simulator_elapsed_seconds": 0.42644597300022724,
+        "ngspice": "ngspice-44.2 : Circuit level simulation program",
+        "models": {
+          "kind": "upstream_core_mos_only",
+          "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+        }
+      }
+    },
+    "audio": {
+      "audio_peak_v": 0.057826904794185834,
+      "audio_dc_v": 1.6676949580765472,
+      "thd_2_to_5_percent": 35.0420601109292,
+      "carrier_ripple_dbc": -45.018368313864336,
+      "detector_drive_range_v": [
+        0.01505021037766707,
+        1.722794742855676
+      ]
+    },
+    "parameter_overrides": {
+      "VDDVAL": 1.89
+    },
+    "signal_overrides": {}
+  },
+  "ss_hot_low": {
+    "ac": {
+      "peak_hz": 454266.666666606,
+      "gain_peak_db": 15.696210588561005,
+      "gain_455k_db": 15.649686047784432,
+      "low_3db_hz": 449680.2307993559,
+      "high_3db_hz": 459773.1845927475,
+      "bandwidth_hz": 10092.953793391585,
+      "peaks_within_3db": 1,
+      "rejection_db_relative_455k": {
+        "-50000": 60.26859248221116,
+        "-20000": 34.49766829567487,
+        "-10000": 15.640555622776592,
+        "-9000": 12.926008922695909,
+        "-5000": 2.387077212171432,
+        "5000": 3.389007046539188,
+        "9000": 13.896928223988366,
+        "10000": 16.397628666083527,
+        "20000": 33.51584283749046,
+        "50000": 55.85652131998458
+      },
+      "bias_v": {
+        "xic1.rf_test": 0.8550000000000002,
+        "xic1.if_drive": 0.6362541167853806,
+        "xic1.if_return": 0.645211338126389,
+        "xic1.if_out": 0.6452113381253497,
+        "xic1.xcore.boost1": 0.6518172797975836,
+        "xic1.xcore.det_in": 0.6518172797975821,
+        "xic1.xcore.xdet.env": 0.13413019895071,
+        "xic1.xcore.xdet.lp": 0.13413019895071,
+        "audio": 1.352482045496999
+      },
+      "supply_current_a": 6.149157719681397e-05,
+      "corner": "ss",
+      "provenance": {
+        "sha256": "ecbf207f21b827a35d953926bb7157a6623a1d799ba39628ef5be8151f0c8ac0",
+        "simulator_elapsed_seconds": 0.4201637509995635,
+        "ngspice": "ngspice-44.2 : Circuit level simulation program",
+        "models": {
+          "kind": "upstream_core_mos_only",
+          "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+        }
+      }
+    },
+    "audio": {
+      "audio_peak_v": 0.027277631451002305,
+      "audio_dc_v": 1.3917975657455373,
+      "thd_2_to_5_percent": 2.7939861092418665,
+      "carrier_ripple_dbc": -41.586931679576715,
+      "detector_drive_range_v": [
+        0.3576675213368965,
+        0.9477221178297857
+      ]
+    },
+    "parameter_overrides": {
+      "TEMP_C": 85,
+      "VDDVAL": 1.71
+    },
+    "signal_overrides": {}
+  },
+  "ff_cold_high": {
+    "ac": {
+      "peak_hz": 454399.9999999392,
+      "gain_peak_db": 22.802934298568882,
+      "gain_455k_db": 22.771753458777486,
+      "low_3db_hz": 449877.12231556105,
+      "high_3db_hz": 459813.58560866036,
+      "bandwidth_hz": 9936.46329309931,
+      "peaks_within_3db": 1,
+      "rejection_db_relative_455k": {
+        "-50000": 60.18405613744896,
+        "-20000": 34.4946414124688,
+        "-10000": 15.85254015186429,
+        "-9000": 13.194854140725278,
+        "-5000": 2.756320165612724,
+        "5000": 3.322977403716834,
+        "9000": 13.7013788513723,
+        "10000": 16.1962094421951,
+        "20000": 33.32887296976524,
+        "50000": 55.70170636992394
+      },
+      "bias_v": {
+        "xic1.rf_test": 0.9450000000000002,
+        "xic1.if_drive": 0.6799447335463354,
+        "xic1.if_return": 0.6909917203709258,
+        "xic1.if_out": 0.6909917203698086,
+        "xic1.xcore.boost1": 0.6948861305041873,
+        "xic1.xcore.det_in": 0.6948861305041936,
+        "xic1.xcore.xdet.env": 0.1325648423926082,
+        "xic1.xcore.xdet.lp": 0.1325648423926082,
+        "audio": 1.453037021076371
+      },
+      "supply_current_a": 8.817290610835478e-05,
+      "corner": "ff",
+      "provenance": {
+        "sha256": "1a47220713b67d50a5c1ed150d60f53477e1d2571f07c83cb85d1cc8da37f20b",
+        "simulator_elapsed_seconds": 0.41636966800069786,
+        "ngspice": "ngspice-44.2 : Circuit level simulation program",
+        "models": {
+          "kind": "upstream_core_mos_only",
+          "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+        }
+      }
+    },
+    "audio": {
+      "audio_peak_v": 0.049500009834201115,
+      "audio_dc_v": 1.6776462628817719,
+      "thd_2_to_5_percent": 45.45041116538261,
+      "carrier_ripple_dbc": -45.287258407755274,
+      "detector_drive_range_v": [
+        0.006646188435524836,
+        1.73157547914214
+      ]
+    },
+    "parameter_overrides": {
+      "TEMP_C": -20,
+      "VDDVAL": 1.89
+    },
+    "signal_overrides": {}
+  },
+  "input_20u": {
+    "ac": {
+      "peak_hz": 454299.9999999393,
+      "gain_peak_db": 18.80757921180104,
+      "gain_455k_db": 18.766083625798565,
+      "low_3db_hz": 449747.7077959241,
+      "high_3db_hz": 459786.48556857836,
+      "bandwidth_hz": 10038.777772654255,
+      "peaks_within_3db": 1,
+      "rejection_db_relative_455k": {
+        "-50000": 60.24674435566009,
+        "-20000": 34.50408642462446,
+        "-10000": 15.720534150681244,
+        "-9000": 13.025222054003134,
+        "-5000": 2.5124417142125957,
+        "5000": 3.366799176547241,
+        "9000": 13.832904525874682,
+        "10000": 16.33215445437107,
+        "20000": 33.45733090271467,
+        "50000": 55.80983847744028
+      },
+      "bias_v": {
+        "xic1.rf_test": 0.9000000000000002,
+        "xic1.if_drive": 0.6548470075805994,
+        "xic1.if_return": 0.665214541101353,
+        "xic1.if_out": 0.6652145411002977,
+        "xic1.xcore.boost1": 0.6700869607782778,
+        "xic1.xcore.det_in": 0.6700869607782897,
+        "xic1.xcore.xdet.env": 0.1288857053706949,
+        "xic1.xcore.xdet.lp": 0.1288857053706949,
+        "audio": 1.405428355828669
+      },
+      "supply_current_a": 7.057929824143164e-05,
+      "corner": "tt",
+      "provenance": {
+        "sha256": "2078a52d63be041de2c5483ef76b021c461a4dfbc188aaf35108b673ce46dd2f",
+        "simulator_elapsed_seconds": 0.3164899389994389,
+        "ngspice": "ngspice-44.2 : Circuit level simulation program",
+        "models": {
+          "kind": "upstream_core_mos_only",
+          "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+        }
+      }
+    },
+    "audio": {
+      "audio_peak_v": 0.00860743941067165,
+      "audio_dc_v": 1.416148419692244,
+      "thd_2_to_5_percent": 7.655825380406041,
+      "carrier_ripple_dbc": -35.97716906140993,
+      "detector_drive_range_v": [
+        0.555992240537929,
+        0.7845329061954764
+      ]
+    },
+    "parameter_overrides": {},
+    "signal_overrides": {
+      "A_WANTED": 2e-05
+    }
+  },
+  "input_50u": {
+    "ac": {
+      "peak_hz": 454299.9999999393,
+      "gain_peak_db": 18.80757921180104,
+      "gain_455k_db": 18.766083625798565,
+      "low_3db_hz": 449747.7077959241,
+      "high_3db_hz": 459786.48556857836,
+      "bandwidth_hz": 10038.777772654255,
+      "peaks_within_3db": 1,
+      "rejection_db_relative_455k": {
+        "-50000": 60.24674435566009,
+        "-20000": 34.50408642462446,
+        "-10000": 15.720534150681244,
+        "-9000": 13.025222054003134,
+        "-5000": 2.5124417142125957,
+        "5000": 3.366799176547241,
+        "9000": 13.832904525874682,
+        "10000": 16.33215445437107,
+        "20000": 33.45733090271467,
+        "50000": 55.80983847744028
+      },
+      "bias_v": {
+        "xic1.rf_test": 0.9000000000000002,
+        "xic1.if_drive": 0.6548470075805994,
+        "xic1.if_return": 0.665214541101353,
+        "xic1.if_out": 0.6652145411002977,
+        "xic1.xcore.boost1": 0.6700869607782778,
+        "xic1.xcore.det_in": 0.6700869607782897,
+        "xic1.xcore.xdet.env": 0.1288857053706949,
+        "xic1.xcore.xdet.lp": 0.1288857053706949,
+        "audio": 1.405428355828669
+      },
+      "supply_current_a": 7.057929824143164e-05,
+      "corner": "tt",
+      "provenance": {
+        "sha256": "502b0422cab738e2a93e328cad188e89069f2e571c3b1b59c6a3aa70c46e2da7",
+        "simulator_elapsed_seconds": 0.5717379199995776,
+        "ngspice": "ngspice-44.2 : Circuit level simulation program",
+        "models": {
+          "kind": "upstream_core_mos_only",
+          "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+        }
+      }
+    },
+    "audio": {
+      "audio_peak_v": 0.030180787664003287,
+      "audio_dc_v": 1.449936337010097,
+      "thd_2_to_5_percent": 2.385858756743137,
+      "carrier_ripple_dbc": -41.58521462481089,
+      "detector_drive_range_v": [
+        0.3854464310734542,
+        0.956054951175787
+      ]
+    },
+    "parameter_overrides": {},
+    "signal_overrides": {
+      "A_WANTED": 5e-05
+    }
+  },
+  "input_200u": {
+    "ac": {
+      "peak_hz": 454299.9999999393,
+      "gain_peak_db": 18.80757921180104,
+      "gain_455k_db": 18.766083625798565,
+      "low_3db_hz": 449747.7077959241,
+      "high_3db_hz": 459786.48556857836,
+      "bandwidth_hz": 10038.777772654255,
+      "peaks_within_3db": 1,
+      "rejection_db_relative_455k": {
+        "-50000": 60.24674435566009,
+        "-20000": 34.50408642462446,
+        "-10000": 15.720534150681244,
+        "-9000": 13.025222054003134,
+        "-5000": 2.5124417142125957,
+        "5000": 3.366799176547241,
+        "9000": 13.832904525874682,
+        "10000": 16.33215445437107,
+        "20000": 33.45733090271467,
+        "50000": 55.80983847744028
+      },
+      "bias_v": {
+        "xic1.rf_test": 0.9000000000000002,
+        "xic1.if_drive": 0.6548470075805994,
+        "xic1.if_return": 0.665214541101353,
+        "xic1.if_out": 0.6652145411002977,
+        "xic1.xcore.boost1": 0.6700869607782778,
+        "xic1.xcore.det_in": 0.6700869607782897,
+        "xic1.xcore.xdet.env": 0.1288857053706949,
+        "xic1.xcore.xdet.lp": 0.1288857053706949,
+        "audio": 1.405428355828669
+      },
+      "supply_current_a": 7.057929824143164e-05,
+      "corner": "tt",
+      "provenance": {
+        "sha256": "ebd65531833fbd43d4d0c09cbf5188427fb74e59c106e39549aa065d968a994e",
+        "simulator_elapsed_seconds": 0.42470923000109906,
+        "ngspice": "ngspice-44.2 : Circuit level simulation program",
+        "models": {
+          "kind": "upstream_core_mos_only",
+          "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+        }
+      }
+    },
+    "audio": {
+      "audio_peak_v": 0.05463340811166719,
+      "audio_dc_v": 1.588465453706764,
+      "thd_2_to_5_percent": 33.42247819143097,
+      "carrier_ripple_dbc": -46.08752813747125,
+      "detector_drive_range_v": [
+        0.009757960668390075,
+        1.631660362451873
+      ]
+    },
+    "parameter_overrides": {},
+    "signal_overrides": {
+      "A_WANTED": 0.0002
+    }
+  },
+  "audio_load_10k": {
+    "ac": {
+      "peak_hz": 454299.9999999393,
+      "gain_peak_db": 18.807579209607812,
+      "gain_455k_db": 18.76608362330562,
+      "low_3db_hz": 449747.70779476827,
+      "high_3db_hz": 459786.48556863563,
+      "bandwidth_hz": 10038.777773867361,
+      "peaks_within_3db": 1,
+      "rejection_db_relative_455k": {
+        "-50000": 60.246744352934755,
+        "-20000": 34.50408642170267,
+        "-10000": 15.720534147703395,
+        "-9000": 13.025222051054453,
+        "-5000": 2.512441711772585,
+        "5000": 3.3667991760962828,
+        "9000": 13.832904524698975,
+        "10000": 16.33215445307291,
+        "20000": 33.45733090080131,
+        "50000": 55.809838475149405
+      },
+      "bias_v": {
+        "xic1.rf_test": 0.9000000000000002,
+        "xic1.if_drive": 0.6548470075805994,
+        "xic1.if_return": 0.665214541101353,
+        "xic1.if_out": 0.6652145411002977,
+        "xic1.xcore.boost1": 0.6700869607782778,
+        "xic1.xcore.det_in": 0.6700869607782897,
+        "xic1.xcore.xdet.env": 0.1288857053706949,
+        "xic1.xcore.xdet.lp": 0.1288857053706949,
+        "audio": 0.8780477382089437
+      },
+      "supply_current_a": 0.0001196298359435316,
+      "corner": "tt",
+      "provenance": {
+        "sha256": "61bc809ef94b00de21ec143b374e4b6084240d5b54ca67f121593eb853bf3226",
+        "simulator_elapsed_seconds": 0.36773353399985353,
+        "ngspice": "ngspice-44.2 : Circuit level simulation program",
+        "models": {
+          "kind": "upstream_core_mos_only",
+          "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+        }
+      }
+    },
+    "audio": {
+      "audio_peak_v": 3.566486223052299e-08,
+      "audio_dc_v": 0.8780487644121611,
+      "thd_2_to_5_percent": 69.22168481819232,
+      "carrier_ripple_dbc": -3.8599497273467502,
+      "detector_drive_range_v": [
+        0.122139027849034,
+        1.238829681170426
+      ]
+    },
+    "parameter_overrides": {
+      "AUDIOLOAD": 10000
+    },
+    "signal_overrides": {}
+  },
+  "low_Q": {
+    "ac": {
+      "peak_hz": 454499.9999999392,
+      "gain_peak_db": 16.355448533995716,
+      "gain_455k_db": 16.33164847554796,
+      "low_3db_hz": 449855.7516352411,
+      "high_3db_hz": 459666.96261855157,
+      "bandwidth_hz": 9811.210983310477,
+      "peaks_within_3db": 1,
+      "rejection_db_relative_455k": {
+        "-50000": 57.83162073681642,
+        "-20000": 32.263953324072894,
+        "-10000": 14.24381305485933,
+        "-9000": 11.80479488214252,
+        "-5000": 2.7564802596049063,
+        "5000": 3.5249908685333224,
+        "9000": 12.498168709973713,
+        "10000": 14.772304217987633,
+        "20000": 31.216163370034238,
+        "50000": 53.40153694706461
+      },
+      "bias_v": {
+        "xic1.rf_test": 0.9000000000000002,
+        "xic1.if_drive": 0.6548470075805994,
+        "xic1.if_return": 0.665214541101353,
+        "xic1.if_out": 0.6652145411002977,
+        "xic1.xcore.boost1": 0.6700869607782778,
+        "xic1.xcore.det_in": 0.6700869607782897,
+        "xic1.xcore.xdet.env": 0.1288857053706949,
+        "xic1.xcore.xdet.lp": 0.1288857053706949,
+        "audio": 1.405428355828669
+      },
+      "supply_current_a": 7.057929824143164e-05,
+      "corner": "tt",
+      "provenance": {
+        "sha256": "b07a73367e7bb5ae475eb1bbaf2e10dd3f32ab0412a2d8833a12be0cfa4633fe",
+        "simulator_elapsed_seconds": 0.3208001820003119,
+        "ngspice": "ngspice-44.2 : Circuit level simulation program",
+        "models": {
+          "kind": "upstream_core_mos_only",
+          "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+        }
+      }
+    },
+    "audio": {
+      "audio_peak_v": 0.04725642626096631,
+      "audio_dc_v": 1.482046021716424,
+      "thd_2_to_5_percent": 0.5841126518168246,
+      "carrier_ripple_dbc": -43.305672061821745,
+      "detector_drive_range_v": [
+        0.2415726181608306,
+        1.101680403824886
+      ]
+    },
+    "parameter_overrides": {
+      "Q_SCALE": 0.8
+    },
+    "signal_overrides": {}
+  },
+  "high_Q": {
+    "ac": {
+      "peak_hz": 454133.3333332727,
+      "gain_peak_db": 20.495621189131803,
+      "gain_455k_db": 20.430572992188065,
+      "low_3db_hz": 449613.57480218157,
+      "high_3db_hz": 459942.270369109,
+      "bandwidth_hz": 10328.695566927432,
+      "peaks_within_3db": 1,
+      "rejection_db_relative_455k": {
+        "-50000": 61.90099261209957,
+        "-20000": 36.0575702314947,
+        "-10000": 16.798360794716217,
+        "-9000": 13.924264974886052,
+        "-5000": 2.163367861715148,
+        "5000": 3.0685336526595606,
+        "9000": 14.816379610650651,
+        "10000": 17.468832212329314,
+        "20000": 35.01234834353529,
+        "50000": 57.46018527417533
+      },
+      "bias_v": {
+        "xic1.rf_test": 0.9000000000000002,
+        "xic1.if_drive": 0.6548470075805994,
+        "xic1.if_return": 0.665214541101353,
+        "xic1.if_out": 0.6652145411002977,
+        "xic1.xcore.boost1": 0.6700869607782778,
+        "xic1.xcore.det_in": 0.6700869607782897,
+        "xic1.xcore.xdet.env": 0.1288857053706949,
+        "xic1.xcore.xdet.lp": 0.1288857053706949,
+        "audio": 1.405428355828669
+      },
+      "supply_current_a": 7.057929824143164e-05,
+      "corner": "tt",
+      "provenance": {
+        "sha256": "40ce5de0c1846adc1f42d0b6b6aa30b75eeb14df70938d5983a9cb89beb8c69a",
+        "simulator_elapsed_seconds": 0.3663587089995417,
+        "ngspice": "ngspice-44.2 : Circuit level simulation program",
+        "models": {
+          "kind": "upstream_core_mos_only",
+          "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+        }
+      }
+    },
+    "audio": {
+      "audio_peak_v": 0.06781131010051848,
+      "audio_dc_v": 1.5348695702331254,
+      "thd_2_to_5_percent": 6.788580597226305,
+      "carrier_ripple_dbc": -44.9787424241963,
+      "detector_drive_range_v": [
+        0.06722660882246334,
+        1.344937353312318
+      ]
+    },
+    "parameter_overrides": {
+      "Q_SCALE": 1.2
+    },
+    "signal_overrides": {}
+  }
+}

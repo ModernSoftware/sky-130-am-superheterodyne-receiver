@@ -1,0 +1,152 @@
+** sch_path: pin3_ac_tb.sch
+**.subckt pin3_ac_tb
+CIN c0 source {CINT} m=1
+XGAIN1 c0 c1 vdd 0 cmos_gain_cell
+RFB1 c0 c1 {RFEED} m=1
+XP1 p1 c1 0 tt_analog_path
+CB1 tap1 p1 {CBLOCK} m=1
+XTA1 tankA1 tap1 0 open104_1 0 xicon_42if104
+CC1 tankB1 tankA1 {CCOUP} m=1
+XTB1 tankB1 free106_1 0 link_out 0 xicon_42if106
+CLINK p2 link_out {CBLOCK} m=1
+XP2 p2 c2 0 tt_analog_path
+CTA1 tankA1 0 {CTA1} m=1
+CSA1 tankA1 0 {CSTRAY} m=1
+RDA1 tankA1 0 {RDAMP} m=1
+CTB1 tankB1 0 {CTB1} m=1
+CSB1 tankB1 0 {CSTRAY} m=1
+RDB1 tankB1 0 {RDAMP} m=1
+XGAIN2 c2 if_out vdd 0 pin_gain_cell
+RFB2 c2 if_out {RFEED} m=1
+RPROBE if_out 0 {RPROBE} m=1
+CPROBE if_out 0 {CPROBE} m=1
+XP3 p3 if_out 0 tt_analog_path
+CB3 loadtank p3 {CBLOCK} m=1
+XTL loadtank freetap3 0 freeout3 0 xicon_42if104
+CTL loadtank 0 {CTL} m=1
+CSL loadtank 0 {CSTRAY} m=1
+RDL loadtank 0 {RDL} m=1
+RSRC src source {RSOURCE} m=1
+VSUPPLY vdd 0 {VDDVAL}
+VIN src 0 DC 0 AC 1
+**** begin user architecture code
+
+.include pin3_params.inc
+.include pin_models.inc
+.temp {TEMP_C}
+
+
+.control
+set wr_vecnames
+set wr_singlescale
+set numdgt=15
+op
+ac lin 6001 350k 550k
+write pin3_ac_tb.raw v(src) v(if_out)
+plot db(v(if_out))
+.endc
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  cmos_gain_cell.sym # of pins=4
+** sym_path: cmos_gain_cell.sym
+** sch_path: cmos_gain_cell.sch
+.subckt cmos_gain_cell IN OUT VDD VGND
+*.ipin IN
+*.opin OUT
+*.iopin VDD
+*.iopin VGND
+XMP OUT IN VDD VDD sky130_fd_pr__pfet_01v8 w={WP} l={LMOS} ad={WP*0.29} as={WP*0.29} pd={2*(WP+0.29)}
++ ps={2*(WP+0.29)} nf=1 m=1
+XMN OUT IN VGND VGND sky130_fd_pr__nfet_01v8 w={WN} l={LMOS} ad={WN*0.29} as={WN*0.29} pd={2*(WN+0.29)}
++ ps={2*(WN+0.29)} nf=1 m=1
+.ends
+
+
+* expanding   symbol:  tt_analog_path.sym # of pins=3
+** sym_path: tt_analog_path.sym
+** sch_path: tt_analog_path.sch
+.subckt tt_analog_path PAD CORE VGND
+*.iopin PAD
+*.iopin CORE
+*.iopin VGND
+RPATH CORE PAD {RPAD} m=1
+CP PAD VGND {CPAD/2} m=1
+CC CORE VGND {CPAD/2} m=1
+.ends
+
+
+* expanding   symbol:  xicon_42if104.sym # of pins=5
+** sym_path: xicon_42if104.sym
+** sch_path: xicon_42if104.sch
+.subckt xicon_42if104 P1 P2 P3 S4 S6
+*.iopin P1
+*.iopin P2
+*.iopin P3
+*.iopin S4
+*.iopin S6
+RA P1 net1 {RFULL*82/156} m=1
+LA net1 P2 {LBASE*6724} m=1
+RB P2 net2 {RFULL*74/156} m=1
+LB net2 P3 {LBASE*5476} m=1
+RS S4 net3 {RFULL*(7/156)^2*RS_SCALE} m=1
+LS net3 S6 {LBASE*49} m=1
+CPS P1 S4 {CPS} m=1
+KAB LA LB {KP}
+KAS LA LS {KS}
+KBS LB LS {KS}
+**** begin user architecture code
+
+.param LBASE={L104/(12200+2*KP*6068)}
+.param RFULL={(2*3.141592653589793*F0*L104/(Q104*Q_SCALE))}
+
+**** end user architecture code
+.ends
+
+
+* expanding   symbol:  xicon_42if106.sym # of pins=5
+** sym_path: xicon_42if106.sym
+** sch_path: xicon_42if106.sch
+.subckt xicon_42if106 P1 P2 P3 S4 S6
+*.iopin P1
+*.iopin P2
+*.iopin P3
+*.iopin S4
+*.iopin S6
+RA P1 net1 {RFULL*103/153} m=1
+LA net1 P2 {LBASE*10609} m=1
+RB P2 net2 {RFULL*50/153} m=1
+LB net2 P3 {LBASE*2500} m=1
+RS S4 net3 {RFULL*(27/153)^2*RS_SCALE} m=1
+LS net3 S6 {LBASE*729} m=1
+CPS P1 S4 {CPS} m=1
+KAB LA LB {KP}
+KAS LA LS {KS}
+KBS LB LS {KS}
+**** begin user architecture code
+
+.param LBASE={L106/(13109+2*KP*5150)}
+.param RFULL={(2*3.141592653589793*F0*L106/(Q106*Q_SCALE))}
+
+**** end user architecture code
+.ends
+
+
+* expanding   symbol:  pin_gain_cell.sym # of pins=4
+** sym_path: pin_gain_cell.sym
+** sch_path: pin_gain_cell.sch
+.subckt pin_gain_cell IN OUT VDD VGND
+*.ipin IN
+*.opin OUT
+*.iopin VDD
+*.iopin VGND
+RP VDD net1 {RDEG} m=1
+RN net2 VGND {RDEG} m=1
+XMP OUT IN net1 VDD sky130_fd_pr__pfet_01v8 w={WDP} l={LD} ad={WDP*0.29} as={WDP*0.29} pd={2*(WDP+0.29)}
++ ps={2*(WDP+0.29)} nf=1 m=1
+XMN OUT IN net2 VGND sky130_fd_pr__nfet_01v8 w={WDN} l={LD} ad={WDN*0.29} as={WDN*0.29} pd={2*(WDN+0.29)}
++ ps={2*(WDN+0.29)} nf=1 m=1
+.ends
+
+.end

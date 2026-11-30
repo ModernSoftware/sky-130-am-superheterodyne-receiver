@@ -1,0 +1,14 @@
+{
+  "A_LOW": 0,
+  "M_LOW": 0.5,
+  "FC_LOW": 435000.0,
+  "FM_LOW": 2500,
+  "A_WANTED": 0.0001,
+  "M_WANTED": 0.5,
+  "FC_WANTED": 455000.0,
+  "FM_WANTED": 1000,
+  "A_HIGH": 0,
+  "M_HIGH": 0.5,
+  "FC_HIGH": 475000.0,
+  "FM_HIGH": 3500
+}
