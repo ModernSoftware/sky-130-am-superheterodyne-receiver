@@ -1,0 +1,17 @@
+v {xschem version=3.4.4 file_version=1.2}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+template="name=X1"}
+V {}
+S {}
+E {}
+B 4 -35 -20 35 20 {fill=false}
+L 4 -60 0 -35 0 {}
+L 4 35 0 60 0 {}
+L 4 0 20 0 60 {}
+B 5 -62.5 -2.5 -57.5 2.5 {name=PAD dir=inout}
+B 5 57.5 -2.5 62.5 2.5 {name=CORE dir=inout}
+B 5 -2.5 57.5 2.5 62.5 {name=VGND dir=inout}
+T {@name} -35 -45 0 0 0.22 0.22 {}
+T {R / C} -25 -10 0 0 0.22 0.22 {}

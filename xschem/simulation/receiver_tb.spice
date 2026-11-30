@@ -1,0 +1,227 @@
+** sch_path: receiver_tb.sch
+**.subckt receiver_tb
+XIC1 rf_test 0 audio net2 net4 net6 net1 0 receiver_chip
+VSUPPLY net1 0 {VDDVAL}
+BSTIM src 0 V =
++ VDDVAL/2+amwave(A_LOW,M_LOW,FC_LOW,FM_LOW,time)+amwave(A_WANTED,M_WANTED,FC_WANTED,FM_WANTED,time)+amwave(A_HIGH,M_HIGH,FC_HIGH,FM_HIGH,time)
+RSRC rf_test src {RSOURCE} m=1
+RLOAD audio 0 {AUDIOLOAD} m=1
+CB1 net2 net3 {CBLOCK} m=1
+CLINK net4 net5 {CBLOCK} m=1
+CB3 net6 tank_load {CBLOCK} m=1
+XT1 tank_a net3 0 net7 0 can_42if104
+XT2 tank_b net8 0 net5 0 can_42if106
+XT3 tank_load net9 0 net10 0 can_42if104
+CC1 tank_b tank_a {CCOUP} m=1
+CTA tank_a 0 {CTA1} m=1
+CSA tank_a 0 {CSTRAY} m=1
+RDA tank_a 0 {RDAMP} m=1
+CTB tank_b 0 {CTB1} m=1
+CSB tank_b 0 {CSTRAY} m=1
+RDB tank_b 0 {RDAMP} m=1
+CTL tank_load 0 {CTL} m=1
+CSL tank_load 0 {CSTRAY} m=1
+RDL tank_load 0 {RDL} m=1
+* noconn #net7
+* noconn #net8
+* noconn #net9
+* noconn #net10
+**** begin user architecture code
+
+.include receiver_params.inc
+.include receiver_signals.inc
+.include receiver_models.inc
+.temp {TEMP_C}
+
+
+.include receiver_control.inc
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  receiver_chip.sym # of pins=8
+** sym_path: receiver_chip.sym
+** sch_path: receiver_chip.sch
+.subckt receiver_chip io_a0 io_a1 io_a2 io_a3 io_a4 io_a5 VDD VGND
+*.iopin io_a0
+*.iopin io_a1
+*.iopin io_a2
+*.iopin io_a3
+*.iopin io_a4
+*.iopin io_a5
+*.iopin VDD
+*.iopin VGND
+XCORE rf_test lo_reserved audio_core if_drive if_return if_out VDD VGND receiver_core
+XP0 io_a0 rf_test VGND tt_analog_path
+XP1 io_a1 lo_reserved VGND tt_analog_path
+XP2 io_a2 audio_core VGND tt_analog_path
+XP3 io_a3 if_drive VGND tt_analog_path
+XP4 io_a4 if_return VGND tt_analog_path
+XP5 io_a5 if_out VGND tt_analog_path
+.ends
+
+
+* expanding   symbol:  can_42if104.sym # of pins=5
+** sym_path: can_42if104.sym
+** sch_path: can_42if104.sch
+.subckt can_42if104 P1 P2 P3 S4 S6
+*.iopin P1
+*.iopin P2
+*.iopin P3
+*.iopin S4
+*.iopin S6
+RA P1 net1 {RFULL*82/156} m=1
+LA net1 P2 {LBASE*6724} m=1
+RB P2 net2 {RFULL*74/156} m=1
+LB net2 P3 {LBASE*5476} m=1
+RS S4 net3 {RFULL*(7/156)^2*RS_SCALE} m=1
+LS net3 S6 {LBASE*49} m=1
+CPS P1 S4 {CPS} m=1
+KAB LA LB {KP}
+KAS LA LS {KS}
+KBS LB LS {KS}
+**** begin user architecture code
+
+.param LBASE={L104/(12200+2*KP*6068)}
+.param RFULL={(2*3.141592653589793*F0*L104/(Q104*Q_SCALE))}
+
+**** end user architecture code
+.ends
+
+
+* expanding   symbol:  can_42if106.sym # of pins=5
+** sym_path: can_42if106.sym
+** sch_path: can_42if106.sch
+.subckt can_42if106 P1 P2 P3 S4 S6
+*.iopin P1
+*.iopin P2
+*.iopin P3
+*.iopin S4
+*.iopin S6
+RA P1 net1 {RFULL*103/153} m=1
+LA net1 P2 {LBASE*10609} m=1
+RB P2 net2 {RFULL*50/153} m=1
+LB net2 P3 {LBASE*2500} m=1
+RS S4 net3 {RFULL*(27/153)^2*RS_SCALE} m=1
+LS net3 S6 {LBASE*729} m=1
+CPS P1 S4 {CPS} m=1
+KAB LA LB {KP}
+KAS LA LS {KS}
+KBS LB LS {KS}
+**** begin user architecture code
+
+.param LBASE={L106/(13109+2*KP*5150)}
+.param RFULL={(2*3.141592653589793*F0*L106/(Q106*Q_SCALE))}
+
+**** end user architecture code
+.ends
+
+
+* expanding   symbol:  receiver_core.sym # of pins=8
+** sym_path: receiver_core.sym
+** sch_path: receiver_core.sch
+.subckt receiver_core RF_TEST LO_RESERVED AUDIO IF_DRIVE IF_RETURN IF_OUT VDD VGND
+*.ipin RF_TEST
+*.opin IF_DRIVE
+*.iopin LO_RESERVED
+*.iopin VDD
+*.iopin VGND
+*.ipin IF_RETURN
+*.iopin IF_OUT
+*.opin AUDIO
+CIN net1 RF_TEST {CINT} m=1
+XGAIN1 net1 IF_DRIVE VDD VGND cmos_gain_cell
+RFB1 IF_DRIVE net1 {RFEED} m=1
+* noconn LO_RESERVED
+XGAIN2 IF_RETURN IF_OUT VDD VGND pin_gain_cell
+RFB2 IF_OUT IF_RETURN {RFEED} m=1
+CIF net2 IF_OUT {CI} m=1
+XBOOST1 net2 boost1 VDD VGND if_booster
+RBOOST1 boost1 net2 {RG} m=1
+CGAIN net3 boost1 {CI} m=1
+XBOOST2 net3 det_in VDD VGND if_booster
+RBOOST2 det_in net3 {RG} m=1
+XDET det_in AUDIO VDD VGND envelope_detector
+.ends
+
+
+* expanding   symbol:  tt_analog_path.sym # of pins=3
+** sym_path: tt_analog_path.sym
+** sch_path: tt_analog_path.sch
+.subckt tt_analog_path PAD CORE VGND
+*.iopin PAD
+*.iopin CORE
+*.iopin VGND
+RPATH CORE PAD {RPAD} m=1
+CP PAD VGND {CPAD/2} m=1
+CC CORE VGND {CPAD/2} m=1
+.ends
+
+
+* expanding   symbol:  cmos_gain_cell.sym # of pins=4
+** sym_path: cmos_gain_cell.sym
+** sch_path: cmos_gain_cell.sch
+.subckt cmos_gain_cell IN OUT VDD VGND
+*.ipin IN
+*.opin OUT
+*.iopin VDD
+*.iopin VGND
+XMP OUT IN VDD VDD sky130_fd_pr__pfet_01v8 w={WP} l={LMOS} ad={WP*0.29} as={WP*0.29} pd={2*(WP+0.29)}
++ ps={2*(WP+0.29)} nf=1 m=1
+XMN OUT IN VGND VGND sky130_fd_pr__nfet_01v8 w={WN} l={LMOS} ad={WN*0.29} as={WN*0.29} pd={2*(WN+0.29)}
++ ps={2*(WN+0.29)} nf=1 m=1
+.ends
+
+
+* expanding   symbol:  pin_gain_cell.sym # of pins=4
+** sym_path: pin_gain_cell.sym
+** sch_path: pin_gain_cell.sch
+.subckt pin_gain_cell IN OUT VDD VGND
+*.ipin IN
+*.opin OUT
+*.iopin VDD
+*.iopin VGND
+RP VDD net1 {RDEG} m=1
+RN net2 VGND {RDEG} m=1
+XMP OUT IN net1 VDD sky130_fd_pr__pfet_01v8 w={WDP} l={LD} ad={WDP*0.29} as={WDP*0.29} pd={2*(WDP+0.29)}
++ ps={2*(WDP+0.29)} nf=1 m=1
+XMN OUT IN net2 VGND sky130_fd_pr__nfet_01v8 w={WDN} l={LD} ad={WDN*0.29} as={WDN*0.29} pd={2*(WDN+0.29)}
++ ps={2*(WDN+0.29)} nf=1 m=1
+.ends
+
+
+* expanding   symbol:  if_booster.sym # of pins=4
+** sym_path: if_booster.sym
+** sch_path: if_booster.sch
+.subckt if_booster IN OUT VDD VGND
+*.ipin IN
+*.opin OUT
+*.iopin VDD
+*.iopin VGND
+XMP OUT IN VDD VDD sky130_fd_pr__pfet_01v8 w={WBP} l={LB} ad={WBP*0.29} as={WBP*0.29} pd={2*(WBP+0.29)}
++ ps={2*(WBP+0.29)} nf=1 m=1
+XMN OUT IN VGND VGND sky130_fd_pr__nfet_01v8 w={WB} l={LB} ad={WB*0.29} as={WB*0.29} pd={2*(WB+0.29)}
++ ps={2*(WB+0.29)} nf=1 m=1
+.ends
+
+
+* expanding   symbol:  envelope_detector.sym # of pins=4
+** sym_path: envelope_detector.sym
+** sch_path: envelope_detector.sch
+.subckt envelope_detector IN AUDIO VDD VGND
+*.ipin IN
+*.iopin VDD
+*.opin AUDIO
+*.iopin VGND
+XMDET VDD IN env VGND sky130_fd_pr__nfet_01v8 w={WD} l={LDDET} ad={WD*.29} as={WD*.29} pd={2*(WD+.29)}
++ ps={2*(WD+.29)} nf=1 m=1
+RDET env VGND {RDET} m=1
+CDET env VGND {CDET} m=1
+RLP lp env {RLP} m=1
+CLP lp VGND {CLP} m=1
+XMAUDIO VGND lp AUDIO VDD sky130_fd_pr__pfet_01v8 w={WAUDIO} l={LAUDIO} ad={WAUDIO*.29} as={WAUDIO*.29}
++ pd={2*(WAUDIO+.29)} ps={2*(WAUDIO+.29)} nf=1 m=1
+RAUD VDD AUDIO {ROUT} m=1
+.ends
+
+.end

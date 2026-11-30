@@ -1,0 +1,15 @@
+build/
+_deps/
+.venv/
+__pycache__/
+*.pyc
+*.raw
+*.log
+*.bak
+*.bak*
+core
+core.*
+xschem/simulation/*.inc
+xschem/simulation/*.dat
+xschem/simulation/*.raw
+xschem/simulation/.spiceinit

@@ -1,0 +1,8 @@
+# Start Xschem from this directory, or pass --rcfile xschem/xschemrc.
+if {[info exists env(XSCHEM_SHAREDIR)]} {
+    set XSCHEM_SHAREDIR $env(XSCHEM_SHAREDIR)
+}
+set project_xschem [file dirname [file normalize [info script]]]
+set XSCHEM_LIBRARY_PATH "$project_xschem:${XSCHEM_SHAREDIR}/xschem_library"
+set netlist_dir "$project_xschem/simulation"
+set netlist_type spice

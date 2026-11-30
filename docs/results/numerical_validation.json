@@ -1,0 +1,102 @@
+{
+  "single": {
+    "quick": {
+      "wanted_audio_difference_db": 0.00733934702727002,
+      "harmonic_ratio_difference_percentage_points": 0.02377703118616825,
+      "if_tone_difference_max_db": 0.02941603770837974,
+      "observed_speedup_vs_fine": 8.733840283522367,
+      "pass": true
+    },
+    "reference": {
+      "wanted_audio_difference_db": 0.0003012409067529705,
+      "harmonic_ratio_difference_percentage_points": 0.001055220228280529,
+      "if_tone_difference_max_db": 0.0013632799345189184,
+      "observed_speedup_vs_fine": 1.7828890762772371,
+      "pass": true
+    },
+    "settling": {
+      "wanted_audio_difference_db": 1.865088857567831e-05,
+      "if_tone_difference_max_db": 5.119739634365807e-06,
+      "start_times_s": [
+        0.0005,
+        0.0025
+      ],
+      "pass": true
+    }
+  },
+  "single5k": {
+    "quick": {
+      "wanted_audio_difference_db": 0.0110688950601104,
+      "harmonic_ratio_difference_percentage_points": 0.007281488453142471,
+      "if_tone_difference_max_db": 0.2517491885302646,
+      "observed_speedup_vs_fine": 8.811498053869947,
+      "pass": true
+    },
+    "reference": {
+      "wanted_audio_difference_db": 0.00037324371849590556,
+      "harmonic_ratio_difference_percentage_points": 0.00031709964638149124,
+      "if_tone_difference_max_db": 0.01170781632324978,
+      "observed_speedup_vs_fine": 1.8667670590018544,
+      "pass": true
+    },
+    "settling": {
+      "wanted_audio_difference_db": 2.9932098934770774e-05,
+      "if_tone_difference_max_db": 3.085032151616439e-05,
+      "start_times_s": [
+        0.0005,
+        0.0025
+      ],
+      "pass": true
+    }
+  },
+  "three": {
+    "quick": {
+      "wanted_audio_difference_db": 0.007311704389648038,
+      "harmonic_ratio_difference_percentage_points": 0.023989542980666467,
+      "if_tone_difference_max_db": 0.20355437284287234,
+      "observed_speedup_vs_fine": 8.845474367525567,
+      "pass": true
+    },
+    "reference": {
+      "wanted_audio_difference_db": 0.00029999805239354165,
+      "harmonic_ratio_difference_percentage_points": 0.001066119443534852,
+      "if_tone_difference_max_db": 0.009713560797293718,
+      "observed_speedup_vs_fine": 1.734855273086911,
+      "pass": true
+    },
+    "settling": {
+      "wanted_audio_difference_db": 2.206807186431562e-05,
+      "if_tone_difference_max_db": 0.0005500669631159233,
+      "start_times_s": [
+        0.0005,
+        0.0025
+      ],
+      "pass": true
+    }
+  },
+  "legacy": {
+    "quick": {
+      "wanted_audio_difference_db": 0.008945401210483678,
+      "harmonic_ratio_difference_percentage_points": 0.053594890921154104,
+      "if_tone_difference_max_db": 0.31010956298877423,
+      "observed_speedup_vs_fine": 10.281063223758968,
+      "pass": true
+    },
+    "reference": {
+      "wanted_audio_difference_db": 0.00029106828791091376,
+      "harmonic_ratio_difference_percentage_points": 0.002693784059573545,
+      "if_tone_difference_max_db": 0.014833312388724873,
+      "observed_speedup_vs_fine": 1.8107811864210213,
+      "pass": true
+    },
+    "settling": {
+      "wanted_audio_difference_db": 2.7426469734442466e-05,
+      "if_tone_difference_max_db": 0.0009520900237093771,
+      "start_times_s": [
+        0.0005,
+        0.0025
+      ],
+      "pass": true
+    }
+  }
+}

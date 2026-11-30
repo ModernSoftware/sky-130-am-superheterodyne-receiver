@@ -1,0 +1,81 @@
+{
+  "description": "Schematic feasibility study, not a tapeout-ready design. All active devices on chip; tuning components external.",
+  "common": {
+    "F0": 455000,
+    "VDDVAL": 1.8,
+    "WN": 30,
+    "WP": 90,
+    "LMOS": 2,
+    "L104": 0.00068,
+    "L106": 0.00068,
+    "Q104": 80,
+    "Q106": 75,
+    "Q_SCALE": 1,
+    "KP": 0.9999,
+    "KS": 0.98,
+    "RS_SCALE": 1,
+    "CTA1": 1.72e-10,
+    "CTB1": 1.74e-10,
+    "CCOUP": 3.5e-12,
+    "CSTRAY": 3e-12,
+    "CPS": 0,
+    "RDAMP": 320000,
+    "RFEED": 10000000,
+    "CBLOCK": 1e-07,
+    "RPAD": 500,
+    "CPAD": 5e-12,
+    "RSOURCE": 50,
+    "RPROBE": 10000000.0,
+    "CPROBE": 1e-12,
+    "AIN": 0.0001,
+    "FMOD": 1000,
+    "MODDEPTH": 0.5,
+    "TEMP_C": 27,
+    "CINT": 1e-11,
+    "WDN": 10,
+    "WDP": 30,
+    "LD": 2,
+    "RDEG": 30000.0,
+    "CTL": 1.7e-10,
+    "CTL2": 1.76e-10,
+    "CCLAST": 3.5e-12,
+    "RDL": 10000000.0
+  },
+  "variants": {
+    "2": {
+      "transformers": 2,
+      "if_signal_pins": 2,
+      "overrides": {
+        "CTA1": 1.734e-10,
+        "CTB1": 1.747e-10,
+        "CCOUP": 2.65e-12
+      }
+    },
+    "3": {
+      "transformers": 3,
+      "if_signal_pins": 3,
+      "overrides": {
+        "CTA1": 1.749e-10,
+        "CTB1": 1.717e-10,
+        "CCOUP": 3.3e-12,
+        "RDAMP": 10000000.0,
+        "CTL": 1.711e-10,
+        "RDL": 270000.0
+      }
+    },
+    "4": {
+      "transformers": 4,
+      "if_signal_pins": 3,
+      "overrides": {
+        "CTA1": 1.742e-10,
+        "CTB1": 1.719e-10,
+        "CCOUP": 3.5e-12,
+        "RDAMP": 10000000.0,
+        "CTL": 1.69e-10,
+        "RDL": 240000.0,
+        "CTL2": 1.942e-10,
+        "CCLAST": 2.3e-12
+      }
+    }
+  }
+}
