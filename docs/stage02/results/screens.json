@@ -1,0 +1,160 @@
+{
+  "ss": {
+    "audio_peak_v": 0.016710813690915687,
+    "audio_dc_v": 1.4427869503180424,
+    "harmonic_ratio_2_to_5_percent": 4.722870609366082,
+    "mixer_if_peak_v": 6.687194608279519e-05,
+    "filtered_if_peak_v": 0.00039398173180805064,
+    "detector_drive_range_v": [
+      0.4830091018190288,
+      0.8552296188255202
+    ],
+    "detector_drive_near_rail": false,
+    "supply_average_a": 7.625117678568666e-05,
+    "parameter_overrides": {},
+    "signal_overrides": {},
+    "corner": "ss"
+  },
+  "ff": {
+    "audio_peak_v": 0.07052882977630938,
+    "audio_dc_v": 1.5273883795789498,
+    "harmonic_ratio_2_to_5_percent": 6.9641373624198035,
+    "mixer_if_peak_v": 6.609201728936245e-05,
+    "filtered_if_peak_v": 0.0007821076749790287,
+    "detector_drive_range_v": [
+      0.07646866445251543,
+      1.343488420126517
+    ],
+    "detector_drive_near_rail": false,
+    "supply_average_a": 9.208298826530037e-05,
+    "parameter_overrides": {},
+    "signal_overrides": {},
+    "corner": "ff"
+  },
+  "cold": {
+    "audio_peak_v": 0.01284248318297185,
+    "audio_dc_v": 1.4359346656119658,
+    "harmonic_ratio_2_to_5_percent": 5.3154563238525565,
+    "mixer_if_peak_v": 7.587317341339323e-05,
+    "filtered_if_peak_v": 0.00035694529938765313,
+    "detector_drive_range_v": [
+      0.5098683754178754,
+      0.7945355877730593
+    ],
+    "detector_drive_near_rail": false,
+    "supply_average_a": 6.954971546592742e-05,
+    "parameter_overrides": {
+      "TEMP_C": -20
+    },
+    "signal_overrides": {},
+    "corner": "tt"
+  },
+  "hot": {
+    "audio_peak_v": 0.06381046227643061,
+    "audio_dc_v": 1.5036381926668643,
+    "harmonic_ratio_2_to_5_percent": 3.845381604349068,
+    "mixer_if_peak_v": 5.685234213293864e-05,
+    "filtered_if_peak_v": 0.00070308427132924,
+    "detector_drive_range_v": [
+      0.1274148354397919,
+      1.315803820016335
+    ],
+    "detector_drive_near_rail": false,
+    "supply_average_a": 0.00010824663343813165,
+    "parameter_overrides": {
+      "TEMP_C": 85
+    },
+    "signal_overrides": {},
+    "corner": "tt"
+  },
+  "vdd_low": {
+    "audio_peak_v": 0.008039115365858274,
+    "audio_dc_v": 1.3658976005890033,
+    "harmonic_ratio_2_to_5_percent": 7.620941565690689,
+    "mixer_if_peak_v": 6.321012162455265e-05,
+    "filtered_if_peak_v": 0.00028778897518731385,
+    "detector_drive_range_v": [
+      0.5159605014941331,
+      0.7423699503977517
+    ],
+    "detector_drive_near_rail": false,
+    "supply_average_a": 6.846330844027773e-05,
+    "parameter_overrides": {
+      "VDDVAL": 1.71
+    },
+    "signal_overrides": {},
+    "corner": "tt"
+  },
+  "vdd_high": {
+    "audio_peak_v": 0.0765369227385994,
+    "audio_dc_v": 1.627889251701082,
+    "harmonic_ratio_2_to_5_percent": 14.569116428775919,
+    "mixer_if_peak_v": 6.970008138872696e-05,
+    "filtered_if_peak_v": 0.0009134154853909486,
+    "detector_drive_range_v": [
+      0.04938508566256394,
+      1.536145194764941
+    ],
+    "detector_drive_near_rail": true,
+    "supply_average_a": 0.00010241801508698421,
+    "parameter_overrides": {
+      "VDDVAL": 1.89
+    },
+    "signal_overrides": {},
+    "corner": "tt"
+  },
+  "input_10u": {
+    "audio_peak_v": 0.01012321721445941,
+    "audio_dc_v": 1.4182497135278633,
+    "harmonic_ratio_2_to_5_percent": 7.017546655638298,
+    "mixer_if_peak_v": 2.220598074682254e-05,
+    "filtered_if_peak_v": 0.00019233240284311824,
+    "detector_drive_range_v": [
+      0.5434901067823077,
+      0.7971022995932165
+    ],
+    "detector_drive_near_rail": false,
+    "supply_average_a": 8.864037195595478e-05,
+    "parameter_overrides": {},
+    "signal_overrides": {
+      "A_WANTED": 1e-05
+    },
+    "corner": "tt"
+  },
+  "input_60u": {
+    "audio_peak_v": 0.06915657935606223,
+    "audio_dc_v": 1.546592930728063,
+    "harmonic_ratio_2_to_5_percent": 10.133867963091966,
+    "mixer_if_peak_v": 0.00013324549483583807,
+    "filtered_if_peak_v": 0.0011385631344381498,
+    "detector_drive_range_v": [
+      0.04894973755324994,
+      1.400250162621564
+    ],
+    "detector_drive_near_rail": true,
+    "supply_average_a": 7.697219173536837e-05,
+    "parameter_overrides": {},
+    "signal_overrides": {
+      "A_WANTED": 6e-05
+    },
+    "corner": "tt"
+  },
+  "lo_80percent": {
+    "audio_peak_v": 0.041466924293645395,
+    "audio_dc_v": 1.4708060480639489,
+    "harmonic_ratio_2_to_5_percent": 1.0478030431159275,
+    "mixer_if_peak_v": 6.662020253833687e-05,
+    "filtered_if_peak_v": 0.0005767445044739391,
+    "detector_drive_range_v": [
+      0.2914943691939946,
+      1.050803204972198
+    ],
+    "detector_drive_near_rail": false,
+    "supply_average_a": 8.381862351253623e-05,
+    "parameter_overrides": {},
+    "signal_overrides": {
+      "LO_LEVEL": 0.8
+    },
+    "corner": "tt"
+  }
+}

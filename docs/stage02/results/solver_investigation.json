@@ -1,0 +1,144 @@
+{
+  "description": "The initial fine timestep at default solver tolerances failed the harmonic convergence check. Tighter tolerances resolve the discrepancy; no threshold was relaxed. Gear is an independent diagnostic only, not the published default method.",
+  "initial_fine_default": {
+    "profile": "fine",
+    "provenance": {
+      "sha256": "7b89fc8e1250975c109b73c4796d84f05a48b4f59e4726ffd081c0d3c709e99e",
+      "simulator_elapsed_seconds": 76.95699132499976,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+      }
+    },
+    "audio_peak_v": 0.041854016074955876,
+    "harmonic_ratio_2_to_5_percent": 1.4494766085806734,
+    "mixer_if_peak_v": 6.692213331055986e-05,
+    "filtered_if_peak_v": 0.000578323971870449,
+    "checks": {
+      "audio_fft_vs_fit_db": 7.15829938206515e-06,
+      "mixer_if_fft_vs_integral_db": 0.03099765421570319,
+      "filtered_if_fft_vs_integral_db": 1.84952954812081e-08
+    }
+  },
+  "tolerance_probe_quick": {
+    "profile": "quick",
+    "provenance": {
+      "sha256": "99b0a16b3bab50b2034bee53c1f987fede6080c10976f55a6edded756aafbce1",
+      "simulator_elapsed_seconds": 126.88672580100047,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+      }
+    },
+    "audio_peak_v": 0.041512509461442144,
+    "harmonic_ratio_2_to_5_percent": 1.0599221377093584,
+    "mixer_if_peak_v": 6.661961695893596e-05,
+    "filtered_if_peak_v": 0.0005770068047993861,
+    "checks": {
+      "audio_fft_vs_fit_db": 4.3018776253736416e-07,
+      "mixer_if_fft_vs_integral_db": 3.7693508532302565e-07,
+      "filtered_if_fft_vs_integral_db": 8.10112940213443e-07
+    }
+  },
+  "tolerance_probe_reference": {
+    "profile": "reference",
+    "provenance": {
+      "sha256": "1fbe9c646203a24fdc690c117dc51da08bb3e6c22a52008ef65a67dbb3b9eec7",
+      "simulator_elapsed_seconds": 167.63908648100005,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+      }
+    },
+    "audio_peak_v": 0.04153953218690329,
+    "harmonic_ratio_2_to_5_percent": 1.054560043409081,
+    "mixer_if_peak_v": 6.661653651315084e-05,
+    "filtered_if_peak_v": 0.000577676545788584,
+    "checks": {
+      "audio_fft_vs_fit_db": 1.5203991681736187e-06,
+      "mixer_if_fft_vs_integral_db": 1.3432409614654933e-06,
+      "filtered_if_fft_vs_integral_db": 2.372168421847689e-09
+    }
+  },
+  "gear_probe_quick": {
+    "profile": "quick",
+    "provenance": {
+      "sha256": "79fa0f7fbf84d43fec7aeb5dbe54b3142a92c5a1b9e9783959326add9b6877de",
+      "simulator_elapsed_seconds": 68.6957548499995,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+      }
+    },
+    "audio_peak_v": 0.041087231156590576,
+    "harmonic_ratio_2_to_5_percent": 1.1082306386385938,
+    "mixer_if_peak_v": 6.662593112585606e-05,
+    "filtered_if_peak_v": 0.0005708349209226191,
+    "checks": {
+      "audio_fft_vs_fit_db": 1.1678087388232647e-05,
+      "mixer_if_fft_vs_integral_db": 0.0002819089097243193,
+      "filtered_if_fft_vs_integral_db": 8.259773367394189e-07
+    }
+  },
+  "gear_probe_fine": {
+    "profile": "fine",
+    "provenance": {
+      "sha256": "2af353c742d53776f33aa1fbc0b6c31c18a64828b4d107422de7188dced395a7",
+      "simulator_elapsed_seconds": 125.83003232800002,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+      }
+    },
+    "audio_peak_v": 0.0415392683157485,
+    "harmonic_ratio_2_to_5_percent": 1.0531802568226314,
+    "mixer_if_peak_v": 6.661847798075772e-05,
+    "filtered_if_peak_v": 0.0005776824291556886,
+    "checks": {
+      "audio_fft_vs_fit_db": 6.039853216654589e-06,
+      "mixer_if_fft_vs_integral_db": 0.00011916927883122525,
+      "filtered_if_fft_vs_integral_db": 3.943964516269025e-08
+    }
+  },
+  "tolerance_probe_fine": {
+    "profile": "fine",
+    "provenance": {
+      "sha256": "28735a4e49733dbb2552a70129f1ed5c273e32674f104fdc01c04bf9cd271539",
+      "simulator_elapsed_seconds": 200.42364741500023,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+      }
+    },
+    "audio_peak_v": 0.041541138344135815,
+    "harmonic_ratio_2_to_5_percent": 1.0539548035582795,
+    "mixer_if_peak_v": 6.661619225373874e-05,
+    "filtered_if_peak_v": 0.0005777086860619835,
+    "checks": {
+      "audio_fft_vs_fit_db": 4.104281226452995e-06,
+      "mixer_if_fft_vs_integral_db": 1.997045743389353e-05,
+      "filtered_if_fft_vs_integral_db": 2.434199657115415e-08
+    }
+  },
+  "tolerance_probe_options": {
+    "reltol": 1e-05,
+    "vntol": 1e-08,
+    "abstol": 1e-14,
+    "chgtol": 1e-16,
+    "method": "trapezoidal"
+  },
+  "gear_probe_options": {
+    "reltol": 0.0001,
+    "vntol": 1e-07,
+    "abstol": 1e-13,
+    "chgtol": 1e-15,
+    "method": "gear",
+    "maxord": 2
+  }
+}

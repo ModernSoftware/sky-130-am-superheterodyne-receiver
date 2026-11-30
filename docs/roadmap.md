@@ -5,12 +5,14 @@ Each stage should have a named branch, a reviewable result, checked-in schematic
 | Stage | Goal and evidence required before moving on |
 |---|---|
 | 01 — IF + detector | Three IF pins, MOS envelope recovery, distinct-station audio spectra, numerical convergence, initial operating-range screens. Branch `stage/01-if-envelope-detector`. |
-| 02 — strengthen silicon implementation | Choose PDK resistors/capacitors, estimate area, improve detector bias/dynamic range and gain control as needed; check noise, mismatch and output loading. Preserve IF-to-audio tests. |
-| 03 — mixer with controlled LO | Add a MOS mixer driven initially by a known test oscillator. Apply multiple RF carriers and verify the chosen station translates to 455 kHz and its tone appears at audio. Check conversion gain, blockers, feedthrough and DC bias. |
+| 02 — mixer with controlled LO | A bounded nominal experiment on `stage/02-rf-mixer`: MOS mixer, three RF stations, LO selection, recovered tones, two RF-band endpoints, image/negative controls, numerical checks and initial supply/process screens. See [results](stage02/results.md). This does not certify blocker tolerance, noise or operating range. |
+| 03 — strengthen silicon implementation | Improve IF gain control and detector/audio bias before final integration. Replace ideal silicon passives with PDK devices, estimate area, and check supply/temperature, mismatch, noise, LO feedthrough, terminal stress and output loading. Preserve IF-only and mixer-to-audio tests. |
 | 04 — internal LO with external tank | Prove startup, amplitude control, one-pin external tank interface if feasible, tuning range and supply/temperature behavior. Model dual-gang capacitor tracking, padding/trimming and the 455 kHz offset across the RF band. Revisit the pin budget if necessary. |
 | 05 — RF-to-audio integration | Connect antenna tank, mixer, actual LO, IF and audio. Select among several RF stations by tuning and identify the recovered tone. Include image response and strong-signal tests. Run longer, finer checks at selected operating points. |
 | 06 — layout and tapeout | Shuttle-specific integration, Magic layout, DRC, Netgen LVS, extraction, post-layout simulations, analog-path model update, final pin/area/power checks, and generated GDS/LEF and submission metadata. |
 
 The new repository will hold the eventual tapeout deliverables. Empty or fictitious GDS/layout files are intentionally not supplied in a schematic feasibility stage. No analog pin is reserved for a negative supply or a separate virtual ground. Internal biasing and external AC coupling will be designed as part of each interface.
+
+After PR #1, the order was adjusted to characterize a mixer at a controlled signal level before hardening the complete chain. Stage 01's gain/bias limits are observed problems, not hypothetical future risks. The mixer experiment supplies useful conversion/loading data for the next design step; it does not resolve those limits or remove the hardening gate before the physical oscillator/full receiver.
 
 “Receiver pipeline” is a useful description of the signal flow, but analog blocks also interact through loading, bias and feedback. Each stage therefore tests the accumulated chain, rather than assuming that individually working blocks will automatically work together.
