@@ -1,5 +1,7 @@
 # Stage 03 — IF headroom, product detector and buffered audio
 
+**Follow-up:** [detector and capacitor-area rework](rework/README.md) preserves this historical circuit and records the new Stage 03b/03c candidates. Check its current validation status before running or merging.
+
 Development branch: `stage/03-gain-bias`, based on merged PR #2. Stage 01 and Stage 02 circuits and recorded results are preserved.
 
 This stage adds a feedback-controlled IF booster, an isolated linear IF path, a carrier-derived MOS product detector and a compensated audio buffer. Intended on-chip resistors and capacitors use SKY130 physical device models. The three external transformers and six-pin budget remain unchanged. The physical RF oscillator is a later stage.

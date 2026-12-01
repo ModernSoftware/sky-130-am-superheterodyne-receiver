@@ -24,6 +24,7 @@ from simulation_process import run_logged
 from netlist_stage03 import regenerate
 
 ROOT = Path(__file__).resolve().parents[1]
+PREFIX = 'stage03'
 GUI = ROOT / 'xschem/simulation'
 BASE = GUI / 'receiver_stage03_tb.spice'
 OUT = ROOT / 'docs/stage03/results'
@@ -94,10 +95,10 @@ def transient_body(profile):
 
 
 def gui_body(profile):
-    body = transient_body(profile).replace('time.dat', 'receiver_stage03_time.dat')
+    body = transient_body(profile).replace('time.dat', f'receiver_{PREFIX}_time.dat')
     fft_vectors = ' '.join(f'v({n})' for n in NODES[:5])
     return body + f'''
-write receiver_stage03.raw {VECTORS}
+write receiver_{PREFIX}.raw {VECTORS}
 plot v(audio)
 linearize {fft_vectors}
 set specwindow=rectangular
@@ -109,7 +110,7 @@ let audio_peak=mag(v(audio))
 let if_bin=floor(455k/(frequency[1]-frequency[0])+0.5)
 let mixer_dbc=db((mixer_peak+1e-30)/(mixer_peak[if_bin]+1e-30))
 let if_dbc=db((if_peak+1e-30)/(if_peak[if_bin]+1e-30))
-wrdata receiver_stage03_fft.dat rf_peak mixer_peak if_peak audio_peak
+wrdata receiver_{PREFIX}_fft.dat rf_peak mixer_peak if_peak audio_peak
 plot rf_peak xlimit 500k 2meg
 plot mixer_dbc if_dbc xlimit 405k 505k ylimit -90 5
 plot audio_peak xlimit 500 20k'''
@@ -117,10 +118,10 @@ plot audio_peak xlimit 500 20k'''
 
 def includes(p, s, model, profile, corner='tt', gui=False):
     return {
-        'stage03_params.inc': parameters(p) + ('.options method=gear maxord=2\n' if profile.startswith('gear') else '') + (STRICT_OPTIONS if profile in STRICT_PROFILES else ''),
-        'stage03_signals.inc': parameters(s) + '.func amwave(a,m,fc,fm,t) {a*(1+m*cos(2*pi*fm*t))*sin(2*pi*fc*t)}\n',
-        'stage03_models.inc': include_text(model, corner) + passives_stage03.include_text(model) + passives_stage03.WRAPPERS,
-        'stage03_control.inc': control(gui_body(profile) if gui else transient_body(profile)),
+        PREFIX+'_params.inc': parameters(p) + ('.options method=gear maxord=2\n' if profile.startswith('gear') else '') + (STRICT_OPTIONS if profile in STRICT_PROFILES else ''),
+        PREFIX+'_signals.inc': parameters(s) + '.func amwave(a,m,fc,fm,t) {a*(1+m*cos(2*pi*fm*t))*sin(2*pi*fc*t)}\n',
+        PREFIX+'_models.inc': include_text(model, corner) + passives_stage03.include_text(model) + passives_stage03.WRAPPERS,
+        PREFIX+'_control.inc': control(gui_body(profile) if gui else transient_body(profile)),
         '.spiceinit': 'set ngbehavior=hsa\nset ng_nomodcheck\n',
     }
 
@@ -130,7 +131,7 @@ def execute(name, p, s, model, args, profile, corner='tt', gui=False):
     work.mkdir(parents=True, exist_ok=True)
     files = includes(p, s, model, profile, corner, gui)
     if gui:
-        files['stage03_control.inc'] = re.sub(r'(?m)^plot .*\n', '', files['stage03_control.inc'])
+        files[PREFIX+'_control.inc'] = re.sub(r'(?m)^plot .*\n', '', files[PREFIX+'_control.inc'])
     files['circuit.spice'] = BASE.read_text()
     executable = shutil.which(args.ngspice)
     if executable is None:
@@ -142,10 +143,10 @@ def execute(name, p, s, model, args, profile, corner='tt', gui=False):
         raise RuntimeError('This ngspice build does not advertise KLU support')
     use_klu=solver!='sparse' and 'Compiled with KLU' in version
     if use_klu:
-        files['stage03_params.inc'] += '.options klu\n'
+        files[PREFIX+'_params.inc'] += '.options klu\n'
     fingerprint = hashlib.sha256(json.dumps({'files': files, 'model': model, 'version': version}, sort_keys=True).encode()).hexdigest()
     stamp = work / 'complete.json'
-    outputs = re.findall(r'(?mi)^wrdata\s+(\S+)', files['stage03_control.inc'])
+    outputs = re.findall(r'(?mi)^wrdata\s+(\S+)', files[PREFIX+'_control.inc'])
     if args.reuse and stamp.exists():
         old = json.loads(stamp.read_text())
         if old['sha256'] == fingerprint and all((work / x).is_file() for x in outputs):
@@ -349,7 +350,7 @@ def main():
         parser.error('Choose --netlist or --check-netlist')
     if a.netlist or a.check_netlist:
         regenerate(a.xschem, a.check_netlist)
-    p = json.loads((ROOT/'config/stage03.json').read_text())
+    p = json.loads((ROOT/f'config/{PREFIX}.json').read_text())
     base = json.loads((ROOT/'config/rf_signals.json').read_text())
     s = stimulus(a.case, a.station, base)
     for item in a.param:
@@ -363,7 +364,7 @@ def main():
     model = resolve_models(a.raw_models, a.pdk_library)
     prepared=includes(p, s, model, a.profile, corner=a.corner, gui=True)
     if a.solver!='sparse' and 'Compiled with KLU' in subprocess.check_output([a.ngspice,'--version'],text=True):
-        prepared['stage03_params.inc'] += '.options klu\n'
+        prepared[PREFIX+'_params.inc'] += '.options klu\n'
     for name, text in prepared.items():
         (GUI/name).write_text(text)
     if a.prepare_only:

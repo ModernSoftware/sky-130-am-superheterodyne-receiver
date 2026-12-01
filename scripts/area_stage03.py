@@ -7,7 +7,7 @@ def evaluate(value,p):
  value=value.strip('{}')
  return float(eval(value,{'__builtins__':{}},p))
 
-def inventory(text,p):
+def inventory(text,p,root='receiver_stage03_core'):
  text=re.sub(r'\n\+\s*',' ',text)
  blocks={m[1]:m[2] for m in re.finditer(r'(?ms)^\.subckt (\S+) [^\n]*\n(.*?)^\.ends.*?$',text)}
  rows=[]
@@ -30,7 +30,7 @@ def inventory(text,p):
    else:
     child=next((v for v in z[1:] if v in blocks),None)
     if child and child!='tt_analog_path':visit(child,full)
- visit('receiver_stage03_core','CORE')
+ visit(root,'CORE')
  return rows
 
 def report(rows):
