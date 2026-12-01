@@ -78,6 +78,7 @@ def run(variant,p,model,name,corner='tt',amplitude=.025,strict=False,duration=.0
  executable=shutil.which(ngspice)
  if not executable:raise FileNotFoundError(ngspice)
  executable=str(Path(executable).resolve());version=subprocess.check_output([executable,'--version'],text=True)
+ if 'Compiled with KLU' not in version:files['circuit.spice']=files['circuit.spice'].replace('.options klu\n','')
  fingerprint=hashlib.sha256(json.dumps(files,sort_keys=True).encode()+version.encode()).hexdigest()
  stamp=work/'complete.json'
  if stamp.exists() and json.loads(stamp.read_text()).get('sha256')==fingerprint and (work/'time.dat').exists():meta=json.loads(stamp.read_text())

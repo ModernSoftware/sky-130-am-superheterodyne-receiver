@@ -40,3 +40,16 @@ python scripts/detector_stage03.py --raw-models _deps/sky130_fd_pr --variant env
 ```
 
 Defaults: 455 kHz IF, 1 kHz audio, 50% modulation, 10 kΩ source resistance, 0.3 ms settling and 1 ms observation. `--amplitude` is the IF carrier peak, not RF antenna amplitude. `--rsource`, `--vdd`, `--temp`, `--corner`, `--modulation` and `--strict` expose relevant assumptions. The matched DC-bias replica and all ideal sources are test fixtures outside silicon. These short tests diagnose a mechanism; full receiver tests qualify the implemented candidate.
+
+## Negative controls and numerical settings
+
+The ordinary no-RF run exceeded the 1 µV/bin screen, while the completed strict no-RF and LO-off runs passed. Use `--profile precision` when interpreting small residuals or negative controls; a default-tolerance residual must not be described as receiver noise or a received station. For example:
+
+```bash
+python scripts/run_stage03c.py --raw-models _deps/sky130_fd_pr --case no_rf --profile precision --reuse
+python scripts/run_stage03c.py --raw-models _deps/sky130_fd_pr --case lo_off --profile precision --reuse
+```
+
+These stricter transistor/passive simulations remain expensive. The optional Gear speed trial was stopped without a completed result after it did not show a speed advantage; no faster method is recommended on that evidence. See [the attempt record](solver_attempts.json). Published spectra and cached completed runs avoid unnecessary repetition; focused IF and DC-bias benches are the faster way to investigate a local circuit change.
+
+The Python `--only` checker reports failures as failures, including the combined slow/cold/low-supply case. An exit status indicating failed screens is expected for that recorded limitation; it is not a missing dependency or simulator timeout.

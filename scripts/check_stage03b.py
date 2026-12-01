@@ -30,7 +30,7 @@ JOBS={
 }
 
 def main():
- ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--raw-models',type=Path);ap.add_argument('--pdk-library',type=Path);ap.add_argument('--ngspice',default='ngspice');ap.add_argument('--only',nargs='+',choices=JOBS,required=True);ap.add_argument('--workers',type=int,default=2);ap.add_argument('--reuse',action='store_true');a=ap.parse_args()
+ ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--raw-models',type=Path);ap.add_argument('--pdk-library',type=Path);ap.add_argument('--ngspice',default='ngspice');ap.add_argument('--only',nargs='+',choices=JOBS,required=True);ap.add_argument('--workers',type=int,default=1);ap.add_argument('--reuse',action='store_true');a=ap.parse_args()
  if not 1<=a.workers<=4:ap.error('--workers must be 1..4')
  model=s.resolve_models(a.raw_models,a.pdk_library);p=json.loads((s.ROOT/'config/stage03b.json').read_text());signals=json.loads((s.ROOT/'config/rf_signals.json').read_text())
  args=SimpleNamespace(ngspice=a.ngspice,reuse=a.reuse,timeout_seconds=0,solver='auto',profile='quick')

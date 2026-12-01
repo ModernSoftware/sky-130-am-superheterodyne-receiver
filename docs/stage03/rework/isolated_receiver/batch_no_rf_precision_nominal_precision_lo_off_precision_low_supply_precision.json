@@ -1,0 +1,20 @@
+{
+  "no_rf_precision": {
+    "pass": true,
+    "criterion": "Every 500 Hz FFT bin from 500 Hz to 20 kHz < 1 \u00b5V peak; numerical consistency passes",
+    "largest_audio_bin_v": 7.463441697310425e-11
+  },
+  "nominal_precision": {
+    "pass": true,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+  },
+  "lo_off_precision": {
+    "pass": true,
+    "criterion": "Every 500 Hz FFT bin from 500 Hz to 20 kHz < 1 \u00b5V peak; numerical consistency passes",
+    "largest_audio_bin_v": 9.505464936906363e-11
+  },
+  "low_supply_precision": {
+    "pass": true,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+  }
+}

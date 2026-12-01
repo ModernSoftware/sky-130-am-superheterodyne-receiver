@@ -1,22 +1,18 @@
 # Receiver stages and retained history
 
-Each stage should have a named branch, a reviewable result, checked-in schematic/netlist and a short account of the measurements and open problems. Merge after review and **keep the branch**. Automatic deletion after merge was already disabled in this repository when Stage 01 began; no repository setting was changed.
+Keep each stage branch after merging. Stage 01 and Stage 02 were merged through PR #1 and PR #2. Stage 03 remains on `stage/03-gain-bias` in draft PR #3; its original experiment and the subsequent direct/isolated comparisons are retained.
 
 | Stage | Goal and evidence required before moving on |
 |---|---|
-| 01 — IF + detector | Three IF pins, MOS envelope recovery, distinct-station audio spectra, numerical convergence, initial operating-range screens. Branch `stage/01-if-envelope-detector`. |
-| 02 — mixer with controlled LO | A bounded nominal experiment on `stage/02-rf-mixer`: MOS mixer, three RF stations, LO selection, recovered tones, two RF-band endpoints, image/negative controls, numerical checks and initial supply/process screens. See [results](stage02/results.md). This does not certify blocker tolerance, noise or operating range. |
-| 03 — strengthen silicon implementation | Active on `stage/03-gain-bias`; see [circuit and results](stage03/README.md). Improve IF gain control and detector/audio bias before final integration. Replace ideal silicon passives with PDK devices, estimate area, and check supply/temperature, mismatch, noise, LO feedthrough, terminal stress and output loading. Preserve IF-only and mixer-to-audio tests. |
-| 04 — internal LO with external tank | Prove startup, amplitude control, one-pin external tank interface if feasible, tuning range and supply/temperature behavior. Model dual-gang capacitor tracking, padding/trimming and the 455 kHz offset across the RF band. Revisit the pin budget if necessary. |
-| 05 — RF-to-audio integration | Connect antenna tank, mixer, actual LO, IF and audio. Select among several RF stations by tuning and identify the recovered tone. Include image response and strong-signal tests. Run longer, finer checks at selected operating points. |
-| 06 — layout and tapeout | Shuttle-specific integration, Magic layout, DRC, Netgen LVS, extraction, post-layout simulations, analog-path model update, final pin/area/power checks, and generated GDS/LEF and submission metadata. |
+| 01 — IF + detector | Three IF pins, MOS audio recovery, distinct-station spectra and numerical checks. Retained branch `stage/01-if-envelope-detector`. |
+| 02 — mixer with controlled LO | MOS mixer, three RF stations and LO selection, recovered tones, RF-band endpoints, image/negative controls and initial operating-range screens. See [Stage 02](stage02/README.md). |
+| 03 — strengthen silicon implementation | Physical SKY130 passives, area estimate, improved detector/audio interfaces and bias/gain diagnosis. [The rework](stage03/rework/README.md) improves the original low-supply/slow-cold failures and reduces capacitor area, but the combined slow/cold/low-supply corner still fails. Follow [the measured next design gate](stage03/rework/next-step.md). |
+| 04 — internal LO with external tank | After the gain/bias gate and an initial floorplan: startup, amplitude control, feasible one-pin tank interface, tuning range and supply/temperature behavior. Model dual-gang capacitor tracking, padding/trimming and the 455 kHz offset across the band. |
+| 05 — RF-to-audio integration | Antenna tank, actual LO, mixer, IF and audio. Demonstrate station selection, image/blocker behavior, useful input range, noise and gain control. |
+| 06 — layout and tapeout | Shuttle-specific wrapper, Magic placement/routing, DRC, Netgen LVS, extraction, post-layout simulations, terminal stress and final pin/area/power checks; then real GDS/LEF and submission metadata. |
 
-The new repository will hold the eventual tapeout deliverables. Empty or fictitious GDS/layout files are intentionally not supplied in a schematic feasibility stage. No analog pin is reserved for a negative supply or a separate virtual ground. Internal biasing and external AC coupling will be designed as part of each interface.
+The minimum practical area is the goal, with four tiles as the user's ceiling. Stage 03c's planning estimate is about 55,600 µm², leaving about 19,600 µm² against the existing four-tile planning rectangle. This is not a demonstrated layout fit; the current estimate does not support one or two tiles. Preserve room for the physical LO and integration overhead.
 
-After PR #1, the order was adjusted to characterize a mixer at a controlled signal level before hardening the complete chain. Stage 01's gain/bias limits are observed problems, not hypothetical future risks. The mixer experiment supplies useful conversion/loading data for the next design step; it does not resolve those limits or remove the hardening gate before the physical oscillator/full receiver.
+No negative supply or separate virtual-ground pin is needed. The six analog connections remain RF, the future LO/tank interface, audio and three IF nodes. Supplies are separate. The new external RF coupling capacitor uses the existing RF pin; moving other internal capacitors outside generally requires access to their internal nodes.
 
-“Receiver pipeline” is a useful description of the signal flow, but analog blocks also interact through loading, bias and feedback. Each stage therefore tests the accumulated chain, rather than assuming that individually working blocks will automatically work together.
-
-The area target is the smallest practical implementation, with four analog tiles as the user's ceiling. The current Stage 03 planning estimate favors four tiles; two tiles has not been demonstrated. Preserve room for the physical LO when making the first Magic floorplan.
-
-Stage 03 remains a draft after its completed nominal, station-selection, high-supply and load tests. Low-supply and slow/cold distortion fail, and the full precision no-RF control is incomplete. These gates precede Stage 04; the oscillator has not been started. See [the validation decision](stage03/validation.md).
+“Receiver pipeline” describes the signal flow, but bias, loading and feedback couple the blocks. Therefore each circuit change must be checked in the accumulated receiver as well as in its focused bench. No empty or fictitious layout/GDS files are supplied at this stage.

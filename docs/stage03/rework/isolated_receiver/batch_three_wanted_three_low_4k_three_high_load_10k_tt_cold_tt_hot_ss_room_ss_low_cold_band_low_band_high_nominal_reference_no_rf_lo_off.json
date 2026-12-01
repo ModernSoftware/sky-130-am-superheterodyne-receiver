@@ -1,0 +1,56 @@
+{
+  "three_wanted": {
+    "pass": true,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; selected tone > 20 dB above the other station-tone bins"
+  },
+  "three_low_4k": {
+    "pass": true,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; selected tone > 20 dB above the other station-tone bins"
+  },
+  "three_high": {
+    "pass": true,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; selected tone > 20 dB above the other station-tone bins"
+  },
+  "load_10k": {
+    "pass": true,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+  },
+  "tt_cold": {
+    "pass": true,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+  },
+  "tt_hot": {
+    "pass": true,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+  },
+  "ss_room": {
+    "pass": true,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+  },
+  "ss_low_cold": {
+    "pass": false,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+  },
+  "band_low": {
+    "pass": true,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+  },
+  "band_high": {
+    "pass": true,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+  },
+  "nominal_reference": {
+    "pass": true,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+  },
+  "no_rf": {
+    "pass": false,
+    "criterion": "Every 500 Hz FFT bin from 500 Hz to 20 kHz < 1 \u00b5V peak; numerical consistency passes",
+    "largest_audio_bin_v": 1.5512436034653291e-06
+  },
+  "lo_off": {
+    "pass": true,
+    "criterion": "Every 500 Hz FFT bin from 500 Hz to 20 kHz < 1 \u00b5V peak; numerical consistency passes",
+    "largest_audio_bin_v": 2.075928896084715e-10
+  }
+}

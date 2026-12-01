@@ -5,6 +5,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import numpy as np
+plt.rcParams.update({'svg.fonttype':'none','svg.hashsalt':'stage03-rework'})
 from summarize_stage03 import functional
 from check_stage02 import compare
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'docs/stage03/rework'
@@ -26,7 +27,7 @@ def main():
   summaries[folder]=rows;(OUT/(folder+'_results.md')).write_text('\n'.join(lines)+'\n')
  (OUT/'summary.json').write_text(json.dumps(summaries,indent=2)+'\n')
  rec={str(p.relative_to(OUT/'isolated_receiver')):json.loads(p.read_text()) for p in (OUT/'isolated_receiver').glob('*/*.json')}
- pairs=[('quick_vs_reference','nominal/quick.json','nominal_reference/reference.json'),('quick_vs_precision','nominal/quick.json','nominal_precision/precision.json'),('low_supply_quick_vs_precision','low_supply/quick.json','low_supply_precision/precision.json'),('precision_trap_vs_gear','nominal_precision/precision.json','nominal_gear_precision/gear_precision.json')]
+ pairs=[('quick_vs_reference','nominal/quick.json','nominal_reference/reference.json'),('quick_vs_precision','nominal/quick.json','nominal_precision/precision.json'),('low_supply_quick_vs_precision','low_supply/quick.json','low_supply_precision/precision.json'),('combined_corner_quick_vs_reference','ss_low_cold/quick.json','ss_low_cold_reference/reference.json'),('precision_trap_vs_gear','nominal_precision/precision.json','nominal_gear_precision/gear_precision.json')]
  comparisons={name:compare(rec[a],rec[b]) for name,a,b in pairs if a in rec and b in rec}
  (OUT/'numerical_comparisons.json').write_text(json.dumps(comparisons,indent=2)+'\n')
  labels=['Typical','1.71 V','1.89 V','−20 °C','85 °C','Slow','Slow / −20 °C']
@@ -35,6 +36,6 @@ def main():
   for k,variant in enumerate(['current','supply_phase']):
    file=(variant+'_0.006_seeded' if n=='nominal' else n+'_'+variant)+'.json'
    ys[k].append(json.loads((OUT/'detector'/file).read_text())['thd_2_to_5_percent'])
- fig,ax=plt.subplots(figsize=(9,4.5));x=np.arange(len(labels));ax.bar(x-.18,ys[0],.36,label='Original carrier drive');ax.bar(x+.18,ys[1],.36,label='One restored control; A = VDD');ax.axhline(5,color='black',ls='--',lw=1,label='Chosen 5% screen');ax.set_xticks(x,labels,rotation=15);ax.set_ylabel('THD harmonics 2–5 (%)');ax.set_title('Detector-only comparison: 6 mV peak IF, 50% AM, 1 kHz tone');ax.legend(fontsize=8);fig.tight_layout();fig.savefig(OUT/'detector_comparison.svg');plt.close(fig)
+ fig,ax=plt.subplots(figsize=(9,4.5));x=np.arange(len(labels));ax.bar(x-.18,ys[0],.36,label='Original carrier drive');ax.bar(x+.18,ys[1],.36,label='One restored control; A = VDD');ax.axhline(5,color='black',ls='--',lw=1,label='Chosen 5% screen');ax.set_xticks(x,labels,rotation=15);ax.set_ylabel('THD harmonics 2–5 (%)');ax.set_title('Detector-only comparison: 6 mV peak IF, 50% AM, 1 kHz tone');ax.legend(fontsize=8);fig.tight_layout();fig.savefig(OUT/'detector_comparison.svg',metadata={'Date':None});plt.close(fig)
  print('Summarized',sum(map(len,summaries.values())),'completed receiver cases;',len(comparisons),'numerical comparisons')
 if __name__=='__main__':main()

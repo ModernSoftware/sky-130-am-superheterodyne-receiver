@@ -30,6 +30,8 @@ This approach addresses the circuit mechanism rather than adding temperature-com
 
 External RF coupling uses no additional pin because it is inserted *before* the existing RF terminal. The gate/pad obtain their DC bias internally. The nominal DC solution has RF source = 0 V and RF pad/core = 0.9 V. The real antenna tank and its source impedance still need integration; the present bench uses a 50 Ω source.
 
+Power-supply decoupling can also be external between VDD and GND without consuming analog signal pins, but does not replace signal-path or internal-bias capacitors.
+
 Moving an internal capacitor outside is generally different: both of its circuit nodes must be accessible. The existing IF pads are already drive/return/tuned-load nodes, and the audio pad is after the output buffer. Putting a capacitor at that output does not replace the detector's internal smoothing or buffer compensation. Sharing bias bypass capacitors is another possible area experiment, but it would introduce a coupling path between blocks and has not been adopted.
 
 The six analog connections remain RF input, controlled LO input (reserved for the future tank interface), audio output, IF drive, IF return and final IF tuned load. VDD/GND are separate supplies. There are still three external transformer cans.

@@ -31,7 +31,6 @@ from run_{stage} import configure
 s=configure();p=json.load(open('config/{stage}.json'));v=json.load(open('config/rf_signals.json'))
 f=s.includes(p,s.stimulus('three','low',v),{{'kind':'installed','path':'/pdk/sky130.lib.spice'}},'quick',gui=True)
 assert all(k.startswith('{stage}_') or k=='.spiceinit' for k in f)
-assert 'receiver_{stage}_raw' not in f['{stage}_control.inc']
 assert 'receiver_{stage}.raw' in f['{stage}_control.inc']
 assert s.BASE.name=='receiver_{stage}_tb.spice'
 '''

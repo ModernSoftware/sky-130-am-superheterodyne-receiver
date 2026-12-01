@@ -1,0 +1,74 @@
+[
+  {
+    "case": "nominal",
+    "rf_peak_v": 3e-05,
+    "mixer_if_peak_v": 6.625635192651088e-05,
+    "filtered_if_peak_v": 0.0004713022160459002,
+    "isolated_if_peak_v": 0.025393174133376422,
+    "before_isolation_if_peak_v": 0.026216629836863615,
+    "active_if_voltage_gain": 7.113313702641693,
+    "booster_voltage_gain": 55.6259422177433,
+    "isolation_voltage_gain": 0.9685903295499363,
+    "source_fingerprint": "cc90e0df72b220dbb355afc55fa7e1c8fb7aab5f450461101a7a2036eef3fc59"
+  },
+  {
+    "case": "low_supply",
+    "rf_peak_v": 3e-05,
+    "mixer_if_peak_v": 6.286513713104944e-05,
+    "filtered_if_peak_v": 0.00024130585078209628,
+    "isolated_if_peak_v": 0.005603115563964548,
+    "before_isolation_if_peak_v": 0.005888323689429,
+    "active_if_voltage_gain": 3.838468534301725,
+    "booster_voltage_gain": 24.40191014989631,
+    "isolation_voltage_gain": 0.9515637827491599,
+    "source_fingerprint": "814e66106c2aa5e11a9a04b633b958a68a81f12f544e7b1605ae34b47ac01b12"
+  },
+  {
+    "case": "high_supply",
+    "rf_peak_v": 3e-05,
+    "mixer_if_peak_v": 6.942952683844031e-05,
+    "filtered_if_peak_v": 0.0007596789541928613,
+    "isolated_if_peak_v": 0.06709971746247786,
+    "before_isolation_if_peak_v": 0.06873459481009526,
+    "active_if_voltage_gain": 10.941727371419416,
+    "booster_voltage_gain": 90.4784770339254,
+    "isolation_voltage_gain": 0.9762146361357864,
+    "source_fingerprint": "4e930bf8950d938eaa79db305da48c2fc2ace4fa8d37c567545f2e24c75e61e1"
+  },
+  {
+    "case": "ss_cold",
+    "rf_peak_v": 3e-05,
+    "mixer_if_peak_v": 7.677256079029777e-05,
+    "filtered_if_peak_v": 0.00017191520154313022,
+    "isolated_if_peak_v": 0.001798193955453541,
+    "before_isolation_if_peak_v": 0.0019231655105580153,
+    "active_if_voltage_gain": 2.239279239528196,
+    "booster_voltage_gain": 11.18671003666613,
+    "isolation_voltage_gain": 0.9350177847832695,
+    "source_fingerprint": "4042435e463ae2d8d652fcd8e33faf1effb0e51c58ea4d0fae9bbad31dbb4f77"
+  },
+  {
+    "case": "ss_low_cold",
+    "rf_peak_v": 3e-05,
+    "mixer_if_peak_v": 7.212701501493612e-05,
+    "filtered_if_peak_v": 5.059255676913487e-05,
+    "isolated_if_peak_v": 0.000144578794957399,
+    "before_isolation_if_peak_v": 0.00016940024731713685,
+    "active_if_voltage_gain": 0.7014369963689489,
+    "booster_voltage_gain": 3.348323511107533,
+    "isolation_voltage_gain": 0.8534745211246993,
+    "source_fingerprint": "5b2c678bcba115a7bcde9b3513409ebce0c820c040bb9c57cec170a122079405"
+  },
+  {
+    "case": "ss_low_cold_300u",
+    "rf_peak_v": 0.0003,
+    "mixer_if_peak_v": 0.0007211854717141055,
+    "filtered_if_peak_v": 0.0005059322414381966,
+    "isolated_if_peak_v": 0.0012302205114049774,
+    "before_isolation_if_peak_v": 0.0014415816802057155,
+    "active_if_voltage_gain": 0.7015286098813147,
+    "booster_voltage_gain": 2.8493572105778027,
+    "isolation_voltage_gain": 0.8533824536598047,
+    "source_fingerprint": "450b5466d065c2b9697d7a683a14fb452afa67be85462a2f9ec7129eaa6b8eed"
+  }
+]
