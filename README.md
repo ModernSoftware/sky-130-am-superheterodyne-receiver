@@ -2,7 +2,7 @@
 
 An open-source TinyTapeout receiver project with MOS active circuits on chip and tuned passive components off chip. We are building and verifying it in stages.
 
-**Stage 03 development is on `stage/03-gain-bias`: physical SKY130 passives, bounded IF gain, a carrier-derived product detector and a buffered audio output.** See the [Stage 03 guide](docs/stage03/README.md) and open `xschem/receiver_stage03_tb.sch`. Its six analog connections and three external transformers match Stage 02. The estimated area targets four tiles; fit is not yet demonstrated in layout. **PR #3 remains a draft: low-supply/slow-cold distortion fails the chosen screen, and no-RF validation remains incomplete.**
+**Stage 03 follow-up is on `stage/03-gain-bias`: [detector and capacitor-area rework](docs/stage03/rework/README.md).** The preferred candidate retains linear IF isolation, changes the detector carrier drive and reduces internal capacitance from 71 pF to 53 pF. Open `xschem/receiver_stage03c_tb.sch` after preparing its separate includes. Initial nominal, low/high-supply and slow/cold distortion screens pass; full validation is still in progress and **PR #3 remains a draft**. The earlier Stage 03 experiment is preserved in `receiver_stage03_tb.sch`.
 
 **Stage 02 adds a SKY130 MOS mixer driven by a controlled test LO to the existing three-transformer 455 kHz IF filter, MOS detector and high-impedance audio output.** Changing the LO selects a station and recovers its audio tone. The actual tracking oscillator and antenna front end are still future work. Gain and bias limitations remain open: this is a transistor-level feasibility experiment, not a tapeout-ready design.
 

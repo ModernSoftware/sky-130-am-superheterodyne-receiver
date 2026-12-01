@@ -7,6 +7,8 @@ def configure():
  sim.BASE=sim.ROOT/'xschem/simulation/receiver_stage03c_tb.spice'
  sim.OUT=sim.ROOT/'docs/stage03/rework/isolated_receiver'
  sim.WORK=sim.ROOT/'build/stage03c'
+ sim.NODES[3]='xic1.xcore.xif.isolated'
+ sim.VECTORS=' '.join(f'v({n})' for n in sim.NODES)+' i(VSUPPLY)'
  sim.regenerate=regenerate
  return sim
 if __name__=='__main__':configure().main()

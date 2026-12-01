@@ -1,6 +1,13 @@
 # Detector and capacitor-area rework
 
-This directory records the follow-up to the failed Stage 03 supply/cold tests. **Development checkpoint: do not merge or treat these candidates as a qualified receiver.** Completed results, including failures, remain in the linked JSON files. Long numerical controls and the isolated candidate are still being evaluated at this checkpoint.
+This directory records the follow-up to the failed Stage 03 supply/cold tests. **Stage 03c, retaining linear IF isolation, is the preferred candidate. PR #3 remains a draft while full numerical/no-RF validation runs.** Open `xschem/receiver_stage03c_tb.sch`; preparation commands are in [running.md](running.md).
+
+- [All completed Stage 03c receiver results](isolated_receiver_results.md)
+- [Detector mechanism, capacitor/pin accounting and area](design.md)
+- [Numerical comparisons](numerical_comparisons.json)
+- [Direct-path comparison, including its failure](receiver_results.md)
+
+![Preferred candidate with three external IF cans](schematics_isolated/receiver_board.svg)
 
 ## What changed
 
@@ -19,14 +26,20 @@ Stage 03b contains **53 pF**, versus 71 pF previously. Its planning estimate is 
 
 ## Completed evidence at this checkpoint
 
-Stage 03b at 30 µV peak RF, 50% modulation, 1 kHz audio:
+At 30 µV peak RF, 50% modulation and 1 kHz audio:
 
-| Condition | THD2..5 | Disposition |
-|---|---:|---|
-| Typical, 1.8 V, 27 °C | 0.410% | Pass |
-| Typical, 1.71 V, 27 °C | 5.082% | **Fail** (<5% chosen screen) |
-| Typical, 1.89 V, 27 °C | 2.115% | Pass |
-| Slow MOS, 1.8 V, −20 °C | 0.834% | Pass |
+| Condition | Previous Stage 03 THD2..5 | Preferred Stage 03c THD2..5 |
+|---|---:|---:|
+| Typical, 1.8 V, 27 °C | 0.777% | 0.373% |
+| Typical, 1.71 V, 27 °C | 12.82% | 3.236% |
+| Typical, 1.89 V, 27 °C | 1.32% | 0.868% |
+| Slow MOS, 1.8 V, −20 °C | 15.92% | 0.490% |
+
+All four initial Stage 03c distortion screens pass. Stage 03b without isolation produced 5.082% at low supply and is not selected. Stage 03c has 53 pF of on-chip capacitance and a 55,556 µm² planning estimate, leaving about 19,594 µm² within the existing four-tile planning rectangle. Actual layout fit is unproven.
+
+Nominal audio drops from 5.31 to 2.64 mV peak; nominal supply current remains about 361 µA. Supply/process-dependent gain remains unresolved. This is a distortion/area improvement, not a gain-regulated receiver.
+
+![Controlled detector comparison](detector_comparison.svg)
 
 The original corresponding low-supply and slow/cold results were 12.82% and 15.92%. These improvements do not establish a minimum detectable RF signal, gain regulation, noise performance or full PVT coverage. Typical R/C and zero mismatch are used in MOS corner tests. Supply/process still strongly affect gain. Fixed-IF trials at 2 mV also expose a weak-carrier distortion limit.
 
@@ -34,10 +47,10 @@ The original corresponding low-supply and slow/cold results were 12.82% and 15.9
 
 - [Focused detector results](detector/): every accepted simulation has full settings, solver/model provenance, source fingerprint and runtime.
 - [Direct full receiver](receiver/), [isolated full receiver](isolated_receiver/).
-- [Area estimate](area.json) and [device inventory](device_inventory.csv).
-- [Wired schematics](schematics/).
+- [Preferred area estimate](area_isolated.json) and [device inventory](device_inventory_isolated.csv).
+- [Preferred wired schematics](schematics_isolated/).
 - [Running instructions](running.md).
 
-The first unseeded supply/envelope probes encountered DC operating-point arithmetic errors in the nonlinear resistor model and are not accepted measurements. Successful versions add `.nodeset` initial guesses for the DC Newton solve; they still solve the operating point and do not use `uic` or force the transient waveform. An earlier full-chain no-RF probe of the unselected large-capacitor prototype was interrupted and supplies no pass. The completed candidate controls must be judged independently.
+The first unseeded supply/envelope probes encountered DC operating-point arithmetic errors in the nonlinear resistor model and are not accepted measurements. Successful versions add `.nodeset` initial guesses for the DC Newton solve; they still solve the operating point and do not use `uic` or force the transient waveform. An earlier full-chain no-RF probe of the unselected large-capacitor prototype was interrupted and supplies no pass. The direct-path full precision probes were also stopped after the direct candidate failed its low-supply screen and the isolated candidate was selected; they supply no pass. The completed Stage 03c controls must be judged independently.
 
 THD here includes harmonics 2–5 only. Three-station tests use 20 kHz spacing, not the 9/10 kHz broadcast-channel plan. Negative controls test deterministic simulation activity, not thermal/flicker noise. There is no physical layout, extraction, mismatch/noise signoff or speaker driver.

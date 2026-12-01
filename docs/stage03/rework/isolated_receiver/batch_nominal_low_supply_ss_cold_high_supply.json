@@ -1,0 +1,18 @@
+{
+  "nominal": {
+    "pass": true,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+  },
+  "low_supply": {
+    "pass": true,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+  },
+  "ss_cold": {
+    "pass": true,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+  },
+  "high_supply": {
+    "pass": true,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+  }
+}

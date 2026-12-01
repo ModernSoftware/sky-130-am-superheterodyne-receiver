@@ -1,4 +1,6 @@
-# Stage 03 validation decision
+# Historical Stage 03 validation decision
+
+**Follow-up:** this page records the previous circuit. See the [rework candidate and current results](rework/README.md) for Stage 03b/03c. The old measurements below are retained unchanged.
 
 **Keep PR #3 as a draft. The nominal experiment works, but Stage 03 has not passed its operating-range and no-RF gates. Resolve these before adding the physical LO.**
 
