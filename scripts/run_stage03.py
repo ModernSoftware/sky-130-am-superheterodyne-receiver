@@ -39,14 +39,17 @@ PROFILES = {
     'precision': {'step': 20e-9, 'start': .0005},
     'gear': {'step': 20e-9, 'start': .0005},
     'gear_reference': {'step': 5e-9, 'start': .001},
+    'gear_precision': {'step': 20e-9, 'start': .0005},
 }
+STRICT_PROFILES = ('fine', 'precision', 'gear_precision')
 STRICT_OPTIONS = '.options reltol=1e-5 vntol=1e-8 abstol=1e-14 chgtol=1e-16\n'
 STATIONS = ('LOW', 'WANTED', 'HIGH')
 NODES = ['src', 'xic1.xcore.mix_out', 'xic1.if_out',
-         'xic1.xcore.xif.det_in', 'audio', 'xic1.lo_in',
+         'xic1.xcore.xif.isolated', 'audio', 'xic1.lo_in',
          'xic1.xcore.xmix.lo_a', 'xic1.xcore.xmix.lo_b',
          'xic1.xcore.xmix.tail', 'xic1.xcore.xmix.nb', 'xic1.xcore.xmix.vb',
-         'xic1.xcore.xif.limited', 'xic1.xcore.xif.xdet.lp2', 'xic1.audio_core']
+         'xic1.xcore.xif.limited', 'xic1.xcore.xif.xdet.lp2', 'xic1.audio_core',
+         'xic1.xcore.xif.det_in']
 VECTORS = ' '.join(f'v({n})' for n in NODES) + ' i(VSUPPLY)'
 BAD = r'(?im)^\s*(?:error[: ]|fatal|timestep too small|doanalyses:|run simulation\(s\) aborted)|coupling.*(?:invalid|not positive)'
 
@@ -114,7 +117,7 @@ plot audio_peak xlimit 500 20k'''
 
 def includes(p, s, model, profile, corner='tt', gui=False):
     return {
-        'stage03_params.inc': parameters(p) + ('.options method=gear maxord=2\n' if profile.startswith('gear') else '') + (STRICT_OPTIONS if profile in ('fine', 'precision') else ''),
+        'stage03_params.inc': parameters(p) + ('.options method=gear maxord=2\n' if profile.startswith('gear') else '') + (STRICT_OPTIONS if profile in STRICT_PROFILES else ''),
         'stage03_signals.inc': parameters(s) + '.func amwave(a,m,fc,fm,t) {a*(1+m*cos(2*pi*fm*t))*sin(2*pi*fc*t)}\n',
         'stage03_models.inc': include_text(model, corner) + passives_stage03.include_text(model) + passives_stage03.WRAPPERS,
         'stage03_control.inc': control(gui_body(profile) if gui else transient_body(profile)),
@@ -246,7 +249,7 @@ def analyze(work, p, s, station, profile, provenance, filename='time.dat'):
         bias[node] = {'min_v': float(d[:, i].min()), 'mean_v': mean, 'max_v': float(d[:, i].max())}
     trap = np.trapezoid if hasattr(np, 'trapezoid') else np.trapz
     result = {'profile': profile, 'parameters': p, 'signals': s, 'selected_station': station.lower(),
-              'solver_options': STRICT_OPTIONS.strip() if profile in ('fine', 'precision') else ('Gear order <=2; reltol=1e-3' if profile.startswith('gear') else 'trapezoidal; reltol=1e-3'),
+              'solver_options': ('Gear order <=2; ' if profile.startswith('gear') else 'trapezoidal; ') + (STRICT_OPTIONS.strip() if profile in STRICT_PROFILES else 'reltol=1e-3'),
               'provenance': provenance, 'audio_tone_hz': fm, 'audio_peak_v': wanted,
               'audio_dc_v': float(u[:, 4].mean()), 'audio_above_1uv_reporting_floor': ratio_valid,
               'harmonic_ratio_2_to_5_percent': float(np.linalg.norm(harmonics)/wanted*100) if ratio_valid else None,

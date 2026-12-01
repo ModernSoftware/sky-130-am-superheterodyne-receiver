@@ -66,18 +66,35 @@ C {devices/lab_pin.sym} 800 440 0 0 {name=l13 lab=VDD}
 C {devices/lab_pin.sym} 800 560 0 0 {name=l14 lab=VGND}
 C {devices/lab_pin.sym} 1400 440 0 0 {name=l15 lab=VDD}
 C {devices/lab_pin.sym} 1400 560 0 0 {name=l16 lab=VGND}
-N 1640 500 1640 760 {}
-N 1640 760 1710 760 {}
-C {carrier_limiter_s3.sym} 1810 760 0 0 {name=XLIMIT }
-N 1910 760 2080 760 {}
-N 2080 760 2080 600 {}
-N 2080 600 2170 600 {}
-N 1710 500 2170 500 {}
-C {product_detector_s3.sym} 2300 540 0 0 {name=XDET }
-N 2430 540 2570 540 {}
-C {devices/opin.sym} 2570 540 0 0 {name=p17 lab=AUDIO}
-C {devices/lab_pin.sym} 1810 690 0 0 {name=l18 lab=VDD}
-C {devices/lab_pin.sym} 1810 830 0 0 {name=l19 lab=VGND}
-C {devices/lab_pin.sym} 2080 760 0 0 {name=l20 lab=limited}
-C {devices/lab_pin.sym} 2300 420 0 0 {name=l21 lab=VDD}
-C {devices/lab_pin.sym} 2300 660 0 0 {name=l22 lab=VGND}
+C {devices/lab_pin.sym} 1740 460 0 0 {name=bulk_s3_5 lab=VGND}
+C {stage03_res.sym} 1740 500 3 0 {name=RISIN value=\{RISO\} m=1}
+N 1770 500 1840 500 {}
+C {cmos_gain_s3.sym} 1900 500 0 0 {name=XISOBUF }
+N 1960 500 2670 500 {}
+C {devices/lab_pin.sym} 2080 500 0 0 {name=l17 lab=isolated}
+N 1800 500 1800 320 {}
+N 1800 320 1870 320 {}
+C {devices/lab_pin.sym} 1900 360 0 0 {name=bulk_s3_6 lab=VGND}
+C {stage03_res.sym} 1900 320 1 0 {name=RISFB value=\{RISO\} m=1}
+N 1930 320 2020 320 {}
+N 2020 320 2020 500 {}
+C {devices/lab_pin.sym} 1900 440 0 0 {name=l18 lab=VDD}
+C {devices/lab_pin.sym} 1900 560 0 0 {name=l19 lab=VGND}
+N 1600 500 1600 800 {}
+N 1600 800 1710 800 {}
+C {carrier_limiter_s3.sym} 1810 800 0 0 {name=XLIMIT }
+N 1910 800 2480 800 {}
+N 2480 800 2480 580 {}
+N 2480 580 2670 580 {}
+N 1910 835 2540 835 {}
+N 2540 835 2540 620 {}
+N 2540 620 2670 620 {}
+C {product_detector_s3.sym} 2800 540 0 0 {name=XDET }
+N 2930 540 3070 540 {}
+C {devices/opin.sym} 3070 540 0 0 {name=p20 lab=AUDIO}
+C {devices/lab_pin.sym} 1810 730 0 0 {name=l21 lab=VDD}
+C {devices/lab_pin.sym} 1810 870 0 0 {name=l22 lab=VGND}
+C {devices/lab_pin.sym} 2480 800 0 0 {name=l23 lab=limited}
+C {devices/lab_pin.sym} 2540 835 0 0 {name=l24 lab=limiter_first}
+C {devices/lab_pin.sym} 2800 420 0 0 {name=l25 lab=VDD}
+C {devices/lab_pin.sym} 2800 660 0 0 {name=l26 lab=VGND}

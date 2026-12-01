@@ -15,8 +15,11 @@ class Stage03Tests(unittest.TestCase):
   chip=self.b['receiver_stage03_chip'];self.assertEqual(chip.splitlines()[0].split(),[f'io_a{i}' for i in range(6)]+['VDD','VGND'])
   self.assertEqual(len(re.findall(r'(?m)^XP\d ',chip)),6)
  def test_amplitude_and_carrier_are_separate(self):
-  core=self.b['receiver_if_s3'];self.assertIn('XLIMIT det_in limited VDD VGND carrier_limiter_s3',core)
-  self.assertIn('XDET det_in limited AUDIO VDD VGND product_detector_s3',core)
+  core=self.b['receiver_if_s3'];self.assertIn('XLIMIT det_in limited limiter_first VDD VGND carrier_limiter_s3',core)
+  self.assertIn('XDET isolated limited limiter_first AUDIO VDD VGND product_detector_s3',core)
+  self.assertIn('XISOBUF net5 isolated VDD VGND cmos_gain_s3',core)
+  self.assertIn('XRISFB isolated net5 VGND stage03_res RVAL={RISO}',core)
+  self.assertNotIn('lo_buffer',self.b['if_product_s3'])
   self.assertIn('XBUF lp2 AUDIO AUDIO VDD VGND audio_buffer_s3',self.b['product_detector_s3'])
  def test_silicon_has_physical_passives_and_no_ideal_actives(self):
   for name,body in self.b.items():

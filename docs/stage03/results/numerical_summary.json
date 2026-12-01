@@ -1,9 +1,1 @@
-{
-  "nominal_quick_vs_reference": {
-    "audio_peak_v_difference_db": 0.01185073838429881,
-    "mixer_if_peak_v_difference_db": 0.013704922139079928,
-    "filtered_if_peak_v_difference_db": 0.04914631093434339,
-    "harmonic_ratio_difference_percentage_points": 0.026790762092944176,
-    "pass": true
-  }
-}
+{}

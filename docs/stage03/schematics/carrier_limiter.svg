@@ -162,6 +162,7 @@ text {font-family: Sans-Serif;}
 <text fill="#222222"  xml:space="preserve" font-size="32.3556" transform="translate(244.444, 1133.16)" >Limiting here does not replace the linear IF signal path.</text>
 <text fill="#0044ee"  xml:space="preserve" font-size="38.1333" transform="translate(163.726, 748.514)" >IN</text>
 <text fill="#0044ee"  xml:space="preserve" font-size="38.1333" transform="translate(2000, 748.514)" >OUT</text>
+<text fill="#0044ee"  xml:space="preserve" font-size="38.1333" transform="translate(2000, 970.736)" >FIRST</text>
 <text fill="#0044ee"  xml:space="preserve" font-size="38.1333" transform="translate(794.118, 505.458)" >VGND</text>
 <text fill="#0044ee"  xml:space="preserve" font-size="38.1333" transform="translate(888.542, 613.792)" >VDD</text>
 <text fill="#0044ee"  xml:space="preserve" font-size="38.1333" transform="translate(1469.2, 616.57)" >VDD</text>
@@ -221,6 +222,9 @@ text {font-family: Sans-Serif;}
 <path class="l5" d="M1955.56 733.333L1975 733.333"/>
 <path class="l5" d="M1994.44 733.333L1986.11 722.222L1966.67 722.222L1975 733.333L1966.67 744.444L1986.11 744.444L1994.44 733.333"/>
 <path class="l5" d="M1952.78 730.556L1958.33 730.556L1958.33 736.111L1952.78 736.111L1952.78 730.556z"/>
+<path class="l5" d="M1955.56 955.556L1975 955.556"/>
+<path class="l5" d="M1994.44 955.556L1986.11 944.444L1966.67 944.444L1975 955.556L1966.67 966.667L1986.11 966.667L1994.44 955.556"/>
+<path class="l5" d="M1952.78 952.778L1958.33 952.778L1958.33 958.333L1952.78 958.333L1952.78 952.778z"/>
 <path class="l5" d="M841.667 486.111L847.222 486.111L847.222 491.667L841.667 491.667L841.667 486.111z"/>
 <path class="l5" d="M905.556 394.444L916.667 394.444L916.667 405.556L905.556 405.556L905.556 394.444z"/>
 <path class="l5" d="M772.222 394.444L783.333 394.444L783.333 405.556L772.222 405.556L772.222 394.444z"/>
@@ -237,10 +241,13 @@ text {font-family: Sans-Serif;}
 <path class="l1" d="M466.667 733.333L711.111 733.333"/>
 <path class="l1" d="M977.778 733.333L1377.78 733.333"/>
 <path class="l1" d="M1644.44 733.333L1955.56 733.333"/>
+<path class="l1" d="M1111.11 733.333L1111.11 955.556"/>
+<path class="l1" d="M1111.11 955.556L1955.56 955.556"/>
 <path class="l1" d="M577.778 400L577.778 733.333"/>
 <path class="l1" d="M577.778 400L777.778 400"/>
 <path class="l1" d="M911.111 400L1111.11 400"/>
 <path class="l1" d="M1111.11 400L1111.11 733.333"/>
 <circle class="l1" cx="577.778" cy="733.333" r="8.88889"/>
+<circle class="l1" cx="1111.11" cy="733.333" r="8.88889"/>
 <circle class="l1" cx="1111.11" cy="733.333" r="8.88889"/>
 </svg>

@@ -5,8 +5,8 @@ V {}
 S {}
 E {}
 
-T {Balanced MOS IF product detector: RF pair, switching quad, self-contained bias and complementary LO drive} 30 -600 0 0 0.43 0.43 {}
-T {No ideal multiplier or external bias source. LO source is a test fixture at the chip pin.
+T {Balanced MOS IF product detector: RF pair, switching quad, self-contained bias; two carrier phases arrive from the limiter} 30 -600 0 0 0.43 0.43 {}
+T {No ideal multiplier or external bias source. Carrier phases are generated inside the chip.
 Crossed output wires connect only where a junction is drawn; LO phase labels avoid long crossing gate wires.} 30 -540 0 0 0.27 0.27 {}
 N 300 -360 2100 -360 {}
 C {devices/iopin.sym} 1600 -360 0 0 {name=p1 lab=VDD}
@@ -120,19 +120,13 @@ N 100 830 100 980 {}
 N 100 980 2100 980 {}
 N 870 830 870 980 {}
 C {devices/iopin.sym} 1500 980 0 0 {name=p26 lab=VGND}
-C {devices/ipin.sym} 1720 100 0 0 {name=p27 lab=LO}
+C {devices/ipin.sym} 1720 100 0 0 {name=phase_a lab=lo_a}
 N 1720 100 1840 100 {}
-C {lo_buffer.sym} 1900 100 0 0 {name=XLO1 }
-N 1960 100 2140 100 {}
-C {devices/lab_pin.sym} 2030 100 0 0 {name=l28 lab=lo_a}
-C {lo_buffer.sym} 2200 100 0 0 {name=XLO2 }
-N 2260 100 2380 100 {}
-C {devices/lab_pin.sym} 2380 100 0 1 {name=l29 lab=lo_b}
-C {devices/lab_pin.sym} 1900 40 0 0 {name=l30 lab=VDD}
-C {devices/lab_pin.sym} 1900 160 0 0 {name=l31 lab=VGND}
-C {devices/lab_pin.sym} 2200 40 0 0 {name=l32 lab=VDD}
-C {devices/lab_pin.sym} 2200 160 0 0 {name=l33 lab=VGND}
-T {OUT is one loaded mixer output; mix_neg remains internally terminated. Only RF and LO cross the chip boundary.
+C {devices/lab_pin.sym} 1840 100 0 1 {name=phase_alab lab=lo_a}
+C {devices/ipin.sym} 1720 220 0 0 {name=phase_b lab=lo_b}
+N 1720 220 1840 220 {}
+C {devices/lab_pin.sym} 1840 220 0 1 {name=phase_blab lab=lo_b}
+T {OUT is one loaded mixer output; mix_neg remains internally terminated. All product-detector signal connections remain inside the chip.
 R/C use SKY130 MIM and poly models; geometry is provisional. Matched MOS instances do not imply measured LO isolation or mismatch tolerance.} 30 1080 0 0 0.28 0.28 {}
 
 C {stage03_cap.sym} 500 720 0 0 {name=CSH value=\{CDSH\} m=1}

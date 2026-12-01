@@ -211,8 +211,11 @@ XCGAIN net3 boost1 stage03_cap CVAL={CI}
 XRGAIN net4 net3 VGND stage03_res RVAL={RGAIN}
 XBOOST2 net4 det_in VDD VGND if_booster
 XRBOOST2 det_in net4 VGND stage03_res RVAL={RGBACK}
-XLIMIT det_in limited VDD VGND carrier_limiter_s3
-XDET det_in limited AUDIO VDD VGND product_detector_s3
+XRISIN det_in net5 VGND stage03_res RVAL={RISO}
+XISOBUF net5 isolated VDD VGND cmos_gain_s3
+XRISFB isolated net5 VGND stage03_res RVAL={RISO}
+XLIMIT det_in limited limiter_first VDD VGND carrier_limiter_s3
+XDET isolated limited limiter_first AUDIO VDD VGND product_detector_s3
 .ends
 
 
@@ -278,31 +281,33 @@ XMN OUT IN VGND VGND sky130_fd_pr__nfet_01v8 w={WB} l={LB} ad={WB*0.29} as={WB*0
 .ends
 
 
-* expanding   symbol:  carrier_limiter_s3.sym # of pins=4
+* expanding   symbol:  carrier_limiter_s3.sym # of pins=5
 ** sym_path: carrier_limiter_s3.sym
 ** sch_path: carrier_limiter_s3.sch
-.subckt carrier_limiter_s3 IN OUT VDD VGND
+.subckt carrier_limiter_s3 IN OUT FIRST VDD VGND
 *.ipin IN
 *.opin OUT
+*.opin FIRST
 *.iopin VDD
 *.iopin VGND
 XCLIM net1 IN stage03_cap CVAL={CLIM}
-XL1 net1 net2 VDD VGND lo_buffer
-XL2 net2 OUT VDD VGND lo_buffer
-XRFB net2 net1 VGND stage03_res RVAL={RLIM}
+XL1 net1 FIRST VDD VGND lo_buffer
+XL2 FIRST OUT VDD VGND lo_buffer
+XRFB FIRST net1 VGND stage03_res RVAL={RLIM}
 .ends
 
 
-* expanding   symbol:  product_detector_s3.sym # of pins=5
+* expanding   symbol:  product_detector_s3.sym # of pins=6
 ** sym_path: product_detector_s3.sym
 ** sch_path: product_detector_s3.sch
-.subckt product_detector_s3 SIG CARRIER AUDIO VDD VGND
+.subckt product_detector_s3 SIG CARRIER FIRST AUDIO VDD VGND
 *.ipin SIG
 *.ipin CARRIER
+*.ipin FIRST
 *.iopin VDD
 *.iopin VGND
 *.opin AUDIO
-XPRODUCT SIG CARRIER raw VDD VGND if_product_s3
+XPRODUCT SIG FIRST CARRIER raw VDD VGND if_product_s3
 XRLP1 lp1 raw VGND stage03_res RVAL={RDLP}
 XRLP2 lp2 lp1 VGND stage03_res RVAL={RDLP}
 XCLP1 lp1 VGND stage03_cap CVAL={CDLP}
@@ -312,15 +317,16 @@ XBUF lp2 AUDIO AUDIO VDD VGND audio_buffer_s3
 .ends
 
 
-* expanding   symbol:  if_product_s3.sym # of pins=5
+* expanding   symbol:  if_product_s3.sym # of pins=6
 ** sym_path: if_product_s3.sym
 ** sch_path: if_product_s3.sch
-.subckt if_product_s3 RF LO OUT VDD VGND
+.subckt if_product_s3 RF lo_a lo_b OUT VDD VGND
 *.iopin VDD
 *.opin OUT
 *.ipin RF
 *.iopin VGND
-*.ipin LO
+*.ipin lo_a
+*.ipin lo_b
 XRLP VDD OUT VGND stage03_res RVAL={RDMIX}
 XRLN VDD mix_neg VGND stage03_res RVAL={RDMIX}
 XS1 OUT lo_a rf_d1 VGND sky130_fd_pr__nfet_01v8 w={WSW} l={LSW} ad={WSW*.29} as={WSW*.29} pd={2*(WSW+.29)}
@@ -345,8 +351,6 @@ XBIAS nb nb VGND VGND sky130_fd_pr__nfet_01v8 w={WBIASMIX} l={LBIASMIX} ad={WBIA
 + pd={2*(WBIASMIX+.29)} ps={2*(WBIASMIX+.29)} nf=1 m=1
 XTAIL tail nb VGND VGND sky130_fd_pr__nfet_01v8 w={WTAILMIX} l={LBIASMIX} ad={WTAILMIX*.29} as={WTAILMIX*.29}
 + pd={2*(WTAILMIX+.29)} ps={2*(WTAILMIX+.29)} nf=1 m=1
-XLO1 LO lo_a VDD VGND lo_buffer
-XLO2 lo_a lo_b VDD VGND lo_buffer
 XCSH rf_gate VGND stage03_cap CVAL={CDSH}
 .ends
 

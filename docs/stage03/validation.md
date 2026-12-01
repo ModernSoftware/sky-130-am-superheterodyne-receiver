@@ -1,27 +1,25 @@
 # Stage 03 validation status
 
-The circuit improves the previously observed detector overload and audio-load bias problems. It is still a development experiment. Do not merge it as a completed validation milestone until the no-input numerical checks are resolved.
+**Draft — the full-receiver negative-control and numerical regressions remain open.** The current revision includes linear-path isolation and direct use of the limiter's two carrier phases. Earlier measurements are retained separately under [diagnostics](diagnostics/README.md).
 
-## Completed checks
+## What changed after the first screens
 
-- Xschem-generated netlist agrees with the checked-in hierarchy; 18 source/analysis tests pass.
-- Six analog pins and all three external transformer models are preserved. Earlier circuit files are unchanged.
-- Normal reception and all three station selections recover their assigned audio tones. The low-station run uses 4 kHz, matching the user's recent GUI test.
-- Buffer-only DC, AC-loop and input-step tests pass for seven load/corner combinations. Minimum phase margin is about 75 degrees; maximum tested DC tracking error is about 2.6 mV.
-- Nominal quick versus reference receiver amplitudes differ by at most 0.05 dB; harmonic ratio differs by about 0.027 percentage points.
-- Typical-supply, high/low-supply, 10 kΩ-load, fast/hot and slow/cold operating-point results are recorded. They are a selected screen, not an exhaustive PVT/noise/mismatch signoff.
-- Saving only measurement vectors produces exactly the same short-run sampled traces as saving all internal vectors.
+The initial Stage 03 circuit improved high-supply distortion and audio loading, but showed no-input activity. A shorter strict-tolerance test reproduced activity with a constant DC input to the post-IF chain. An ideal isolation buffer strongly suppressed it. A physical CMOS inverter with resistive feedback, together with removal of two redundant product-carrier inverters, made the isolated DC-input test quiet.
 
-## Numerical issue under investigation
+The revised full-receiver prototype recovered the 1 kHz tone at about 5.3 mV peak and 0.54% THD2..5. Its default-tolerance no-RF run still showed residual bursts. Those facts support further investigation; they do not establish full-chain stability or prove that the remaining residuals are numerical. The wired Xschem netlist was checked against this prototype after local node/parameter renaming.
 
-With no RF applied but the controlled LO running, the default KLU/trapezoidal simulation produces a large, nonstationary detector bias jump. FFT and fitted-amplitude checks disagree. Using SPARSE/trapezoidal or KLU/Gear removes that jump but leaves smaller deterministic residuals. These runs fail the chosen negative-control screen (every 500 Hz bin from 500 Hz to 20 kHz below 1 µV peak).
+## Current checks
 
-The failed traces are retained deliberately. A Fourier bin in a drifting waveform is not a recovered broadcast tone. There is no transient device-noise source in these runs, so the residuals are not a demonstrated physical receiver noise floor. Tighter-tolerance normal/no-RF/LO-off runs are the next check; merely selecting the best-looking solver result is not sufficient.
+- Xschem/netlist agreement and 18 source/analysis tests pass.
+- Six analog pins and all three external transformer models are preserved. Earlier Stage 01/02 circuit files are unchanged.
+- The audio buffer is unchanged from the seven passing DC/AC/input-step load/corner screens. Minimum phase margin is about 75 degrees; maximum tested DC tracking error is about 2.6 mV.
+- Saving only measurement vectors gives exactly the same short-run traces as saving every internal vector in the current hierarchy.
+- Full-chain strict-tolerance normal/no-RF controls and station-selection/supply/load screens are being recorded for this revision. Only completed runs appear in [results](results.md); absence is not a pass.
 
-## Remaining design limits
+The precision profiles are deliberately more expensive. A failed default-tolerance control must not be hidden by only publishing a clean tone or changing the acceptance threshold. A Fourier bin in a drifting waveform is not a received tone, and these deterministic transients are not thermal/flicker-noise measurements.
 
-Overall gain still varies with supply and MOS corner. The slow/cold result is about 0.65 mV peak; the fast/hot result is about 16.2 mV peak. Low-supply distortion is near the chosen 5% screen. AGC, input dynamic range and sensitivity remain open.
+## Area and remaining receiver work
 
-The present planning estimate is about 65,900 µm² against a four-tile area of about 75,150 µm². It leaves approximately 9,250 µm² for the real LO and integration overhead, by assumptions rather than layout. Two tiles is not credible for the current 71 pF capacitor inventory. Actual fit, segmented passives, DRC/LVS and extracted behavior remain unverified.
+The hierarchy-derived planning estimate is approximately **66,800 µm²**, against about 75,150 µm² for four analog tiles. It leaves about 8,300 µm² for the real LO and integration overhead by assumptions rather than layout. The 71 pF MIM inventory alone occupies about 35,290 µm²; two tiles is not credible for this topology. Actual fit, passive segmentation, DRC/LVS and extracted behavior remain unverified.
 
-Keep the branch and draft PR as the complete, reviewable record. Physical LO development should follow resolution of the numerical control and an initial four-tile floorplan check.
+Gain regulation, input dynamic range, noise/mismatch, transformer/pad variation, terminal stress, the tracking oscillator and RF antenna network remain open. Keep the PR as a draft until the negative-control/numerical results support a clear decision. The real LO should follow resolution of that gate and an initial four-tile floorplan check.

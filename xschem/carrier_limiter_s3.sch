@@ -15,15 +15,18 @@ N 360 0 540 0 {}
 C {lo_buffer.sym} 600 0 0 0 {name=XL2 }
 N 660 0 800 0 {}
 C {devices/opin.sym} 800 0 0 0 {name=p2 lab=OUT}
+N 420 0 420 100 {}
+N 420 100 800 100 {}
+C {devices/opin.sym} 800 100 0 0 {name=p3 lab=FIRST}
 N 180 0 180 -150 {}
 N 180 -150 270 -150 {}
 C {devices/lab_pin.sym} 300 -110 0 0 {name=bulk_s3_0 lab=VGND}
 C {stage03_res.sym} 300 -150 1 0 {name=RFB value=\{RLIM\} m=1}
 N 330 -150 420 -150 {}
 N 420 -150 420 0 {}
-C {devices/iopin.sym} 300 -60 0 0 {name=p3 lab=VDD}
-C {devices/lab_pin.sym} 600 -60 0 0 {name=l4 lab=VDD}
-C {devices/iopin.sym} 300 60 0 0 {name=p5 lab=VGND}
-C {devices/lab_pin.sym} 600 60 0 0 {name=l6 lab=VGND}
+C {devices/iopin.sym} 300 -60 0 0 {name=p4 lab=VDD}
+C {devices/lab_pin.sym} 600 -60 0 0 {name=l5 lab=VDD}
+C {devices/iopin.sym} 300 60 0 0 {name=p6 lab=VGND}
+C {devices/lab_pin.sym} 600 60 0 0 {name=l7 lab=VGND}
 T {The AM amplitude follows a separate path to the product detector.
 Limiting here does not replace the linear IF signal path.} 30 150 0 0 0.28 0.28 {}
