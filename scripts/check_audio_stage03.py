@@ -35,7 +35,7 @@ wrdata step.dat v(IN) v(OUT) v(PAD)''')+'\n.end\n'
  for i in crossings:
   a=-g[i]/(g[i+1]-g[i]);margins.append({'frequency_hz':float(np.exp(np.log(f[i])*(1-a)+np.log(f[i+1])*a)), 'phase_margin_deg':float(180+phase[i]*(1-a)+phase[i+1]*a)})
  dc=np.loadtxt(w/'dc.dat',skiprows=1);step=np.loadtxt(w/'step.dat',skiprows=1)
- result={'corner':corner,'vdd':vdd,'temperature_c':temp,'load_ohm':load,'pad_load_f':cap,'unity_crossings':margins,
+ result={'provenance':{k:v for k,v in model.items() if k!='path'} | s.passives_stage03.provenance(model), 'parameters':p, 'corner':corner,'vdd':vdd,'temperature_c':temp,'load_ohm':load,'pad_load_f':cap,'unity_crossings':margins,
  'max_dc_tracking_error_v':float(abs(dc[:,1]-dc[:,2]).max()),'dc_input_range_v':[.55,1.05],
  'pad_dc_divider':load/(load+500), 'step_output_range_v':[float(step[:,2].min()),float(step[:,2].max())],
  'final_step_error_v':float(abs(step[-1,2]-step[-1,1])),

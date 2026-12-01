@@ -2,6 +2,8 @@
 
 An open-source TinyTapeout receiver project with MOS active circuits on chip and tuned passive components off chip. We are building and verifying it in stages.
 
+**Stage 03 development is on `stage/03-gain-bias`: physical SKY130 passives, bounded IF gain, a carrier-derived product detector and a buffered audio output.** See the [Stage 03 guide](docs/stage03/README.md) and open `xschem/receiver_stage03_tb.sch`. Its six analog connections and three external transformers match Stage 02. The estimated area targets four tiles; fit is not yet demonstrated in layout.
+
 **Stage 02 adds a SKY130 MOS mixer driven by a controlled test LO to the existing three-transformer 455 kHz IF filter, MOS detector and high-impedance audio output.** Changing the LO selects a station and recovers its audio tone. The actual tracking oscillator and antenna front end are still future work. Gain and bias limitations remain open: this is a transistor-level feasibility experiment, not a tapeout-ready design.
 
 ![Wired external board and TinyTapeout chip](docs/stage02/schematics/receiver_board.svg)
@@ -27,6 +29,6 @@ python scripts/run_stage02.py --raw-models _deps/sky130_fd_pr --case three --sta
 
 This requires ngspice on PATH. Use `--pdk-library` for your installed SKY130A library instead of the pinned MOS-only fallback; see the running guide. Published plots and measurements are in `docs/stage02/results/` and the preserved Stage 01 `docs/results/`, so you do not need to rerun simulations to review them.
 
-The audio output carries a DC bias and is intended for a **high-impedance amplifier input**, not an 8 Ω speaker. There is no AGC yet. Ideal on-chip R/C values must still be converted to PDK devices and checked for area, variation, layout parasitics and shuttle compatibility.
+The audio output carries a DC bias and is intended for a **high-impedance amplifier input**, not an 8 Ω speaker. There is no AGC yet. Stages 01/02 use ideal on-chip R/C. Stage 03 instantiates PDK devices; area, variation, segmented layout, extracted parasitics and shuttle compatibility still require signoff.
 
-Development branch: `stage/02-rf-mixer`. PR #1 merged Stage 01; its branch `stage/01-if-envelope-detector` is retained. Keep stage branches after merging. The original filter repository is unchanged. Next comes gain/bias and PDK-passive hardening before the actual oscillator and final receiver integration.
+Current development branch: `stage/03-gain-bias`. PR #2 merged Stage 02; PR #1 merged Stage 01; its branch `stage/01-if-envelope-detector` is retained. Keep stage branches after merging. The original filter repository is unchanged. Stage 03 is the gain/bias and PDK-passive hardening experiment before the actual oscillator and final receiver integration.

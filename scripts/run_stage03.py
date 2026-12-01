@@ -7,6 +7,7 @@ import csv
 import hashlib
 import json
 import re
+import shutil
 import subprocess
 import time
 from pathlib import Path
@@ -36,6 +37,8 @@ PROFILES = {
     'fine': {'step': 2.5e-9, 'start': .001},
     'settled': {'step': 20e-9, 'start': .0025},
     'precision': {'step': 20e-9, 'start': .0005},
+    'gear': {'step': 20e-9, 'start': .0005},
+    'gear_reference': {'step': 5e-9, 'start': .001},
 }
 STRICT_OPTIONS = '.options reltol=1e-5 vntol=1e-8 abstol=1e-14 chgtol=1e-16\n'
 STATIONS = ('LOW', 'WANTED', 'HIGH')
@@ -84,7 +87,7 @@ def control(body):
 def transient_body(profile):
     p = PROFILES[profile]
     stop = p['start'] + DURATION - DT
-    return f'tran {DT:.16g} {stop:.16g} {p["start"]:.16g} {p["step"]:.16g}\nwrdata time.dat {VECTORS}'
+    return f'save {VECTORS}\ntran {DT:.16g} {stop:.16g} {p["start"]:.16g} {p["step"]:.16g}\nwrdata time.dat {VECTORS}'
 
 
 def gui_body(profile):
@@ -111,7 +114,7 @@ plot audio_peak xlimit 500 20k'''
 
 def includes(p, s, model, profile, corner='tt', gui=False):
     return {
-        'stage03_params.inc': parameters(p) + (STRICT_OPTIONS if profile in ('fine', 'precision') else ''),
+        'stage03_params.inc': parameters(p) + ('.options method=gear maxord=2\n' if profile.startswith('gear') else '') + (STRICT_OPTIONS if profile in ('fine', 'precision') else ''),
         'stage03_signals.inc': parameters(s) + '.func amwave(a,m,fc,fm,t) {a*(1+m*cos(2*pi*fm*t))*sin(2*pi*fc*t)}\n',
         'stage03_models.inc': include_text(model, corner) + passives_stage03.include_text(model) + passives_stage03.WRAPPERS,
         'stage03_control.inc': control(gui_body(profile) if gui else transient_body(profile)),
@@ -126,8 +129,16 @@ def execute(name, p, s, model, args, profile, corner='tt', gui=False):
     if gui:
         files['stage03_control.inc'] = re.sub(r'(?m)^plot .*\n', '', files['stage03_control.inc'])
     files['circuit.spice'] = BASE.read_text()
-    version = subprocess.check_output([args.ngspice, '--version'], text=True)
-    if 'Compiled with KLU' in version:
+    executable = shutil.which(args.ngspice)
+    if executable is None:
+        raise FileNotFoundError('Cannot find ngspice executable: '+args.ngspice)
+    executable = str(Path(executable).resolve())
+    version = subprocess.check_output([executable, '--version'], text=True)
+    solver=getattr(args,'solver','auto')
+    if solver=='klu' and 'Compiled with KLU' not in version:
+        raise RuntimeError('This ngspice build does not advertise KLU support')
+    use_klu=solver!='sparse' and 'Compiled with KLU' in version
+    if use_klu:
         files['stage03_params.inc'] += '.options klu\n'
     fingerprint = hashlib.sha256(json.dumps({'files': files, 'model': model, 'version': version}, sort_keys=True).encode()).hexdigest()
     stamp = work / 'complete.json'
@@ -143,13 +154,13 @@ def execute(name, p, s, model, args, profile, corner='tt', gui=False):
     for name_, text in files.items():
         (work / name_).write_text(text)
     start = time.monotonic()
-    rc, log = run_logged([args.ngspice, '-b', 'circuit.spice'], work,
+    rc, log = run_logged([executable, '-b', 'circuit.spice'], work,
                          timeout=args.timeout_seconds,
                          stop_time=PROFILES[profile]['start']+DURATION-DT)
     elapsed = time.monotonic()-start
     if rc or re.search(BAD, log) or not all((work / x).is_file() for x in outputs):
         raise RuntimeError(f'Simulation failed; inspect {work}/ngspice.log')
-    meta = {'sha256': fingerprint, 'simulator_elapsed_seconds': elapsed,
+    meta = {'matrix_solver': 'KLU' if use_klu else 'SPARSE', 'sha256': fingerprint, 'simulator_elapsed_seconds': elapsed,
             'ngspice': next(x.strip('* ') for x in version.splitlines() if 'ngspice-' in x),
             'models': {k: v for k, v in model.items() if k != 'path'} | passives_stage03.provenance(model)}
     dump(stamp, meta)
@@ -223,7 +234,7 @@ def analyze(work, p, s, station, profile, provenance, filename='time.dat'):
             inp = float(spectrum[round(f*DURATION), 0])
             mx = float(spectrum[round(iff*DURATION), 1])
             out = float(spectrum[round(iff*DURATION), 2])
-            tones.append({'station': n.lower(), 'line': kind, 'stage03_hz': f, 'if_hz': iff,
+            tones.append({'station': n.lower(), 'line': kind, 'rf_hz': f, 'if_hz': iff,
                           'input_peak_v': inp, 'mixer_peak_v': mx, 'if_peak_v': out,
                           'loaded_mixer_voltage_conversion_db': float(20*np.log10(max(mx, 1e-30)/inp))})
     audio = [{'frequency_hz': f, 'peak_v': float(spectrum[round(f*DURATION), 4]),
@@ -235,7 +246,7 @@ def analyze(work, p, s, station, profile, provenance, filename='time.dat'):
         bias[node] = {'min_v': float(d[:, i].min()), 'mean_v': mean, 'max_v': float(d[:, i].max())}
     trap = np.trapezoid if hasattr(np, 'trapezoid') else np.trapz
     result = {'profile': profile, 'parameters': p, 'signals': s, 'selected_station': station.lower(),
-              'solver_options': STRICT_OPTIONS.strip() if profile in ('fine', 'precision') else 'trapezoidal; reltol=1e-3',
+              'solver_options': STRICT_OPTIONS.strip() if profile in ('fine', 'precision') else ('Gear order <=2; reltol=1e-3' if profile.startswith('gear') else 'trapezoidal; reltol=1e-3'),
               'provenance': provenance, 'audio_tone_hz': fm, 'audio_peak_v': wanted,
               'audio_dc_v': float(u[:, 4].mean()), 'audio_above_1uv_reporting_floor': ratio_valid,
               'harmonic_ratio_2_to_5_percent': float(np.linalg.norm(harmonics)/wanted*100) if ratio_valid else None,
@@ -245,15 +256,23 @@ def analyze(work, p, s, station, profile, provenance, filename='time.dat'):
               'supply_average_a': float(-trap(d[:, -1], d[:, 0])/(d[-1, 0]-d[0, 0])),
               'audio_20khz_peak_v': float(spectrum[round(20000*DURATION), 4]),
               'audio_20khz_relative_db': float(20*np.log10(max(spectrum[round(20000*DURATION), 4], 1e-30)/wanted)) if ratio_valid else None,
-              'stage03_to_if_lines': tones, 'audio_lines': audio, 'bias_and_lo': bias,
+              'rf_to_if_lines': tones, 'audio_lines': audio, 'bias_and_lo': bias,
               'checks': check, 'fft': {'duration_s': DURATION, 'samples': COUNT, 'bin_spacing_hz': 1/DURATION,
                                      'window': 'rectangular; DC removed; one-sided peak volts'}}
     result['numerical_checks_pass'] = all(v is None or v < .15 for v in check.values())
+    band = (freq >= 500) & (freq <= 20000)
+    result['audio_band_500_to_20000_hz'] = {
+        'largest_bin_peak_v': float(spectrum[band, 4].max()),
+        'largest_bin_hz': float(freq[band][np.argmax(spectrum[band, 4])]),
+        'rms_v': float(np.linalg.norm(spectrum[band, 4])/np.sqrt(2)),
+        'note': 'Deterministic transient bins, not a noise simulation or noise-floor estimate.',
+    }
+    result['audio_range_v'] = [float(d[:, 5].min()), float(d[:, 5].max())]
     return result, (freq, spectrum, grid, u)
 
 
 def plots(name, r, arrays):
-    out = OUT/name
+    out = OUT/name/r['profile']
     out.mkdir(parents=True, exist_ok=True)
     f, sp, t, u = arrays
     plt.rcParams.update({'svg.fonttype': 'none', 'svg.hashsalt': 'receiver-stage03'})
@@ -272,13 +291,13 @@ def plots(name, r, arrays):
     fig, axes = plt.subplots(2, 1, figsize=(10, 7), layout='constrained')
     # Show all 2 ms: this also contains integral cycles of the 2.5/3.5 kHz station tones.
     axes[0].plot((t-t[0])*1000, (u[:, 4]-u[:, 4].mean())*1000, lw=.9)
-    axes[0].set(xlabel='Time (ms)', ylabel='mV, DC removed', title=f"{name}: selected {r['audio_tone_hz']/1000:g} kHz tone, {r['audio_peak_v']*1000:.2f} mV peak")
+    axes[0].set(xlabel='Time (ms)', ylabel='mV, DC removed', title=f"{name}: {r['audio_tone_hz']/1000:g} kHz audio bin, {r['audio_peak_v']*1000:.2f} mV peak")
     mask = (f>=500)&(f<=20000)
     axes[1].stem(f[mask]/1000, 20*np.log10(np.maximum(sp[mask, 4]/1e-6, 1e-12)), bottom=-100, basefmt=' ')
     axes[1].set(xlabel='Audio frequency (kHz)', ylabel='dB relative to 1 µV peak', ylim=(-70, 100))
     for ax in axes: ax.grid(alpha=.25)
     fig.savefig(out/'audio.svg', metadata={'Date': None}); plt.close(fig)
-    for key in ('stage03_to_if_lines', 'audio_lines'):
+    for key in ('rf_to_if_lines', 'audio_lines'):
         if r[key]:
             with (out/(key+'.csv')).open('w', newline='') as stream:
                 w = csv.DictWriter(stream, fieldnames=r[key][0].keys()); w.writeheader(); w.writerows(r[key])
@@ -310,6 +329,7 @@ def main():
     parser.add_argument('--station', choices=('low', 'wanted', 'high'), default='wanted')
     parser.add_argument('--profile', choices=PROFILES, default='quick')
     parser.add_argument('--reuse', action='store_true')
+    parser.add_argument('--solver', choices=('auto','sparse','klu'), default='auto')
     parser.add_argument('--name', help='Name this result separately from other parameter experiments')
     parser.add_argument('--param', action='append', default=[], metavar='NAME=VALUE')
     parser.add_argument('--signal', action='append', default=[], metavar='NAME=VALUE')
@@ -338,7 +358,7 @@ def main():
         s[k]=float(v)
     model = resolve_models(a.raw_models, a.pdk_library)
     prepared=includes(p, s, model, a.profile, corner=a.corner, gui=True)
-    if 'Compiled with KLU' in subprocess.check_output([a.ngspice,'--version'],text=True):
+    if a.solver!='sparse' and 'Compiled with KLU' in subprocess.check_output([a.ngspice,'--version'],text=True):
         prepared['stage03_params.inc'] += '.options klu\n'
     for name, text in prepared.items():
         (GUI/name).write_text(text)

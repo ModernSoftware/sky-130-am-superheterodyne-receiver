@@ -1,0 +1,11 @@
+{
+  "duration_s": 4e-05,
+  "same_shape": true,
+  "max_absolute_difference": 0.0,
+  "pass": true,
+  "runtime_s": {
+    "all": 38.64812112100117,
+    "selected": 29.943787807998888
+  },
+  "note": "Short full-hierarchy trace equivalence, not receiver settling or a runtime benchmark. Selected saves reduce stored vectors, not circuit complexity."
+}

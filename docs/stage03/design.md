@@ -37,7 +37,9 @@ For the pinned upstream fallback, MOS corners change independently of the **typi
 
 `area_stage03.py` walks the actual hierarchy and reports every intended silicon device in `device_inventory.csv`. It excludes the external transformers and the shared pad model. The current 71 pF has approximately 35,290 µm² of MIM drawn plate area; this alone nearly fills two analog tiles. A planning estimate including explicit device/spacing/routing allowances is approximately 65,900 µm². Four tiles provide approximately 75,150 µm², leaving only about 9,250 µm² by that estimate for the physical LO and unmodeled integration overhead. **Four tiles is a candidate budget, not a demonstrated fit.** Two tiles is not a credible target for the current topology.
 
-Long high-value resistors require a layout plan, likely multiple series segments. A model instance with a long `l` is not a ready-to-place compact serpentine cell. Segment contacts, substrate coupling, matching, guard rings and routing will change area/parasitics; these must be re-extracted and simulated. No metal-5 capacitor stacking or free overlap with active devices is assumed to make the estimate fit.
+Long high-value resistors require a layout plan, likely multiple series segments. A model instance with a long `l` is not a ready-to-place compact serpentine cell. Segment contacts, substrate coupling, matching, guard rings and routing will change area/parasitics; these must be re-extracted and simulated. For LVS, compare the extracted silicon against the core, excluding the board and shared analog-path test models. The final source netlist must represent the actual segmented resistor and capacitor geometries. No LVS run or layout has been produced in this stage.
+
+No metal-5 capacitor stacking or free overlap with active devices is assumed to make the estimate fit.
 
 ## Gates still open before tapeout
 
