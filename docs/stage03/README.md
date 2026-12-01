@@ -1,0 +1,14 @@
+# Stage 03 — IF headroom, product detector and buffered audio
+
+Development branch: `stage/03-gain-bias`, based on merged PR #2. Stage 01 and Stage 02 circuits and recorded results are preserved.
+
+This stage adds a feedback-controlled IF booster, a carrier-derived MOS product detector and a compensated audio buffer. Intended on-chip resistors and capacitors use SKY130 physical device models. The three external transformers and six-pin budget remain unchanged. The physical RF oscillator is a later stage.
+
+- [Circuit and area rationale](design.md)
+- [Running the distinct Stage 03 Xschem testbench](running.md)
+- [Device inventory](device_inventory.csv) and [area estimate](area.json)
+- [Audio buffer verification](results/audio_buffer_validation.json)
+
+![Stage 03 IF and detector chain](schematics/if_chain.svg)
+
+The buffer has been verified separately for DC tracking, feedback-loop stability and load-step response. Full RF-chain operating-range and numerical comparisons are recorded as they complete; this branch is an experiment, not a signoff claim. Consult the result summaries and their parameter/provenance fields before relying on a simulation.

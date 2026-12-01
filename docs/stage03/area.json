@@ -1,0 +1,20 @@
+{
+  "capacitance_pf": 71.0,
+  "device_body_areas_um2": {
+    "MIM_m3": 35289.89576652151,
+    "xhigh_poly": 3041.0627992499994,
+    "MOS_gate": 1116.0
+  },
+  "planning_assumptions": {
+    "poly_pitch_um": 1.2,
+    "poly_end_allowance_um": 4.16,
+    "MOS_gate_area_multiplier": 3,
+    "MIM_enclosure_multiplier": 1.1,
+    "routing_multiplier": 1.25
+  },
+  "planning_area_um2": 65897.73296146709,
+  "two_tiles_um2": 36000,
+  "four_tiles_um2": 75150,
+  "remaining_four_tile_planning_area_um2": 9252.267038532911,
+  "warning": "Planning screen only: no DRC placement, extraction, matched layout, real oscillator or final TT wrapper. Not a fit guarantee; final fit requires Magic."
+}

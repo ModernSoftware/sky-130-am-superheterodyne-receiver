@@ -1,0 +1,184 @@
+{
+  "nominal": {
+    "corner": "tt",
+    "vdd": 1.8,
+    "temperature_c": 27,
+    "load_ohm": 10000,
+    "pad_load_f": 1e-10,
+    "unity_crossings": [
+      {
+        "frequency_hz": 2223815.777385298,
+        "phase_margin_deg": 79.74654510976474
+      }
+    ],
+    "max_dc_tracking_error_v": 0.0006295600571946114,
+    "dc_input_range_v": [
+      0.55,
+      1.05
+    ],
+    "pad_dc_divider": 0.9523809523809523,
+    "step_output_range_v": [
+      0.7282279554277991,
+      0.7720466663352041
+    ],
+    "final_step_error_v": 0.00016324541478518473,
+    "note": "Local buffer-loop screen, not full receiver stability or extracted-parasitic signoff.",
+    "screen_pass": true
+  },
+  "capacitive_1n": {
+    "corner": "tt",
+    "vdd": 1.8,
+    "temperature_c": 27,
+    "load_ohm": 10000,
+    "pad_load_f": 1e-09,
+    "unity_crossings": [
+      {
+        "frequency_hz": 1515252.2396424352,
+        "phase_margin_deg": 91.42597828343375
+      }
+    ],
+    "max_dc_tracking_error_v": 0.0006295600571946114,
+    "dc_input_range_v": [
+      0.55,
+      1.05
+    ],
+    "pad_dc_divider": 0.9523809523809523,
+    "step_output_range_v": [
+      0.7282777999747143,
+      0.7726789350212283
+    ],
+    "final_step_error_v": 0.0001632454183497778,
+    "note": "Local buffer-loop screen, not full receiver stability or extracted-parasitic signoff.",
+    "screen_pass": true
+  },
+  "high_z": {
+    "corner": "tt",
+    "vdd": 1.8,
+    "temperature_c": 27,
+    "load_ohm": 1000000.0,
+    "pad_load_f": 1e-10,
+    "unity_crossings": [
+      {
+        "frequency_hz": 2510266.7146738535,
+        "phase_margin_deg": 86.27403983785639
+      }
+    ],
+    "max_dc_tracking_error_v": 0.0004949068974042792,
+    "dc_input_range_v": [
+      0.55,
+      1.05
+    ],
+    "pad_dc_divider": 0.9995002498750625,
+    "step_output_range_v": [
+      0.7289161615241827,
+      0.7713466828007591
+    ],
+    "final_step_error_v": 1.1386259192613934e-05,
+    "note": "Local buffer-loop screen, not full receiver stability or extracted-parasitic signoff.",
+    "screen_pass": true
+  },
+  "ss_low_cold": {
+    "corner": "ss",
+    "vdd": 1.71,
+    "temperature_c": -20,
+    "load_ohm": 10000,
+    "pad_load_f": 1e-10,
+    "unity_crossings": [
+      {
+        "frequency_hz": 1943502.5245998672,
+        "phase_margin_deg": 75.06194086151281
+      }
+    ],
+    "max_dc_tracking_error_v": 0.001670085907728991,
+    "dc_input_range_v": [
+      0.55,
+      1.05
+    ],
+    "pad_dc_divider": 0.9523809523809523,
+    "step_output_range_v": [
+      0.7289457698123666,
+      0.7741660445661994
+    ],
+    "final_step_error_v": 0.000979461933973358,
+    "note": "Local buffer-loop screen, not full receiver stability or extracted-parasitic signoff.",
+    "screen_pass": true
+  },
+  "ff_high_hot": {
+    "corner": "ff",
+    "vdd": 1.89,
+    "temperature_c": 85,
+    "load_ohm": 10000,
+    "pad_load_f": 1e-10,
+    "unity_crossings": [
+      {
+        "frequency_hz": 2401170.27427134,
+        "phase_margin_deg": 82.18756048584227
+      }
+    ],
+    "max_dc_tracking_error_v": 0.0026139777751490456,
+    "dc_input_range_v": [
+      0.55,
+      1.05
+    ],
+    "pad_dc_divider": 0.9523809523809523,
+    "step_output_range_v": [
+      0.7271932136017526,
+      0.7703107780031552
+    ],
+    "final_step_error_v": 0.0014142823240581581,
+    "note": "Local buffer-loop screen, not full receiver stability or extracted-parasitic signoff.",
+    "screen_pass": true
+  },
+  "sf": {
+    "corner": "sf",
+    "vdd": 1.8,
+    "temperature_c": 27,
+    "load_ohm": 10000,
+    "pad_load_f": 1e-10,
+    "unity_crossings": [
+      {
+        "frequency_hz": 2405580.376669903,
+        "phase_margin_deg": 82.42266003479318
+      }
+    ],
+    "max_dc_tracking_error_v": 0.00039895438213055634,
+    "dc_input_range_v": [
+      0.55,
+      1.05
+    ],
+    "pad_dc_divider": 0.9523809523809523,
+    "step_output_range_v": [
+      0.728542340398644,
+      0.7718523696770545
+    ],
+    "final_step_error_v": 4.737894613315863e-05,
+    "note": "Local buffer-loop screen, not full receiver stability or extracted-parasitic signoff.",
+    "screen_pass": true
+  },
+  "fs": {
+    "corner": "fs",
+    "vdd": 1.8,
+    "temperature_c": 27,
+    "load_ohm": 10000,
+    "pad_load_f": 1e-10,
+    "unity_crossings": [
+      {
+        "frequency_hz": 2005520.6857794137,
+        "phase_margin_deg": 76.68409763761116
+      }
+    ],
+    "max_dc_tracking_error_v": 0.0008992095483908447,
+    "dc_input_range_v": [
+      0.55,
+      1.05
+    ],
+    "pad_dc_divider": 0.9523809523809523,
+    "step_output_range_v": [
+      0.7278746658249474,
+      0.7722767253005854
+    ],
+    "final_step_error_v": 0.00028954181708917837,
+    "note": "Local buffer-loop screen, not full receiver stability or extracted-parasitic signoff.",
+    "screen_pass": true
+  }
+}
