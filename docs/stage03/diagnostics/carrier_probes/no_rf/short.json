@@ -1,0 +1,172 @@
+{
+  "name": "no_rf",
+  "parameters": {
+    "F0": 455000,
+    "VDDVAL": 1.8,
+    "WN": 30,
+    "WP": 90,
+    "LMOS": 2,
+    "L104": 0.00068,
+    "L106": 0.00068,
+    "Q104": 80,
+    "Q106": 75,
+    "Q_SCALE": 1,
+    "KP": 0.9999,
+    "KS": 0.98,
+    "RS_SCALE": 1,
+    "CTA1": 1.749e-10,
+    "CTB1": 1.717e-10,
+    "CCOUP": 3.3e-12,
+    "CSTRAY": 3e-12,
+    "CPS": 0,
+    "RDAMP": 10000000.0,
+    "RFEED": 10000000,
+    "CBLOCK": 1e-07,
+    "RPAD": 500,
+    "CPAD": 5e-12,
+    "RSOURCE": 50,
+    "TEMP_C": 27,
+    "CINT": 1e-11,
+    "WDN": 10,
+    "WDP": 30,
+    "LD": 2,
+    "RDEG": 30000.0,
+    "CTL": 1.723e-10,
+    "RDL": 270000.0,
+    "WB": 2,
+    "WBP": 6,
+    "LB": 2,
+    "RG": 10000000.0,
+    "CI": 5e-12,
+    "AUDIOLOAD": 100000.0,
+    "RBIASMIX": 360000,
+    "RMIX": 100000,
+    "WBIASMIX": 4,
+    "WTAILMIX": 8,
+    "LBIASMIX": 2,
+    "WRF": 20,
+    "LRF": 1,
+    "WSW": 8,
+    "LSW": 0.5,
+    "WLON": 2,
+    "WLOP": 6,
+    "LLO": 0.5,
+    "RVMIX": 20000,
+    "CVMIX": 5e-12,
+    "RGMIX": 1000000.0,
+    "CMIXIN": 1e-11,
+    "RGAIN": 200000,
+    "RGBACK": 2000000,
+    "RDMIX": 100000,
+    "CDMIXIN": 2e-12,
+    "CDVMIX": 5e-12,
+    "CDSH": 4e-12,
+    "RDLP": 1000000.0,
+    "CDLP": 8e-12,
+    "CLIM": 4e-12,
+    "RLIM": 10000000.0,
+    "RBUF": 200000,
+    "RZ": 4700,
+    "CCOMP": 5e-12,
+    "RISO": 100000
+  },
+  "signals": {
+    "A_LOW": 0,
+    "M_LOW": 0.5,
+    "FC_LOW": 980000,
+    "FM_LOW": 2500,
+    "A_WANTED": 0,
+    "M_WANTED": 0.5,
+    "FC_WANTED": 1000000,
+    "FM_WANTED": 10000,
+    "A_HIGH": 0,
+    "M_HIGH": 0.5,
+    "FC_HIGH": 1020000,
+    "FM_HIGH": 3500,
+    "LO_LEVEL": 1,
+    "LO_EDGE": 1e-08,
+    "FLO": 1455000
+  },
+  "corner": "tt",
+  "valid_simulator_exit": true,
+  "scope": "Short 200\u2013400 us diagnostic, 10 kHz tone; not an audio-band qualification or full settling test.",
+  "ranges": {
+    "src": [
+      0.9,
+      0.9
+    ],
+    "xic1.xcore.mix_out": [
+      1.45668395163494,
+      1.461617886380471
+    ],
+    "xic1.if_out": [
+      0.6652142679158516,
+      0.6652143134857317
+    ],
+    "xic1.xcore.xif.isolated": [
+      0.6427387778161484,
+      0.6427408267333075
+    ],
+    "audio": [
+      0.7177655010036279,
+      0.7177709656495623
+    ],
+    "xic1.lo_in": [
+      -7.915671394492916e-11,
+      1.800000000077853
+    ],
+    "xic1.xcore.xmix.lo_a": [
+      -0.003168709993628776,
+      1.808256074415612
+    ],
+    "xic1.xcore.xmix.lo_b": [
+      -0.03999611117145509,
+      1.854032326715185
+    ],
+    "xic1.xcore.xmix.tail": [
+      0.2830308987860726,
+      0.2844935521896934
+    ],
+    "xic1.xcore.xmix.nb": [
+      0.6630875454274437,
+      0.6631284432579533
+    ],
+    "xic1.xcore.xmix.vb": [
+      0.8996525348376897,
+      0.9000522185132562
+    ],
+    "xic1.xcore.xif.limited": [
+      0.7199891704824183,
+      0.7352771488662769
+    ],
+    "xic1.xcore.xif.xdet.lp2": [
+      0.7213658649119572,
+      0.7213713954227967
+    ],
+    "xic1.audio_core": [
+      0.7213543284339462,
+      0.7213598204902852
+    ],
+    "xic1.xcore.xif.det_in": [
+      0.6673624914351635,
+      0.6673655693961117
+    ]
+  },
+  "variant": "current",
+  "case": "no_rf",
+  "elapsed_seconds": 373.5,
+  "netlist_sha256": "e3872a5959cbfce49c452d5dcf14ab57aff036fd0fea64c5d39154f5de8bc8ea",
+  "model_provenance": {
+    "kind": "upstream_core_mos_only",
+    "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+    "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+    "passive_model_sha256": {
+      "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+      "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+      "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+      "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+      "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+      "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+    }
+  }
+}

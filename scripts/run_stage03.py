@@ -293,8 +293,9 @@ def plots(name, r, arrays):
     fig.savefig(out/'spectra.svg', metadata={'Date': None}); plt.close(fig)
     fig, axes = plt.subplots(2, 1, figsize=(10, 7), layout='constrained')
     # Show all 2 ms: this also contains integral cycles of the 2.5/3.5 kHz station tones.
-    axes[0].plot((t-t[0])*1000, (u[:, 4]-u[:, 4].mean())*1000, lw=.9)
-    axes[0].set(xlabel='Time (ms)', ylabel='mV, DC removed', title=f"{name}: {r['audio_tone_hz']/1000:g} kHz audio bin, {r['audio_peak_v']*1000:.2f} mV peak")
+    scale, unit = (1e6, 'µV') if np.ptp(u[:, 4]) < 1e-3 else (1e3, 'mV')
+    axes[0].plot((t-t[0])*1000, (u[:, 4]-u[:, 4].mean())*scale, lw=.9)
+    axes[0].set(xlabel='Time (ms)', ylabel=f'{unit}, DC removed', title=f"{name}: {r['audio_tone_hz']/1000:g} kHz audio bin, {r['audio_peak_v']*scale:.3g} {unit} peak")
     mask = (f>=500)&(f<=20000)
     axes[1].stem(f[mask]/1000, 20*np.log10(np.maximum(sp[mask, 4]/1e-6, 1e-12)), bottom=-100, basefmt=' ')
     axes[1].set(xlabel='Audio frequency (kHz)', ylabel='dB relative to 1 µV peak', ylim=(-70, 100))

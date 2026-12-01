@@ -4,7 +4,7 @@ Development branch: `stage/03-gain-bias`, based on merged PR #2. Stage 01 and St
 
 This stage adds a feedback-controlled IF booster, an isolated linear IF path, a carrier-derived MOS product detector and a compensated audio buffer. Intended on-chip resistors and capacitors use SKY130 physical device models. The three external transformers and six-pin budget remain unchanged. The physical RF oscillator is a later stage.
 
-- [Validation status and open numerical issue](validation.md)
+- [Validation decision and failed operating-range screens](validation.md)
 - [Recorded receiver results](results.md)
 - [Circuit and area rationale](design.md)
 - [Running the distinct Stage 03 Xschem testbench](running.md)
@@ -14,4 +14,4 @@ This stage adds a feedback-controlled IF booster, an isolated linear IF path, a 
 
 ![Stage 03 IF and detector chain](schematics/if_chain.svg)
 
-The buffer has been verified separately for DC tracking, feedback-loop stability and step response under different loads. Full RF-chain screens and numerical comparisons are recorded, including a failed no-input control under investigation; this branch remains a draft experiment. Consult the result summaries and their parameter/provenance fields before relying on a simulation.
+The buffer has been verified separately for DC tracking, feedback-loop stability and step response under different loads. Full RF-chain screens and numerical comparisons are recorded, including failed low-supply/slow-cold screens and unresolved no-input behavior; this branch remains a draft experiment. Consult the result summaries and their parameter/provenance fields before relying on a simulation.

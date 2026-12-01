@@ -1,6 +1,6 @@
 # Run Stage 03
 
-Read [validation status](validation.md) before interpreting results: the default no-input simulation has an unresolved numerical anomaly.
+Read [validation status](validation.md) before interpreting results: low-supply/slow-cold distortion fails the chosen screen, and no-input behavior remains unresolved. It has not been established that all residuals are numerical.
 
 Open **`xschem/receiver_stage03_tb.sch`** for this experiment. The older `receiver_rf_tb.sch` is Stage 02 and intentionally retains its original detector. Each stage has separate generated GUI includes.
 
@@ -73,3 +73,5 @@ python scripts/summarize_stage03.py
 ```
 
 `precision` tightens voltage/current/charge tolerances without changing the circuit. It can take substantially longer. `gear` changes the integration method and is a diagnostic, not a license to ignore disagreement. Each profile has its own plot directory. Functional screens are recorded separately from FFT/fit consistency.
+
+Carrier-restoration variants have a separate [diagnostic runner and documented commands](diagnostics/README.md#carrier-restoration-probes). They do not change the checked-in Xschem implementation and have not passed its full acceptance matrix.

@@ -1,0 +1,10 @@
+{
+  "current_revision": "ba85363df1c37a48976fed1c44dac8d2fdcacf4c",
+  "case": "no_rf",
+  "profile": "precision",
+  "intended_stop_s": 0.0025,
+  "last_progress_report_s": 0.002215,
+  "completion_file_present": false,
+  "status": "Execution session became unavailable before a completed result was recorded; no pass/fail measurement claimed.",
+  "retry": "python scripts/run_stage03.py --raw-models _deps/sky130_fd_pr --case no_rf --profile precision --name no_rf_precision"
+}

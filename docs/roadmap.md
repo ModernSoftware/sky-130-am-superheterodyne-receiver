@@ -18,3 +18,5 @@ After PR #1, the order was adjusted to characterize a mixer at a controlled sign
 “Receiver pipeline” is a useful description of the signal flow, but analog blocks also interact through loading, bias and feedback. Each stage therefore tests the accumulated chain, rather than assuming that individually working blocks will automatically work together.
 
 The area target is the smallest practical implementation, with four analog tiles as the user's ceiling. The current Stage 03 planning estimate favors four tiles; two tiles has not been demonstrated. Preserve room for the physical LO when making the first Magic floorplan.
+
+Stage 03 remains a draft after its completed nominal, station-selection, high-supply and load tests. Low-supply and slow/cold distortion fail, and the full precision no-RF control is incomplete. These gates precede Stage 04; the oscillator has not been started. See [the validation decision](stage03/validation.md).
