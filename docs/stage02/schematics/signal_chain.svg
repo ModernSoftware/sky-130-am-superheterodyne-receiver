@@ -1,0 +1,262 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2400" height="1800" version="1.1">
+<style type="text/css">
+.l0{
+ fill: #ffffff;
+  stroke: #ffffff;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.2;
+}
+.l1{
+ fill: #0044ee;
+  stroke: #0044ee;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.2;
+}
+.l2{
+  fill: none;
+  stroke: #aaaaaa;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.2;
+}
+.l3{
+ fill: #222222; fill-opacity: 0.5;
+  stroke: #222222;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.2;
+}
+.l4{
+ fill: #229900;
+  stroke: #229900;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.2;
+}
+.l5{
+ fill: #bb2200;
+  stroke: #bb2200;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.2;
+}
+.l6{
+ fill: #00ccee; fill-opacity: 0.5;
+  stroke: #00ccee;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.2;
+}
+.l7{
+ fill: #ff0000; fill-opacity: 0.5;
+  stroke: #ff0000;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.2;
+}
+.l8{
+ fill: #888800; fill-opacity: 0.5;
+  stroke: #888800;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.2;
+}
+.l9{
+ fill: #00aaaa; fill-opacity: 0.5;
+  stroke: #00aaaa;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.2;
+}
+.l10{
+ fill: #880088;
+  stroke: #880088;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.2;
+}
+.l11{
+ fill: #00ff00; fill-opacity: 0.5;
+  stroke: #00ff00;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.2;
+}
+.l12{
+ fill: #0000cc; fill-opacity: 0.5;
+  stroke: #0000cc;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.2;
+}
+.l13{
+ fill: #666600; fill-opacity: 0.5;
+  stroke: #666600;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.2;
+}
+.l14{
+  fill: none;
+  stroke: #557755;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.2;
+}
+.l15{
+ fill: #aa2222; fill-opacity: 0.5;
+  stroke: #aa2222;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.2;
+}
+.l16{
+ fill: #7ccc40; fill-opacity: 0.5;
+  stroke: #7ccc40;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.2;
+}
+.l17{
+  fill: none;
+  stroke: #00ffcc;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.2;
+}
+.l18{
+ fill: #ce0097; fill-opacity: 0.5;
+  stroke: #ce0097;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.2;
+}
+.l19{
+  fill: none;
+  stroke: #d2d46b;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.2;
+}
+.l20{
+  fill: none;
+  stroke: #ef6158;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.2;
+}
+.l21{
+  fill: none;
+  stroke: #fdb200;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.2;
+}
+text {font-family: Sans-Serif;}
+</style>
+<rect class="l0" x="0" y="0" width="2400" height="1800"/>
+<text fill="#222222"  xml:space="preserve" font-size="27.3" transform="translate(100, 99.7884)" >Stage 02 silicon: MOS mixer -&gt; unchanged Stage 01 IF and detector</text>
+<text fill="#222222"  xml:space="preserve" font-size="17.55" transform="translate(100, 165.935)" >The controlled LO enters at LO_IN for this experiment. No physical oscillator, AGC or RF preselector is implemented here.</text>
+<text fill="#0044ee"  xml:space="preserve" font-size="21.45" transform="translate(59.4875, 408.539)" >RF_IN</text>
+<text fill="#0044ee"  xml:space="preserve" font-size="21.45" transform="translate(59.4875, 533.539)" >LO_IN</text>
+<text fill="#0044ee"  xml:space="preserve" font-size="21.45" transform="translate(465.38, 296.82)" >VDD</text>
+<text fill="#0044ee"  xml:space="preserve" font-size="21.45" transform="translate(456.965, 621.82)" >VGND</text>
+<text fill="#0044ee"  xml:space="preserve" font-size="21.45" transform="translate(731.72, 459.32)" >mix_out</text>
+<text fill="#0044ee"  xml:space="preserve" font-size="21.45" transform="translate(856.965, 659.32)" >VGND</text>
+<text fill="#0044ee"  xml:space="preserve" font-size="21.45" transform="translate(737.5, 858.539)" >AUDIO</text>
+<text fill="#0044ee"  xml:space="preserve" font-size="21.45" transform="translate(737.5, 1058.54)" >IF_DRIVE</text>
+<text fill="#0044ee"  xml:space="preserve" font-size="21.45" transform="translate(613.327, 1258.54)" >IF_RETURN</text>
+<text fill="#0044ee"  xml:space="preserve" font-size="21.45" transform="translate(737.305, 1457.76)" >IF_OUT</text>
+<text fill="#0044ee"  xml:space="preserve" font-size="21.45" transform="translate(1662.3, 282.758)" >VDD</text>
+<text fill="#0044ee"  xml:space="preserve" font-size="21.45" transform="translate(1662.3, 1632.76)" >VGND</text>
+<text fill="#222222"  xml:space="preserve" font-size="19.5" transform="translate(387.5, 261.456)" >XMIX</text>
+<text fill="#222222"  xml:space="preserve" font-size="16.25" transform="translate(387.5, 396.005)" >RF</text>
+<text fill="#222222"  xml:space="preserve" font-size="16.25" transform="translate(387.5, 521.005)" >LO</text>
+<text fill="#222222"  xml:space="preserve" font-size="20.8" transform="translate(468.75, 443.886)" >MOS</text>
+<text fill="#222222"  xml:space="preserve" font-size="20.8" transform="translate(468.75, 467.744)" >mixer</text>
+<text fill="#222222"  xml:space="preserve" font-size="22.75" transform="translate(1125, 320.657)" >XIF</text>
+<text fill="#222222"  xml:space="preserve" font-size="20.8" transform="translate(1212.5, 668.886)" >IF filter</text>
+<text fill="#222222"  xml:space="preserve" font-size="20.8" transform="translate(1212.5, 692.744)" >+ gain</text>
+<text fill="#222222"  xml:space="preserve" font-size="20.8" transform="translate(1212.5, 716.602)" >+ detector</text>
+<text fill="#222222"  xml:space="preserve" font-size="20.8" transform="translate(1212.5, 740.459)" >+ audio</text>
+<text fill="#222222"  xml:space="preserve" font-size="14.95" transform="translate(1075, 444.825)" >RF_TEST</text>
+<text fill="#222222"  xml:space="preserve" font-size="14.95" transform="translate(1075, 644.825)" >LO_RESERVED</text>
+<text fill="#222222"  xml:space="preserve" font-size="14.95" transform="translate(1075, 844.825)" >AUDIO</text>
+<text fill="#222222"  xml:space="preserve" font-size="14.95" transform="translate(1075, 1044.82)" >IF_DRIVE</text>
+<text fill="#222222"  xml:space="preserve" font-size="14.95" transform="translate(1075, 1244.82)" >IF_RETURN</text>
+<text fill="#222222"  xml:space="preserve" font-size="14.95" transform="translate(1075, 1444.82)" >IF_OUT</text>
+<path class="l4" d="M375 337.5L625 337.5"/>
+<path class="l4" d="M625 337.5L625 562.5"/>
+<path class="l4" d="M375 562.5L625 562.5"/>
+<path class="l4" d="M375 337.5L375 562.5"/>
+<path class="l4" d="M325 400L375 400"/>
+<path class="l4" d="M325 525L375 525"/>
+<path class="l4" d="M625 450L675 450"/>
+<path class="l4" d="M500 287.5L500 337.5"/>
+<path class="l4" d="M500 562.5L500 612.5"/>
+<path class="l4" d="M1062.5 362.5L1437.5 362.5"/>
+<path class="l4" d="M1437.5 362.5L1437.5 1537.5"/>
+<path class="l4" d="M1062.5 1537.5L1437.5 1537.5"/>
+<path class="l4" d="M1062.5 362.5L1062.5 1537.5"/>
+<path class="l4" d="M975 450L1062.5 450"/>
+<path class="l4" d="M975 650L1062.5 650"/>
+<path class="l4" d="M975 850L1062.5 850"/>
+<path class="l4" d="M975 1050L1062.5 1050"/>
+<path class="l4" d="M975 1250L1062.5 1250"/>
+<path class="l4" d="M975 1450L1062.5 1450"/>
+<path class="l4" d="M1250 275L1250 362.5"/>
+<path class="l4" d="M1250 1537.5L1250 1625"/>
+<path class="l5" d="M118.75 400L125 400"/>
+<path class="l5" d="M118.75 400L114.062 393.75L103.125 393.75L107.812 400L103.125 406.25L114.062 406.25L118.75 400"/>
+<path class="l5" d="M123.438 398.438L126.562 398.438L126.562 401.562L123.438 401.562L123.438 398.438z"/>
+<path class="l5" d="M118.75 525L125 525"/>
+<path class="l5" d="M118.75 525L114.062 518.75L103.125 518.75L107.812 525L103.125 531.25L114.062 531.25L118.75 525"/>
+<path class="l5" d="M123.438 523.438L126.562 523.438L126.562 526.562L123.438 526.562L123.438 523.438z"/>
+<path class="l5" d="M321.875 396.875L328.125 396.875L328.125 403.125L321.875 403.125L321.875 396.875z"/>
+<path class="l5" d="M321.875 521.875L328.125 521.875L328.125 528.125L321.875 528.125L321.875 521.875z"/>
+<path class="l5" d="M671.875 446.875L678.125 446.875L678.125 453.125L671.875 453.125L671.875 446.875z"/>
+<path class="l5" d="M496.875 284.375L503.125 284.375L503.125 290.625L496.875 290.625L496.875 284.375z"/>
+<path class="l5" d="M496.875 609.375L503.125 609.375L503.125 615.625L496.875 615.625L496.875 609.375z"/>
+<path class="l5" d="M498.438 285.938L501.562 285.938L501.562 289.062L498.438 289.062L498.438 285.938z"/>
+<path class="l5" d="M498.438 610.938L501.562 610.938L501.562 614.062L498.438 614.062L498.438 610.938z"/>
+<path class="l5" d="M798.438 448.438L801.562 448.438L801.562 451.562L798.438 451.562L798.438 448.438z"/>
+<path class="l5" d="M971.875 446.875L978.125 446.875L978.125 453.125L971.875 453.125L971.875 446.875z"/>
+<path class="l5" d="M971.875 646.875L978.125 646.875L978.125 653.125L971.875 653.125L971.875 646.875z"/>
+<path class="l5" d="M971.875 846.875L978.125 846.875L978.125 853.125L971.875 853.125L971.875 846.875z"/>
+<path class="l5" d="M971.875 1046.88L978.125 1046.88L978.125 1053.12L971.875 1053.12L971.875 1046.88z"/>
+<path class="l5" d="M971.875 1246.88L978.125 1246.88L978.125 1253.12L971.875 1253.12L971.875 1246.88z"/>
+<path class="l5" d="M971.875 1446.88L978.125 1446.88L978.125 1453.12L971.875 1453.12L971.875 1446.88z"/>
+<path class="l5" d="M1246.88 271.875L1253.12 271.875L1253.12 278.125L1246.88 278.125L1246.88 271.875z"/>
+<path class="l5" d="M1246.88 1621.88L1253.12 1621.88L1253.12 1628.12L1246.88 1628.12L1246.88 1621.88z"/>
+<path class="l5" d="M898.438 648.438L901.562 648.438L901.562 651.562L898.438 651.562L898.438 648.438z"/>
+<path class="l5" d="M712.5 850L723.438 850"/>
+<path class="l5" d="M734.375 850L729.688 843.75L718.75 843.75L723.438 850L718.75 856.25L729.688 856.25L734.375 850"/>
+<path class="l5" d="M710.938 848.438L714.062 848.438L714.062 851.562L710.938 851.562L710.938 848.438z"/>
+<path class="l5" d="M712.5 1050L723.438 1050"/>
+<path class="l5" d="M734.375 1050L729.688 1043.75L718.75 1043.75L723.438 1050L718.75 1056.25L729.688 1056.25L734.375 1050"/>
+<path class="l5" d="M710.938 1048.44L714.062 1048.44L714.062 1051.56L710.938 1051.56L710.938 1048.44z"/>
+<path class="l5" d="M706.25 1250L712.5 1250"/>
+<path class="l5" d="M706.25 1250L701.562 1243.75L690.625 1243.75L695.312 1250L690.625 1256.25L701.562 1256.25L706.25 1250"/>
+<path class="l5" d="M710.938 1248.44L714.062 1248.44L714.062 1251.56L710.938 1251.56L710.938 1248.44z"/>
+<path class="l5" d="M712.5 1450L716.406 1450"/>
+<path class="l5" d="M729.688 1456.25L734.375 1450L729.688 1443.75L721.094 1443.75L716.406 1450L721.094 1456.25L729.688 1456.25"/>
+<path class="l5" d="M710.938 1448.44L714.062 1448.44L714.062 1451.56L710.938 1451.56L710.938 1448.44z"/>
+<path class="l5" d="M1637.5 275L1641.41 275"/>
+<path class="l5" d="M1654.69 281.25L1659.38 275L1654.69 268.75L1646.09 268.75L1641.41 275L1646.09 281.25L1654.69 281.25"/>
+<path class="l5" d="M1635.94 273.438L1639.06 273.438L1639.06 276.562L1635.94 276.562L1635.94 273.438z"/>
+<path class="l5" d="M1637.5 1625L1641.41 1625"/>
+<path class="l5" d="M1654.69 1631.25L1659.38 1625L1654.69 1618.75L1646.09 1618.75L1641.41 1625L1646.09 1631.25L1654.69 1631.25"/>
+<path class="l5" d="M1635.94 1623.44L1639.06 1623.44L1639.06 1626.56L1635.94 1626.56L1635.94 1623.44z"/>
+<path class="l1" d="M125 400L325 400"/>
+<path class="l1" d="M125 525L325 525"/>
+<path class="l1" d="M675 450L975 450"/>
+<path class="l1" d="M900 650L975 650"/>
+<path class="l1" d="M712.5 850L975 850"/>
+<path class="l1" d="M712.5 1050L975 1050"/>
+<path class="l1" d="M712.5 1250L975 1250"/>
+<path class="l1" d="M712.5 1450L975 1450"/>
+<path class="l1" d="M1250 275L1637.5 275"/>
+<path class="l1" d="M1250 1625L1637.5 1625"/>
+</svg>

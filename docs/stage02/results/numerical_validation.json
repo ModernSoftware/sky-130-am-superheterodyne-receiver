@@ -1,0 +1,80 @@
+{
+  "single_wanted": {
+    "quick_vs_reference": {
+      "audio_peak_v_difference_db": 0.0040022182514063516,
+      "mixer_if_peak_v_difference_db": 0.003935544903426943,
+      "filtered_if_peak_v_difference_db": 0.011129716589575792,
+      "harmonic_ratio_difference_percentage_points": 0.001783610957267312,
+      "pass": true
+    },
+    "observed_reference_to_quick_speedup": 1.9749014419232245,
+    "reference_vs_fine": {
+      "audio_peak_v_difference_db": 0.006235126284403848,
+      "mixer_if_peak_v_difference_db": 0.0018649774228805145,
+      "filtered_if_peak_v_difference_db": 0.0025410096801605038,
+      "harmonic_ratio_difference_percentage_points": 0.005984689346047123,
+      "pass": true
+    },
+    "quick_vs_precision": {
+      "audio_peak_v_difference_db": 0.0042492312630645025,
+      "mixer_if_peak_v_difference_db": 0.0016240417069082014,
+      "filtered_if_peak_v_difference_db": 0.0031114777188818417,
+      "harmonic_ratio_difference_percentage_points": 0.0018009661522355724,
+      "pass": true
+    },
+    "quick_vs_later_window": {
+      "audio_peak_v_difference_db": 0.00012327659258945346,
+      "mixer_if_peak_v_difference_db": 0.00010505689653990675,
+      "filtered_if_peak_v_difference_db": 3.421791711919745e-05,
+      "harmonic_ratio_difference_percentage_points": 0.00041505956785736764,
+      "pass": true
+    }
+  },
+  "three_wanted": {
+    "quick_vs_reference": {
+      "audio_peak_v_difference_db": 0.006852063430478511,
+      "mixer_if_peak_v_difference_db": 0.002128859616864031,
+      "filtered_if_peak_v_difference_db": 0.011538515965478278,
+      "harmonic_ratio_difference_percentage_points": 0.00508621446591806,
+      "pass": true
+    },
+    "observed_reference_to_quick_speedup": 2.085905140089774,
+    "quick_vs_later_window": {
+      "audio_peak_v_difference_db": 3.443245733476085e-06,
+      "mixer_if_peak_v_difference_db": 5.6785029037924516e-05,
+      "filtered_if_peak_v_difference_db": 2.1963111968986505e-05,
+      "harmonic_ratio_difference_percentage_points": 0.0002131817628430177,
+      "pass": true
+    }
+  },
+  "three_low": {
+    "quick_vs_reference": {
+      "audio_peak_v_difference_db": 0.016452641993685603,
+      "mixer_if_peak_v_difference_db": 0.0250954792290878,
+      "filtered_if_peak_v_difference_db": 0.0026900727876632904,
+      "harmonic_ratio_difference_percentage_points": 0.050298839324024236,
+      "pass": true
+    },
+    "observed_reference_to_quick_speedup": 2.3445056877337764
+  },
+  "three_high": {
+    "quick_vs_reference": {
+      "audio_peak_v_difference_db": 0.011680182883765605,
+      "mixer_if_peak_v_difference_db": 0.005986529791030597,
+      "filtered_if_peak_v_difference_db": 0.015348122915226152,
+      "harmonic_ratio_difference_percentage_points": 0.004079225133727493,
+      "pass": true
+    },
+    "observed_reference_to_quick_speedup": 2.870347284365674
+  },
+  "band_high_wanted": {
+    "quick_vs_reference": {
+      "audio_peak_v_difference_db": 0.03157868620665353,
+      "mixer_if_peak_v_difference_db": 0.027787085614418127,
+      "filtered_if_peak_v_difference_db": 0.013476566930176894,
+      "harmonic_ratio_difference_percentage_points": 0.09903560837371417,
+      "pass": true
+    },
+    "observed_reference_to_quick_speedup": 1.9537353136935467
+  }
+}

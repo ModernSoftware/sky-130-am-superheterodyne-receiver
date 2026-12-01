@@ -1,0 +1,285 @@
+{
+  "profile": "quick",
+  "parameters": {
+    "F0": 455000,
+    "VDDVAL": 1.8,
+    "WN": 30,
+    "WP": 90,
+    "LMOS": 2,
+    "L104": 0.00068,
+    "L106": 0.00068,
+    "Q104": 80,
+    "Q106": 75,
+    "Q_SCALE": 1,
+    "KP": 0.9999,
+    "KS": 0.98,
+    "RS_SCALE": 1,
+    "CTA1": 1.749e-10,
+    "CTB1": 1.717e-10,
+    "CCOUP": 3.3e-12,
+    "CSTRAY": 3e-12,
+    "CPS": 0,
+    "RDAMP": 10000000.0,
+    "RFEED": 10000000,
+    "CBLOCK": 1e-07,
+    "RPAD": 500,
+    "CPAD": 5e-12,
+    "RSOURCE": 50,
+    "TEMP_C": 27,
+    "CINT": 1e-11,
+    "WDN": 10,
+    "WDP": 30,
+    "LD": 2,
+    "RDEG": 30000.0,
+    "CTL": 1.723e-10,
+    "RDL": 270000.0,
+    "WB": 2,
+    "WBP": 6,
+    "LB": 2,
+    "RG": 10000000.0,
+    "CI": 1e-11,
+    "WD": 10,
+    "LDDET": 1,
+    "RDET": 200000.0,
+    "CDET": 3e-11,
+    "RLP": 200000.0,
+    "CLP": 8e-11,
+    "WAUDIO": 20,
+    "LAUDIO": 1,
+    "ROUT": 10000.0,
+    "AUDIOLOAD": 100000.0,
+    "RBIASMIX": 360000,
+    "RMIX": 100000,
+    "WBIASMIX": 4,
+    "WTAILMIX": 8,
+    "LBIASMIX": 2,
+    "WRF": 20,
+    "LRF": 1,
+    "WSW": 8,
+    "LSW": 0.5,
+    "WLON": 2,
+    "WLOP": 6,
+    "LLO": 0.5,
+    "RVMIX": 100000,
+    "CVMIX": 2e-11,
+    "RGMIX": 1000000.0,
+    "CMIXIN": 1e-11
+  },
+  "signals": {
+    "A_LOW": 3e-05,
+    "M_LOW": 0.5,
+    "FC_LOW": 980000,
+    "FM_LOW": 2500,
+    "A_WANTED": 3e-05,
+    "M_WANTED": 0.5,
+    "FC_WANTED": 1000000,
+    "FM_WANTED": 1000,
+    "A_HIGH": 3e-05,
+    "M_HIGH": 0.5,
+    "FC_HIGH": 1020000,
+    "FM_HIGH": 3500,
+    "LO_LEVEL": 1,
+    "LO_EDGE": 1e-08,
+    "FLO": 1455000
+  },
+  "selected_station": "wanted",
+  "solver_options": "ngspice defaults (trapezoidal; reltol=1e-3)",
+  "provenance": {
+    "sha256": "89120dc1cb3a8fbec5477bb4268baa7aa0c75fe2aec4823add94fa87bbba394f",
+    "simulator_elapsed_seconds": 24.483179548999942,
+    "ngspice": "ngspice-44.2 : Circuit level simulation program",
+    "models": {
+      "kind": "upstream_core_mos_only",
+      "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436"
+    }
+  },
+  "audio_tone_hz": 1000,
+  "audio_peak_v": 0.04147923719494895,
+  "audio_dc_v": 1.4708294490535256,
+  "audio_above_1uv_reporting_floor": true,
+  "harmonic_ratio_2_to_5_percent": 1.0698388238631589,
+  "mixer_if_peak_v": 6.662075515993175e-05,
+  "filtered_if_peak_v": 0.000576759882983333,
+  "detector_drive_range_v": [
+    0.2781949903144501,
+    1.064286142240405
+  ],
+  "detector_drive_near_rail": false,
+  "supply_average_a": 8.381847826243928e-05,
+  "audio_20khz_peak_v": 0.0013312836377031294,
+  "audio_20khz_relative_db": -29.87120333606208,
+  "rf_to_if_lines": [
+    {
+      "station": "low",
+      "line": "lower",
+      "rf_hz": 977500,
+      "if_hz": 477500,
+      "input_peak_v": 7.491654899614416e-06,
+      "mixer_peak_v": 1.7392884264044493e-05,
+      "if_peak_v": 2.256485802599297e-06,
+      "loaded_mixer_voltage_conversion_db": 7.31587687069735
+    },
+    {
+      "station": "low",
+      "line": "carrier",
+      "rf_hz": 980000,
+      "if_hz": 475000,
+      "input_peak_v": 2.996644796014869e-05,
+      "mixer_peak_v": 6.954512657017002e-05,
+      "if_peak_v": 1.2604552044635558e-05,
+      "loaded_mixer_voltage_conversion_db": 7.312628689709184
+    },
+    {
+      "station": "low",
+      "line": "upper",
+      "rf_hz": 982500,
+      "if_hz": 472500,
+      "input_peak_v": 7.491568492450909e-06,
+      "mixer_peak_v": 1.7370399246320786e-05,
+      "if_peak_v": 4.600473027014484e-06,
+      "loaded_mixer_voltage_conversion_db": 7.304740921147982
+    },
+    {
+      "station": "wanted",
+      "line": "lower",
+      "rf_hz": 999000,
+      "if_hz": 456000,
+      "input_peak_v": 7.491283219098104e-06,
+      "mixer_peak_v": 1.6720875047038327e-05,
+      "if_peak_v": 0.0001414666251719598,
+      "loaded_mixer_voltage_conversion_db": 6.974055698634803
+    },
+    {
+      "station": "wanted",
+      "line": "carrier",
+      "rf_hz": 1000000,
+      "if_hz": 455000,
+      "input_peak_v": 2.9965065625165135e-05,
+      "mixer_peak_v": 6.662075515993175e-05,
+      "if_peak_v": 0.000576759882983333,
+      "loaded_mixer_voltage_conversion_db": 6.939886360749055
+    },
+    {
+      "station": "wanted",
+      "line": "upper",
+      "rf_hz": 1001000,
+      "if_hz": 454000,
+      "input_peak_v": 7.491249556008927e-06,
+      "mixer_peak_v": 1.650603789313054e-05,
+      "if_peak_v": 0.00014352514973305062,
+      "loaded_mixer_voltage_conversion_db": 6.861771456505811
+    },
+    {
+      "station": "high",
+      "line": "lower",
+      "rf_hz": 1016500,
+      "if_hz": 438500,
+      "input_peak_v": 7.490975613733412e-06,
+      "mixer_peak_v": 1.7473220144679996e-05,
+      "if_peak_v": 5.339249158814582e-06,
+      "loaded_mixer_voltage_conversion_db": 7.356691306979142
+    },
+    {
+      "station": "high",
+      "line": "carrier",
+      "rf_hz": 1020000,
+      "if_hz": 435000,
+      "input_peak_v": 2.9963655080852144e-05,
+      "mixer_peak_v": 7.020918019450903e-05,
+      "if_peak_v": 1.1633559170981242e-05,
+      "loaded_mixer_voltage_conversion_db": 7.395982256404673
+    },
+    {
+      "station": "high",
+      "line": "upper",
+      "rf_hz": 1023500,
+      "if_hz": 431500,
+      "input_peak_v": 7.490852149053096e-06,
+      "mixer_peak_v": 1.759880715297972e-05,
+      "if_peak_v": 1.7429046306615341e-06,
+      "loaded_mixer_voltage_conversion_db": 7.419040141625493
+    }
+  ],
+  "audio_lines": [
+    {
+      "frequency_hz": 1000,
+      "peak_v": 0.04147923719494895,
+      "dbc": 0.0
+    },
+    {
+      "frequency_hz": 2000,
+      "peak_v": 0.00039198563392195976,
+      "dbc": -40.49121220918697
+    },
+    {
+      "frequency_hz": 2500,
+      "peak_v": 6.979743349118843e-06,
+      "dbc": -75.47982615084771
+    },
+    {
+      "frequency_hz": 3000,
+      "peak_v": 0.00020609226074864385,
+      "dbc": -46.07538155587581
+    },
+    {
+      "frequency_hz": 3500,
+      "peak_v": 6.18155772441131e-06,
+      "dbc": -76.53465663964269
+    },
+    {
+      "frequency_hz": 4000,
+      "peak_v": 2.741922454469611e-05,
+      "dbc": -63.595511858875604
+    },
+    {
+      "frequency_hz": 5000,
+      "peak_v": 6.72601894566612e-06,
+      "dbc": -75.80145349612184
+    }
+  ],
+  "bias_and_lo": {
+    "xic1.lo_in": {
+      "min_v": -6.457351481720108e-07,
+      "mean_v": 0.8999194239793228,
+      "max_v": 1.800683646253855
+    },
+    "xic1.xcore.xmix.lo_a": {
+      "min_v": -0.02547475888967703,
+      "mean_v": 0.8941846820605445,
+      "max_v": 1.808003327674185
+    },
+    "xic1.xcore.xmix.lo_b": {
+      "min_v": -0.01052927866629103,
+      "mean_v": 0.9039598756565991,
+      "max_v": 1.875101478674978
+    },
+    "xic1.xcore.xmix.tail": {
+      "min_v": 0.2834505269696265,
+      "mean_v": 0.2843726788569867,
+      "max_v": 0.2845169171223472
+    },
+    "xic1.xcore.xmix.nb": {
+      "min_v": 0.6630395858933977,
+      "mean_v": 0.6630569865464551,
+      "max_v": 0.6630712177119734
+    },
+    "xic1.xcore.xmix.vb": {
+      "min_v": 0.8999381692196892,
+      "mean_v": 0.9000000028634233,
+      "max_v": 0.9000079355552666
+    }
+  },
+  "checks": {
+    "audio_fft_vs_fit_db": 2.7575595695780274e-06,
+    "mixer_if_fft_vs_integral_db": 0.0005207621878702772,
+    "filtered_if_fft_vs_integral_db": 3.0679191161705542e-09
+  },
+  "fft": {
+    "duration_s": 0.002,
+    "samples": 131072,
+    "bin_spacing_hz": 500.0,
+    "window": "rectangular; DC removed; one-sided peak volts"
+  },
+  "numerical_checks_pass": true,
+  "corner": "tt"
+}

@@ -1,0 +1,16 @@
+{
+  "A_LOW": 3e-05,
+  "M_LOW": 0.5,
+  "FC_LOW": 980000,
+  "FM_LOW": 2500,
+  "A_WANTED": 3e-05,
+  "M_WANTED": 0.5,
+  "FC_WANTED": 1000000,
+  "FM_WANTED": 1000,
+  "A_HIGH": 3e-05,
+  "M_HIGH": 0.5,
+  "FC_HIGH": 1020000,
+  "FM_HIGH": 3500,
+  "LO_LEVEL": 1,
+  "LO_EDGE": 1e-08
+}

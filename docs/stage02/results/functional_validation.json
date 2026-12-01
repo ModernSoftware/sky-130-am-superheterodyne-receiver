@@ -1,0 +1,56 @@
+{
+  "single_wanted": {
+    "pass": true,
+    "criterion": "Selected audio > 5 mV peak and translated carrier > 10 uV peak",
+    "audio_peak_v": 0.04149220605903697,
+    "mixer_if_peak_v": 6.663207430714779e-05
+  },
+  "three_wanted": {
+    "pass": true,
+    "criterion": "Selected audio > 5 mV peak and translated carrier > 10 uV peak; selected audio > 20 dB above other station-tone bins",
+    "audio_peak_v": 0.04147923719494895,
+    "mixer_if_peak_v": 6.662075515993175e-05
+  },
+  "three_low": {
+    "pass": true,
+    "criterion": "Selected audio > 5 mV peak and translated carrier > 10 uV peak; selected audio > 20 dB above other station-tone bins",
+    "audio_peak_v": 0.03774199570369659,
+    "mixer_if_peak_v": 6.661438171460052e-05
+  },
+  "three_high": {
+    "pass": true,
+    "criterion": "Selected audio > 5 mV peak and translated carrier > 10 uV peak; selected audio > 20 dB above other station-tone bins",
+    "audio_peak_v": 0.03366725949082263,
+    "mixer_if_peak_v": 6.666094085716399e-05
+  },
+  "band_low_wanted": {
+    "pass": true,
+    "criterion": "Selected audio > 5 mV peak and translated carrier > 10 uV peak",
+    "audio_peak_v": 0.04138652937746952,
+    "mixer_if_peak_v": 6.646380319171556e-05
+  },
+  "band_high_wanted": {
+    "pass": true,
+    "criterion": "Selected audio > 5 mV peak and translated carrier > 10 uV peak",
+    "audio_peak_v": 0.04134946615533464,
+    "mixer_if_peak_v": 6.64216793045867e-05
+  },
+  "no_rf_wanted": {
+    "pass": true,
+    "criterion": "Selected audio below 1 uV peak with RF or LO removed",
+    "audio_peak_v": 2.8773798771513553e-07,
+    "mixer_if_peak_v": 3.757436056188036e-07
+  },
+  "lo_off_wanted": {
+    "pass": true,
+    "criterion": "Selected audio below 1 uV peak with RF or LO removed",
+    "audio_peak_v": 1.2606835742310729e-11,
+    "mixer_if_peak_v": 9.91724668127411e-11
+  },
+  "image_wanted": {
+    "pass": true,
+    "criterion": "Selected audio > 5 mV peak and translated carrier > 10 uV peak",
+    "audio_peak_v": 0.04132241476924925,
+    "mixer_if_peak_v": 6.636119693529133e-05
+  }
+}
