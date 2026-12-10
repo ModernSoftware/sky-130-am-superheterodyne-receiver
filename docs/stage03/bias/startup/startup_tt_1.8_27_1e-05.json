@@ -1,0 +1,38 @@
+{
+  "case": "startup_tt_1.8_27_1e-05",
+  "corner": "tt",
+  "vdd_v": 1.8,
+  "temp_c": 27,
+  "ramp_seconds": 1e-05,
+  "end_seconds": 0.00151,
+  "final_mean": {
+    "vdd": 1.799999999999726,
+    "bp": 0.5329882526738104,
+    "xic1.if_drive": 0.6293990757966683,
+    "xic1.if_out": 0.06691110904598856,
+    "xic1.xcore.xif.boost1": 0.6859522428875151,
+    "xic1.xcore.xif.det_in": 0.6844367876725815,
+    "xic1.xcore.xif.isolated": 0.637492499730411,
+    "audio": 0.7156888656616202,
+    "supply_current": -0.00034340222252138785
+  },
+  "last_200us_peak_to_peak": {
+    "vdd": 0.0,
+    "bp": 2.0508170606170495e-08,
+    "xic1.if_drive": 0.03988722403002243,
+    "xic1.if_out": 0.009185057163070595,
+    "xic1.xcore.xif.boost1": 8.79329976055665e-07,
+    "xic1.xcore.xif.det_in": 7.629133528253007e-07,
+    "xic1.xcore.xif.isolated": 7.069464941222847e-07,
+    "audio": 1.0423177321250421e-08,
+    "supply_current": 2.533660742001136e-08
+  },
+  "settled_screen_pass": false,
+  "criterion": "Last 200 us peak-to-peak of bias, IF and audio voltages < 10 uV; 1.5 ms after ramp. No RF or LO.",
+  "provenance": {
+    "sha256": "354ac0c78573ba9e055ad3a1d4c8c253986276a8642241cc338d5c6a37793740",
+    "elapsed_s": 121.84593771599975,
+    "ngspice": "ngspice-44.2 : Circuit level simulation program"
+  },
+  "scope": "IF fixture supply ramp from solved zero-supply OP; not complete receiver/oscillator startup."
+}
