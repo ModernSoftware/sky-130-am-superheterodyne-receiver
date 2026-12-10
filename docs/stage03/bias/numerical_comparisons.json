@@ -26,5 +26,26 @@
     "filtered_if_peak_v_difference_db": 0.00602680782547791,
     "harmonic_ratio_difference_percentage_points": 0.00657487670237944,
     "pass": true
+  },
+  "receiver_link100p/nominal_quick_vs_audit": {
+    "audio_peak_v_difference_db": 0.015553831091275245,
+    "mixer_if_peak_v_difference_db": 0.002668342046136163,
+    "filtered_if_peak_v_difference_db": 0.010029502808557645,
+    "harmonic_ratio_difference_percentage_points": 0.3743178119062564,
+    "pass": false
+  },
+  "receiver_link100p/nominal_audit_vs_accurate": {
+    "audio_peak_v_difference_db": 0.0006129469813379415,
+    "mixer_if_peak_v_difference_db": 0.0023268919161397675,
+    "filtered_if_peak_v_difference_db": 0.002047501316298544,
+    "harmonic_ratio_difference_percentage_points": 0.01007706219768073,
+    "pass": true
+  },
+  "receiver_link100p/ss_low_cold_audit_vs_accurate": {
+    "audio_peak_v_difference_db": 0.009234659455102979,
+    "mixer_if_peak_v_difference_db": 0.005315962321036455,
+    "filtered_if_peak_v_difference_db": 0.006028760012135918,
+    "harmonic_ratio_difference_percentage_points": 0.018306677382452285,
+    "pass": true
   }
 }

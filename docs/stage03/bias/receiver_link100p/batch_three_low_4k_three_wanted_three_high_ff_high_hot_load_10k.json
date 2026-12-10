@@ -1,0 +1,22 @@
+{
+  "three_low_4k": {
+    "pass": true,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; selected tone > 20 dB above the other station-tone bins"
+  },
+  "three_wanted": {
+    "pass": true,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; selected tone > 20 dB above the other station-tone bins"
+  },
+  "three_high": {
+    "pass": true,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; selected tone > 20 dB above the other station-tone bins"
+  },
+  "ff_high_hot": {
+    "pass": true,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+  },
+  "load_10k": {
+    "pass": true,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+  }
+}

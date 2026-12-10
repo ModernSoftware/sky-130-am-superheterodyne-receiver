@@ -1,0 +1,6 @@
+{
+  "nominal": {
+    "pass": true,
+    "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+  }
+}

@@ -35,6 +35,8 @@ The generated file to inspect/edit is `xschem/simulation/stage03d_signals.inc`. 
 
 For Python plots and measurements, use the same command **without `--prepare-only`** and optionally add `--reuse`. A cached run is reused only if the circuit, settings, model identity and simulator match. `--reuse` does not skip a new experiment. A successful completed ngspice run followed by tiny FFT/fit differences is an analysis-consistency check, not a receiver pass by itself.
 
+Use `--name my_experiment` for parameter changes you want to retain separately. The JSON records the actual parameters; overriding `CLINKVAL` changes the external board even though the runner's output folder is named for the default 100 pF configuration.
+
 ## Interpreting the plots
 
 - GUI `mixer_dbc` and `if_dbc` each use their **own 455 kHz carrier** as 0 dB. Compare their relative spectral shapes; their vertical separation is not absolute insertion loss.
@@ -52,7 +54,7 @@ python scripts/probe_stage03d.py --pdk-library "$PDK_ROOT/sky130A/libs.tech/ngsp
 
 The DC/AC checks avoid simulating millions of RF switching timesteps. Startup has a longer simulated time but no driven RF/LO. Read their stated limitations before using them instead of a full receiver run.
 
-Use `--profile audit` for the tighter-tolerance comparison (reltol=1e-4 and a 10 ns maximum step), or `--profile accurate` for the next comparison (reltol=3e-5 and a 5 ns maximum step). Read the [numerical comparisons](numerical_comparisons.json) before quoting precise distortion: the nominal quick/audit comparison exceeds the chosen 0.2-percentage-point harmonic-ratio limit, even though both functional tests pass. The `precision` and `fine` profiles remain available, but are much more expensive on this circuit; interrupted runs are not validation results.
+Use `--profile audit` for the tighter-tolerance comparison (reltol=1e-4 and a 10 ns maximum step), or `--profile accurate` for the next comparison (reltol=3e-5 and a 5 ns maximum step). Read the [numerical comparisons](numerical_comparisons.json) before quoting precise distortion: the selected nominal quick/audit comparison differs by about 0.374 percentage points and exceeds the chosen 0.2-point limit, even though both functional tests pass. The selected nominal and cold/low-supply audit/accurate comparisons pass. The `precision` and `fine` profiles remain available, but are much more expensive on this circuit; interrupted runs are not validation results.
 
 The selected startup command runs one supply ramp. To reproduce the slow/cold/low-supply ramp use `--startup-case ss_low_cold --ramp 0.001`. Omitting both selectors requests six long runs. The RF runs start from solved powered DC; startup instead begins unpowered and observes 100 ms after the ramp to check the selected 100 pF return link and the two 100 nF blocking capacitors. Do not repeat this long check after every audio-frequency edit.
 

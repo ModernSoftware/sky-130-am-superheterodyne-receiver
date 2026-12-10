@@ -1,0 +1,12 @@
+{
+  "sha256": "bbbead150cfbc5bc15512b25a37c367d4433088872b83ebe1466aebdec6d159d",
+  "elapsed_s": 61.87421700300001,
+  "ngspice": "ngspice-44.2 : Circuit level simulation program",
+  "purpose": "Short no-RF Gear-order-2 runtime diagnostic, not settled audio qualification",
+  "external_link_cap_f": 1e-10,
+  "simulated_duration_s": 2e-05,
+  "time_points": 11738,
+  "median_step_s": 6.25e-10,
+  "profile": "reltol=1e-4, vntol=1e-7, abstol=1e-13, chgtol=1e-14; Gear order 2; maxstep 10 ns",
+  "decision": "No sufficient runtime benefit established; keep the full trapezoidal control running. No noise or stability conclusion from this short trace."
+}

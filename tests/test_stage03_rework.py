@@ -16,7 +16,7 @@ class ReworkTests(unittest.TestCase):
    self.assertEqual(len(re.findall(r'(?m)^XP\d ',b[f'receiver_{stage}_chip'])),6)
    for name,body in b.items():
     if name not in ('tt_analog_path','can_42if104','can_42if106'):
-     self.assertNotRegex(body.split('\n',1)[1],r'(?m)^[RCLBEFGH]\S*\s')
+     self.assertNotRegex(body.split('\n',1)[1],r'(?m)^[RCLBEFGHVI]\S*\s')
    self.assertNotIn('XCRF',b['rf_mixer_s3b'])
    self.assertRegex(text,r'(?m)^CRFEXT rf_in \S+ \{CRFEXT\}')
    self.assertNotIn('VDDVAL/2+amwave',text)

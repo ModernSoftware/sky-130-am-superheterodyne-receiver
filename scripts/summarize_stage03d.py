@@ -64,5 +64,18 @@ def main():
     for col,label in [(1,'VDD'),(2,'PMOS bias'),(4,'Filtered IF DC'),(7,'Isolated IF DC'),(8,'Audio DC')]:ax.plot(a[:,0]*1000,a[:,col],label=label,lw=1)
     ax.set(title=f"{r['corner']}, {r['temp_c']:g} °C, {r['vdd_v']:g} V, {r['ramp_seconds']*1e6:g} µs supply ramp",xlabel='Time (ms)',ylabel='Voltage (V)');ax.grid(alpha=.25);ax.legend(fontsize=8,ncol=3)
    save(fig,'supply_startup.svg')
+  paired=[('tt',1.8,27,1e-5,'Nominal'),('ss',1.71,-20,.001,'Slow MOS, cold, low supply')]
+  pairs=[]
+  for corner,vdd,temp,ramp,title in paired:
+   old=f'startup_{corner}_{vdd:g}_{temp:g}_{ramp:g}_settle0.05_audit'
+   new_name=f'startup_{corner}_{vdd:g}_{temp:g}_{ramp:g}_settle0.1_link100p_dc_lo'
+   if all((OUT/'startup'/(n+'.csv')).exists() for n in (old,new_name)):pairs.append((old,new_name,title))
+  if pairs:
+   fig,axs=plt.subplots(1,len(pairs),figsize=(11,4),layout='constrained',squeeze=False)
+   for ax,(old,new_name,title) in zip(axs[0],pairs):
+    for name,label,color in [(old,'Initial: 100 nF link','#b54935'),(new_name,'Selected: 100 pF link','#087b52')]:
+     a=np.loadtxt(OUT/'startup'/(name+'.csv'),delimiter=',',skiprows=1);ax.plot(a[:,0]*1000,a[:,4],label=label,color=color)
+    ax.set(title=title,xlabel='Time after power-on (ms)',ylabel='Final tuned-stage DC output (V)',xlim=(0,100));ax.grid(alpha=.25);ax.legend(fontsize=8)
+   save(fig,'startup_link_comparison.svg')
  print(f'{len(new)} new AC points; {len(records)} completed RF runs; {sum(functional(r)["pass"] for r in records.values())} pass RF screens.')
 if __name__=='__main__':main()
