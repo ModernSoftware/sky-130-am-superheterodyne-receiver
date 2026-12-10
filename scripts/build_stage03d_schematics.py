@@ -50,6 +50,8 @@ if __name__=='__main__':
   for ext in ['sch','sym']:
    f=XD/(name+'.'+ext)
    if f.exists():(XD/(name.replace('03c','03d')+'.'+ext)).write_text(f.read_text().replace('stage03c','stage03d').replace('receiver_if_s3c','receiver_if_s3d').replace('Stage 03c','Stage 03d'))
- p=json.loads((ROOT/'config/stage03c.json').read_text())|{'RIFREF':240000,'RDEGD':15000}
+ board=XD/'receiver_stage03d_tb.sch'
+ board.write_text(board.read_text().replace('name=CLINK value=\\{CBLOCK\\}', 'name=CLINK value=\\{CLINKVAL\\}'))
+ p=json.loads((ROOT/'config/stage03c.json').read_text())|{'RIFREF':240000,'RDEGD':15000,'CLINKVAL':100e-12}
  (ROOT/'config/stage03d.json').write_text(json.dumps(p,indent=2)+'\n')
  print('Stage 03d current-biased IF drawings written.')

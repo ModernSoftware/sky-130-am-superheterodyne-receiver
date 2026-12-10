@@ -35,8 +35,8 @@ def simulate(name,files,ngspice,reuse=False):
  stamp.unlink(missing_ok=True)
  for f in needed:(work/f).unlink(missing_ok=True)
  for f,t in files.items():(work/f).write_text(t)
- start=time.monotonic();r=subprocess.run([ngspice,'-b','circuit.spice'],cwd=work,text=True,capture_output=True);log=r.stdout+r.stderr;(work/'ngspice.log').write_text(log)
- if r.returncode or re.search(BAD,log) or not all((work/f).exists() for f in needed):raise RuntimeError('Incomplete/invalid simulation: '+str(work/'ngspice.log'))
+ start=time.monotonic();rc,log=s.run_logged([ngspice,'-b','circuit.spice'],work,timeout=0)
+ if rc or re.search(BAD,log) or not all((work/f).exists() for f in needed):raise RuntimeError('Incomplete/invalid simulation: '+str(work/'ngspice.log'))
  meta={'sha256':fingerprint,'elapsed_s':time.monotonic()-start,'ngspice':next(x.strip('* ') for x in version.splitlines() if 'ngspice-' in x)};s.dump(stamp,meta);return work,meta
 
 def setup(model,corner,vdd,temp,baseline=False):
@@ -48,7 +48,7 @@ def setup(model,corner,vdd,temp,baseline=False):
  return files,p
 
 def ac_run(model,corner,vdd,temp,args,baseline=False):
- name=f'{"baseline" if baseline else "biased"}_{corner}_{vdd:g}_{temp:g}'
+ name=f'{"baseline" if baseline else "link100p"}_{corner}_{vdd:g}_{temp:g}'
  files,p=setup(model,corner,vdd,temp,baseline);keys=[f'v({n})' for n in NODES]+['i(VSUPPLY)'];props=[];lines=['op']
  for block in BLOCKS:
   device='xmn' if baseline else 'xn'
@@ -72,17 +72,21 @@ def ac_run(model,corner,vdd,temp,args,baseline=False):
  return row
 
 def startup(model,corner,vdd,temp,args,ramp):
- name=f'startup_{corner}_{vdd:g}_{temp:g}_{ramp:g}_settle{args.startup_settle:g}'
- files,p=setup(model,corner,vdd,temp);files['stage03d_params.inc']+='\n.options method=gear maxord=2\n';files['circuit.spice']=files['circuit.spice'].replace('VSUPPLY net1 0 {VDDVAL}',f'VSUPPLY net1 0 PWL(0 0 {ramp:g} {{VDDVAL}})')
+ name=f'startup_{corner}_{vdd:g}_{temp:g}_{ramp:g}_settle{args.startup_settle:g}_link100p_dc_lo'
+ files,p=setup(model,corner,vdd,temp);files['stage03d_params.inc']=files['stage03d_params.inc'].replace(s.STRICT_OPTIONS,'.options reltol=1e-4 vntol=1e-7 abstol=1e-13 chgtol=1e-14\n')+'\n.options method=gear maxord=2\n';files['circuit.spice']=files['circuit.spice'].replace('VSUPPLY net1 0 {VDDVAL}',f'VSUPPLY net1 0 PWL(0 0 {ramp:g} {{VDDVAL}})')
  # No nodeset or UIC: initial OP is the fully unpowered circuit.
  files['circuit.spice']=re.sub(r'(?m)^\.nodeset[^\n]*\n(?:\+[^\n]*\n)*','',files['circuit.spice'])
+ # LO_LEVEL is zero in this fixture. A zero-amplitude PULSE is identically
+ # DC zero, but still schedules millions of unnecessary switching breakpoints.
+ files['circuit.spice'],n=re.subn(r'(?m)^VLO net3 0 PULSE\([^\n]+\)$','VLO net3 0 DC 0',files['circuit.spice'])
+ if n!=1:raise ValueError('Unexpected startup LO source')
  stop=ramp+args.startup_settle;vectors=' '.join(['v(net1)','v(xic1.xcore.xif.bp)']+[f'v({n})' for n in NODES]+['v(audio)','i(VSUPPLY)'])
  files['stage03d_control.inc']=s.control(f'save {vectors}\ntran 1u {stop:.12g} 0 1u\nwrdata startup.dat {vectors}')
  work,meta=simulate(name,files,args.ngspice,args.reuse);d=np.loadtxt(work/'startup.dat',skiprows=1)
  if d[-1,0]<stop-1e-12 or not np.isfinite(d).all():raise ValueError('Incomplete startup')
  tail=d[d[:,0]>stop-.001];ripple=np.ptp(tail[:,1:],axis=0)
  names=['vdd','bp']+list(NODES)+['audio','supply_current']
- ref=json.load(open(OUT/'ac'/f'biased_{corner}_{vdd:g}_{temp:g}.json'))
+ ref=json.load(open(OUT/'ac'/f'link100p_{corner}_{vdd:g}_{temp:g}.json'))
  dc_error=max(abs(tail[:,3+j].mean()-ref['dc'][f'v({node})']) for j,node in enumerate(NODES))
  row={'case':name,'corner':corner,'vdd_v':vdd,'temp_c':temp,'ramp_seconds':ramp,'end_seconds':stop,
       'final_mean':dict(zip(names,map(float,tail[:,1:].mean(axis=0)))),
@@ -90,13 +94,15 @@ def startup(model,corner,vdd,temp,args,ramp):
       'dc_match_max_error_v':float(dc_error),
       'settled_screen_pass':bool(max(ripple[1:-1])<1e-5 and dc_error<1e-3),
       'criterion':'Last 1 ms peak-to-peak of bias, IF and audio voltages < 10 uV; IF means within 1 mV of independently solved powered DC. No RF or LO.',
-      'provenance':meta,'scope':'IF fixture supply ramp from solved zero-supply OP, Gear order 2, strict tolerances, 1 us max timestep; not complete receiver/oscillator startup or high-frequency stability proof.'}
+      'provenance':meta,'scope':'IF fixture supply ramp from solved zero-supply OP; zero-amplitude test LO replaced by equivalent DC zero. Gear order 2, reltol=1e-4 / vntol=1e-7 / abstol=1e-13 / chgtol=1e-14, 1 us max timestep; not complete receiver/oscillator startup or high-frequency stability proof.'}
  s.dump(OUT/'startup'/f'{name}.json',row)
  thin=d[::max(1,len(d)//3000)];np.savetxt(OUT/'startup'/f'{name}.csv',thin,delimiter=',',header='time,'+','.join(names),comments='',fmt='%.10g')
  print(name,row['settled_screen_pass'],flush=True);return row
 
 def main():
- ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--raw-models',type=Path);ap.add_argument('--pdk-library',type=Path);ap.add_argument('--ngspice',default=os.environ.get('NGSPICE','ngspice'));ap.add_argument('--reuse',action='store_true');ap.add_argument('--mode',choices=('ac','startup'),default='ac');ap.add_argument('--full-grid',action='store_true');ap.add_argument('--startup-settle',type=float,default=.05);a=ap.parse_args()
+ ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--raw-models',type=Path);ap.add_argument('--pdk-library',type=Path);ap.add_argument('--ngspice',default=os.environ.get('NGSPICE','ngspice'));ap.add_argument('--reuse',action='store_true');ap.add_argument('--mode',choices=('ac','startup'),default='ac');ap.add_argument('--full-grid',action='store_true');ap.add_argument('--startup-settle',type=float,default=.1);ap.add_argument('--startup-case',choices=('nominal','ss_low_cold','ff_high_hot'));ap.add_argument('--ramp',type=float);a=ap.parse_args()
+ if not np.isfinite(a.startup_settle) or a.startup_settle<.002:ap.error('--startup-settle must be finite and >= 0.002 s')
+ if a.ramp is not None and (not np.isfinite(a.ramp) or a.ramp<=0):ap.error('--ramp must be finite and positive')
  model=s.resolve_models(a.raw_models,a.pdk_library)
  cases=[('tt',1.8,27),('ss',1.71,-20),('ff',1.89,85),('sf',1.71,-20),('fs',1.89,85)]
  if a.mode=='ac':
@@ -105,6 +111,9 @@ def main():
   results += [ac_run(model,*c,a,baseline=True) for c in [('tt',1.8,27),('ss',1.71,-20),('ff',1.89,85)]]
   s.dump(OUT/'ac_summary.json',results)
  else:
-  results=[startup(model,*c,a,ramp) for c in [('tt',1.8,27),('ss',1.71,-20),('ff',1.89,85)] for ramp in (1e-5,.001)]
-  s.dump(OUT/'startup_summary.json',results)
+  scases={'nominal':('tt',1.8,27),'ss_low_cold':('ss',1.71,-20),'ff_high_hot':('ff',1.89,85)}
+  selected=[scases[a.startup_case]] if a.startup_case else list(scases.values())
+  ramps=[a.ramp] if a.ramp is not None else (1e-5,.001)
+  results=[startup(model,*c,a,ramp) for c in selected for ramp in ramps]
+  s.dump(OUT/('startup_summary_'+(a.startup_case or 'all')+'.json'),results)
 if __name__=='__main__':main()

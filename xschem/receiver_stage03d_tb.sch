@@ -48,7 +48,7 @@ N 250 810 510 810 {}
 N 1040 260 1040 430 {}
 N 1040 430 1570 430 {}
 N 1570 430 1570 570 {}
-C {devices/capa.sym} 1570 600 0 0 {name=CLINK value=\{CBLOCK\} m=1}
+C {devices/capa.sym} 1570 600 0 0 {name=CLINK value=\{CLINKVAL\} m=1}
 N 1570 630 1570 750 {}
 N 1570 750 1460 750 {}
 N 1200 260 1200 350 {}

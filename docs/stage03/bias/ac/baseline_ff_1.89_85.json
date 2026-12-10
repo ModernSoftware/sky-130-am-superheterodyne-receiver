@@ -125,8 +125,8 @@
     "20000": -30.305689165041812
   },
   "provenance": {
-    "sha256": "eba7ddf0c0537104f4a8462d0f4f43584ea9f96c7ca25ce7e00e7ec2b6473880",
-    "elapsed_s": 1.3909605869994266,
+    "sha256": "441ded1e607cbdf2ca84efd353b623ddeb15844af0dd2c68ea71d2ddb416b18c",
+    "elapsed_s": 1.417894158999843,
     "ngspice": "ngspice-44.2 : Circuit level simulation program",
     "models": {
       "kind": "upstream_core_mos_only",

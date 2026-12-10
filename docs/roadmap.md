@@ -6,13 +6,15 @@ Keep each stage branch after merging. Stage 01 and Stage 02 were merged through 
 |---|---|
 | 01 — IF + detector | Three IF pins, MOS audio recovery, distinct-station spectra and numerical checks. Retained branch `stage/01-if-envelope-detector`. |
 | 02 — mixer with controlled LO | MOS mixer, three RF stations and LO selection, recovered tones, RF-band endpoints, image/negative controls and initial operating-range screens. See [Stage 02](stage02/README.md). |
-| 03 — strengthen silicon implementation | Physical SKY130 passives, area estimate, improved detector/audio interfaces and bias/gain diagnosis. [The rework](stage03/rework/README.md) improves the original low-supply/slow-cold failures and reduces capacitor area, but the combined slow/cold/low-supply corner still fails. Follow [the measured next design gate](stage03/rework/next-step.md). |
+| 03 — strengthen silicon implementation | Physical SKY130 passives, area estimate, improved detector/audio interfaces and bias/gain diagnosis. [Stage 03c](stage03/rework/README.md) reduced capacitor area but exposed a combined slow/cold/low-supply gain failure. [Stage 03d](stage03/bias/README.md) introduces current bias and corrects the external return capacitor for startup damping. Follow its [validation decision](stage03/bias/validation.md) and [next steps](stage03/bias/next-step.md). |
 | 04 — internal LO with external tank | After the gain/bias gate and an initial floorplan: startup, amplitude control, feasible one-pin tank interface, tuning range and supply/temperature behavior. Model dual-gang capacitor tracking, padding/trimming and the 455 kHz offset across the band. |
 | 05 — RF-to-audio integration | Antenna tank, actual LO, mixer, IF and audio. Demonstrate station selection, image/blocker behavior, useful input range, noise and gain control. |
 | 06 — layout and tapeout | Shuttle-specific wrapper, Magic placement/routing, DRC, Netgen LVS, extraction, post-layout simulations, terminal stress and final pin/area/power checks; then real GDS/LEF and submission metadata. |
 
-The minimum practical area is the goal, with four tiles as the user's ceiling. Stage 03c's planning estimate is about 55,600 µm², leaving about 19,600 µm² against the existing four-tile planning rectangle. This is not a demonstrated layout fit; the current estimate does not support one or two tiles. Preserve room for the physical LO and integration overhead.
+The minimum practical area is the goal, with four tiles as the user's ceiling. Stage 03d's planning estimate is about 54,800 µm², leaving about 20,400 µm² against the existing four-tile planning rectangle. This is not a demonstrated layout fit; the current estimate does not support one or two tiles. Preserve room for the physical LO and integration overhead.
 
 No negative supply or separate virtual-ground pin is needed. The six analog connections remain RF, the future LO/tank interface, audio and three IF nodes. Supplies are separate. The new external RF coupling capacitor uses the existing RF pin; moving other internal capacitors outside generally requires access to their internal nodes.
 
 “Receiver pipeline” describes the signal flow, but bias, loading and feedback couple the blocks. Therefore each circuit change must be checked in the accumulated receiver as well as in its focused bench. No empty or fictitious layout/GDS files are supplied at this stage.
+
+The AM receiver remains the current priority. Separate SKY130 preparation experiments are deferred until later.

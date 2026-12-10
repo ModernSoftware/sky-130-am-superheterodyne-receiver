@@ -9,7 +9,7 @@ CRFEXT rf_in net2 {CRFEXT} m=1
 VLO net3 0 PULSE(0 {VDDVAL*LO_LEVEL} 0 {LO_EDGE} {LO_EDGE} {0.5/FLO-LO_EDGE} {1/FLO})
 RLOAD audio 0 {AUDIOLOAD} m=1
 CB1 net4 net5 {CBLOCK} m=1
-CLINK net6 net7 {CBLOCK} m=1
+CLINK net6 net7 {CLINKVAL} m=1
 CB3 net8 tank_load {CBLOCK} m=1
 XT1 tank_a net5 0 net9 0 can_42if104
 XT2 tank_b net10 0 net7 0 can_42if106

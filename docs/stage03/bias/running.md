@@ -2,6 +2,8 @@
 
 Run Python commands from the **repository root** with the existing virtual environment active. No new Python dependency is required.
 
+The selected Stage 03d board uses `CLINKVAL=100e-12` (100 pF) for CLINK. CB1/CB3 still use `CBLOCK=1e-7` (100 nF). New Python results go to `docs/stage03/bias/receiver_link100p/`; the `receiver/` folder preserves the initial 100 nF-link experiment.
+
 ## Prepare a single-station GUI run
 
 ```bash
@@ -22,7 +24,7 @@ Return to the repository root (`cd ..` if currently in `xschem`) and prepare:
 ```bash
 python scripts/run_stage03d.py --prepare-only \
   --pdk-library "$PDK_ROOT/sky130A/libs.tech/ngspice/sky130.lib.spice" \
-  --case three --station low --signal FM_LOW=4000 --profile precision
+  --case three --station low --signal FM_LOW=4000 --profile quick
 cd xschem
 xschem --rcfile xschemrc receiver_stage03d_tb.sch
 ```
@@ -45,10 +47,14 @@ For Python plots and measurements, use the same command **without `--prepare-onl
 ```bash
 python scripts/probe_stage03d.py --pdk-library "$PDK_ROOT/sky130A/libs.tech/ngspice/sky130.lib.spice" --full-grid --reuse
 python scripts/loop_stage03d.py --pdk-library "$PDK_ROOT/sky130A/libs.tech/ngspice/sky130.lib.spice" --reuse
-python scripts/probe_stage03d.py --pdk-library "$PDK_ROOT/sky130A/libs.tech/ngspice/sky130.lib.spice" --mode startup --reuse
+python scripts/probe_stage03d.py --pdk-library "$PDK_ROOT/sky130A/libs.tech/ngspice/sky130.lib.spice" --mode startup --startup-case nominal --ramp 1e-5 --reuse
 ```
 
 The DC/AC checks avoid simulating millions of RF switching timesteps. Startup has a longer simulated time but no driven RF/LO. Read their stated limitations before using them instead of a full receiver run.
+
+Use `--profile audit` for the tighter-tolerance comparison (reltol=1e-4 and a 10 ns maximum step), or `--profile accurate` for the next comparison (reltol=3e-5 and a 5 ns maximum step). Read the [numerical comparisons](numerical_comparisons.json) before quoting precise distortion: the nominal quick/audit comparison exceeds the chosen 0.2-percentage-point harmonic-ratio limit, even though both functional tests pass. The `precision` and `fine` profiles remain available, but are much more expensive on this circuit; interrupted runs are not validation results.
+
+The selected startup command runs one supply ramp. To reproduce the slow/cold/low-supply ramp use `--startup-case ss_low_cold --ramp 0.001`. Omitting both selectors requests six long runs. The RF runs start from solved powered DC; startup instead begins unpowered and observes 100 ms after the ramp to check the selected 100 pF return link and the two 100 nF blocking capacitors. Do not repeat this long check after every audio-frequency edit.
 
 Full regression cases can be selected instead of rerunning the whole set:
 

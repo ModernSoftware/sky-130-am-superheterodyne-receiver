@@ -8,11 +8,12 @@ from summarize_stage03 import functional
 class ReworkTests(unittest.TestCase):
  def test_physical_boundary_and_six_paths(self):
   original=blocks((ROOT/'xschem/simulation/receiver_stage03_tb.spice').read_text())
-  for stage in ('stage03b','stage03c'):
+  for stage in ('stage03b','stage03c','stage03d'):
    text=(ROOT/f'xschem/simulation/receiver_{stage}_tb.spice').read_text();b=blocks(text)
    for name in ('tt_analog_path','can_42if104','can_42if106'):
     self.assertEqual(original[name],b[name])
    self.assertEqual(b[f'receiver_{stage}_chip'].splitlines()[0].split(),[f'io_a{i}' for i in range(6)]+['VDD','VGND'])
+   self.assertEqual(len(re.findall(r'(?m)^XP\d ',b[f'receiver_{stage}_chip'])),6)
    for name,body in b.items():
     if name not in ('tt_analog_path','can_42if104','can_42if106'):
      self.assertNotRegex(body.split('\n',1)[1],r'(?m)^[RCLBEFGH]\S*\s')
@@ -25,7 +26,7 @@ class ReworkTests(unittest.TestCase):
   self.assertIn('XISOBUF',b['receiver_if_s3c'])
   chip=b['receiver_stage03c_chip'];self.assertEqual(len(re.findall(r'(?m)^XP\d ',chip)),6)
  def test_each_rework_gui_uses_distinct_files_in_fresh_process(self):
-  for stage in ('stage03b','stage03c'):
+  for stage in ('stage03b','stage03c','stage03d'):
    code=f'''import sys,json;sys.path.insert(0,'scripts')
 from run_{stage} import configure
 s=configure();p=json.load(open('config/{stage}.json'));v=json.load(open('config/rf_signals.json'))

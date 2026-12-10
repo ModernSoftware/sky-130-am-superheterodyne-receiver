@@ -1,4 +1,4 @@
-"""Recompute the isolated rework's planning estimate from its physical hierarchy."""
+"""Recompute the current-biased IF candidate's physical hierarchy area estimate."""
 import json,csv
 from area_stage03 import ROOT,inventory,report
 if __name__=='__main__':

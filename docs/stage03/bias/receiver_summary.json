@@ -1,1 +1,111 @@
-[]
+[
+  {
+    "file": "receiver/ff_high_hot/quick.json",
+    "functional_screen": {
+      "pass": true,
+      "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+    },
+    "audio_peak_v": 0.003666426578015949,
+    "harmonic_ratio_percent": 0.405831079036581
+  },
+  {
+    "file": "receiver/lo_off/audit.json",
+    "functional_screen": {
+      "pass": true,
+      "criterion": "Every 500 Hz FFT bin from 500 Hz to 20 kHz < 1 \u00b5V peak; numerical consistency passes",
+      "largest_audio_bin_v": 1.2686691833103428e-10
+    },
+    "audio_peak_v": 1.2686691833103428e-10,
+    "harmonic_ratio_percent": null
+  },
+  {
+    "file": "receiver/load_10k/quick.json",
+    "functional_screen": {
+      "pass": true,
+      "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+    },
+    "audio_peak_v": 0.003661501295680153,
+    "harmonic_ratio_percent": 0.30893783602158537
+  },
+  {
+    "file": "receiver/nominal/accurate.json",
+    "functional_screen": {
+      "pass": true,
+      "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+    },
+    "audio_peak_v": 0.0038308265271360235,
+    "harmonic_ratio_percent": 0.27407050727109683
+  },
+  {
+    "file": "receiver/nominal/audit.json",
+    "functional_screen": {
+      "pass": true,
+      "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+    },
+    "audio_peak_v": 0.003831056974982911,
+    "harmonic_ratio_percent": 0.2536976823196826
+  },
+  {
+    "file": "receiver/nominal/quick.json",
+    "functional_screen": {
+      "pass": true,
+      "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+    },
+    "audio_peak_v": 0.003835533233884188,
+    "harmonic_ratio_percent": 0.5468855756810379
+  },
+  {
+    "file": "receiver/ss_low_cold/accurate.json",
+    "functional_screen": {
+      "pass": true,
+      "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+    },
+    "audio_peak_v": 0.0033480914223491917,
+    "harmonic_ratio_percent": 0.8583355763967744
+  },
+  {
+    "file": "receiver/ss_low_cold/audit.json",
+    "functional_screen": {
+      "pass": true,
+      "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+    },
+    "audio_peak_v": 0.0033505655983688733,
+    "harmonic_ratio_percent": 0.8649104530991538
+  },
+  {
+    "file": "receiver/ss_low_cold/quick.json",
+    "functional_screen": {
+      "pass": true,
+      "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+    },
+    "audio_peak_v": 0.003341620717934679,
+    "harmonic_ratio_percent": 0.7347421123320682
+  },
+  {
+    "file": "receiver/three_high/quick.json",
+    "functional_screen": {
+      "pass": true,
+      "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; selected tone > 20 dB above the other station-tone bins"
+    },
+    "audio_peak_v": 0.0033091835012408464,
+    "harmonic_ratio_percent": 0.19305297319626769
+  },
+  {
+    "file": "receiver/three_low_4k/quick.json",
+    "functional_screen": {
+      "pass": true,
+      "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; selected tone > 20 dB above the other station-tone bins"
+    },
+    "audio_peak_v": 0.0031033605975799732,
+    "harmonic_ratio_percent": 3.2214427948537137
+  },
+  {
+    "file": "receiver/three_wanted/quick.json",
+    "functional_screen": {
+      "pass": true,
+      "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; selected tone > 20 dB above the other station-tone bins"
+    },
+    "audio_peak_v": 0.0038226441862172114,
+    "harmonic_ratio_percent": 0.2268131020138477
+  }
+]

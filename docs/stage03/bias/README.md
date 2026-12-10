@@ -6,6 +6,7 @@ Stage 03c recovers tones and gives useful selectivity at nominal conditions, but
 
 - [Design and boundaries](design.md)
 - [Run in Xschem or Python](running.md)
+- [Validation decision and remaining limits](validation.md)
 - [Completed DC/AC points](ac-results.md)
 - [Completed receiver runs](receiver-results.md)
 - [Startup measurements](startup-results.md)

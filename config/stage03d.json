@@ -68,5 +68,6 @@
   "CRFEXT": 1e-08,
   "RISO": 100000,
   "RIFREF": 240000,
-  "RDEGD": 15000
+  "RDEGD": 15000,
+  "CLINKVAL": 1e-10
 }

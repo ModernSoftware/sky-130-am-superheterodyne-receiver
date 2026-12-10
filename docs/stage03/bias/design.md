@@ -24,6 +24,14 @@ The tuned-node drivers remain high-output-impedance current stages. Substituting
 
 The RF mixer, carrier limiter, product detector, audio low-pass and compensated audio buffer remain the Stage 03c versions. The controlled test LO is still external to the silicon design. The 10 kΩ/100 kΩ audio loads represent an external amplifier input, not an 8 Ω speaker.
 
+## External coupling and startup correction
+
+The first current-biased candidate retained 100 nF for all three external DC-blocking capacitors. Its final IF stage did not settle in the 50 ms power-up test. The return-pin coupling capacitor and 10 MΩ feedback resistor also produced a poorly damped low-frequency loop: the local voltage-return estimate was about 13° at 3 Hz. This is separate from the 455 kHz selectivity and was invisible in powered-DC-start AM simulations.
+
+The selected board uses **CLINK=100 pF** (`CLINKVAL`), between the second can's secondary and the IF return pad. **CB1 and CB3 remain 100 nF** (`CBLOCK`). Smaller CLINK moves the input-side low-frequency pole and improves the local phase-margin estimate to about 73°. A capacitor-value sweep and full loading/corner checks accompany the change. The selected AC bandwidth remains about 10.2–10.5 kHz; the nominal IF voltage gain is about 0.46 dB lower. This changes one external component, with no extra pad or on-chip area.
+
+The initial 100 nF-link receiver runs are retained in `receiver/`; the selected 100 pF-link results are in `receiver_link100p/`. Initial AC files use `biased_`; selected files use `link100p_`. Each set must be evaluated with its actual board capacitance.
+
 ## Pins and area
 
 The same six analog signal pins and three transformer cans remain. Internal capacitance stays **53 pF**. No new capacitor is added for the bias circuit. The hierarchy-derived estimate is about **54,797 µm²**, leaving about **20,353 µm²** in the existing 75,150 µm² four-tile planning rectangle. This is not an extracted or DRC-clean floorplan, and does not establish a one/two-tile fit or a final four-tile fit with the LO.
