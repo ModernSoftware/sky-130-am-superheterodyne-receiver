@@ -1,0 +1,77 @@
+[
+  {
+    "case": "trap",
+    "profile": "precision",
+    "extra_bias_cap_pf": 0,
+    "duration_s": 2e-06,
+    "time_points": 2131,
+    "median_step_s": 1.8896888392502556e-10,
+    "minimum_step_s": 2.7874490571093945e-15,
+    "bias_peak_to_peak_v": 3.3632566386332385e-06,
+    "provenance": {
+      "sha256": "c1d29497003010af894773c9bb92c33f5d4b78efbf29309394498a301ee63b9a",
+      "elapsed_s": 9.849579435999658,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program"
+    }
+  },
+  {
+    "case": "gear",
+    "profile": "precision",
+    "extra_bias_cap_pf": 0,
+    "duration_s": 2e-06,
+    "time_points": 2647,
+    "median_step_s": 8.185858838795236e-11,
+    "minimum_step_s": 2.227966113635155e-16,
+    "bias_peak_to_peak_v": 3.361912182531235e-06,
+    "provenance": {
+      "sha256": "d608ae6e56c9dd1b12cdc265e4505476625b4232b1986971972545bc114edf88",
+      "elapsed_s": 9.84544989799997,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program"
+    }
+  },
+  {
+    "case": "bypass",
+    "profile": "precision",
+    "extra_bias_cap_pf": 2,
+    "duration_s": 2e-06,
+    "time_points": 2075,
+    "median_step_s": 1.4322473090154914e-10,
+    "minimum_step_s": 1.822527970080372e-15,
+    "bias_peak_to_peak_v": 9.612433463646042e-07,
+    "provenance": {
+      "sha256": "82614eff88aa06000ae8ee97bcd368981647e54be548bd1383e78a0235736b74",
+      "elapsed_s": 8.38059272800001,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program"
+    }
+  },
+  {
+    "case": "quick",
+    "profile": "quick",
+    "extra_bias_cap_pf": 0,
+    "duration_s": 2e-06,
+    "time_points": 231,
+    "median_step_s": 2.9437924464585095e-09,
+    "minimum_step_s": 9.1536768906708e-12,
+    "bias_peak_to_peak_v": 4.610556996076376e-06,
+    "provenance": {
+      "sha256": "5a30d241e0cef6f6c17f2e420c809b2a2572a985aca3737147fa05fe74f15664",
+      "elapsed_s": 1.727480898000067,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program"
+    }
+  },
+  {
+    "case": "audit",
+    "profile": "audit",
+    "extra_bias_cap_pf": 0,
+    "duration_s": 2e-06,
+    "time_points": 563,
+    "median_step_s": 4.2459872279836323e-10,
+    "minimum_step_s": 1.9714760419954877e-13,
+    "bias_peak_to_peak_v": 3.3491581502564927e-06,
+    "provenance": {
+      "sha256": "e2f50e0328dbb67754e2407a68e5776d9dd305c6d0bd61cc84a273e5c462bc95",
+      "elapsed_s": 2.6604828600002293,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program"
+    }
+  }
+]

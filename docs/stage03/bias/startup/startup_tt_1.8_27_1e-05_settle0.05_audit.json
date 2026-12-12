@@ -1,0 +1,39 @@
+{
+  "case": "startup_tt_1.8_27_1e-05_settle0.05_audit",
+  "corner": "tt",
+  "vdd_v": 1.8,
+  "temp_c": 27,
+  "ramp_seconds": 1e-05,
+  "end_seconds": 0.050010000000000006,
+  "final_mean": {
+    "vdd": 1.8000000000011724,
+    "bp": 0.5329882355980824,
+    "xic1.if_drive": 0.6461207139691566,
+    "xic1.if_out": 1.7923658286254895,
+    "xic1.xcore.xif.boost1": 0.6881814408047909,
+    "xic1.xcore.xif.det_in": 0.6844367092270544,
+    "xic1.xcore.xif.isolated": 0.6374925856613849,
+    "audio": 0.7156888665401748,
+    "supply_current": -0.0003390659254936111
+  },
+  "last_1ms_peak_to_peak": {
+    "vdd": 0.0,
+    "bp": 5.246960643745524e-10,
+    "xic1.if_drive": 1.7671131224972214e-10,
+    "xic1.if_out": 0.000982169325375093,
+    "xic1.xcore.xif.boost1": 1.702829298610986e-05,
+    "xic1.xcore.xif.det_in": 9.261684930095271e-07,
+    "xic1.xcore.xif.isolated": 8.415610939227491e-07,
+    "audio": 1.3604360304952934e-08,
+    "supply_current": 3.474861836428667e-08
+  },
+  "dc_match_max_error_v": 1.1250953911969481,
+  "settled_screen_pass": false,
+  "criterion": "Last 1 ms peak-to-peak of bias, IF and audio voltages < 10 uV; IF means within 1 mV of independently solved powered DC. No RF or LO.",
+  "provenance": {
+    "sha256": "aa776ddd69559aed67297aee8c0338635c05fd5c6dc8f0b683204a652112281d",
+    "elapsed_s": 1229.7171055239996,
+    "ngspice": "ngspice-44.2 : Circuit level simulation program"
+  },
+  "scope": "IF fixture supply ramp from solved zero-supply OP, Gear order 2, reltol=1e-4 / vntol=1e-7 / abstol=1e-13 / chgtol=1e-14, 1 us max timestep; not complete receiver/oscillator startup or high-frequency stability proof."
+}

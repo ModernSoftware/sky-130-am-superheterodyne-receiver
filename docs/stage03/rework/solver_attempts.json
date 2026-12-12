@@ -1,0 +1,7 @@
+{
+  "case": "nominal_gear_precision",
+  "completed": false,
+  "last_reported_elapsed_s": 1110,
+  "last_simulated_time_s": 0.000603797,
+  "reason": "Stopped this optional speed experiment after its initial progress showed no speed advantage over the retained trapezoidal precision run. It is not an accepted full-window electrical result and establishes no general solver benchmark."
+}

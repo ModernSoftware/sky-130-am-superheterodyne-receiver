@@ -1,0 +1,24 @@
+{
+  "case": "ss_low_cold",
+  "block": "xboost2",
+  "corner": "ss",
+  "vdd_v": 1.71,
+  "temp_c": -20,
+  "downward_unity_crossings": [
+    {
+      "frequency_hz": 50139.096401425246,
+      "phase_margin_estimate_deg": 129.19861527505768
+    },
+    {
+      "frequency_hz": 3019796.3652643343,
+      "phase_margin_estimate_deg": 137.73683117787783
+    }
+  ],
+  "local_screen_pass": true,
+  "scope": "Local voltage-injection return-ratio screens, with the complete IF loading.\n\nA zero-DC voltage source is inserted in series with one NMOS gate. This\npreserves the operating point and other feedback loops. -V(return)/V(gate)\nis a local voltage-return estimate, not a general two-injection return ratio\nor proof of multi-loop/extracted-circuit stability. Pair with startup and\nnegative-control transient tests. No injection source enters the silicon.",
+  "provenance": {
+    "sha256": "355ff0524b3f4453f5d6147a58937eab5c1ad6d04bacf93fb51824c5faf8ebfa",
+    "elapsed_s": 1.8237886029992296,
+    "ngspice": "ngspice-44.2 : Circuit level simulation program"
+  }
+}

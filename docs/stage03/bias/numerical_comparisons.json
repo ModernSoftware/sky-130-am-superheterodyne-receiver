@@ -1,0 +1,51 @@
+{
+  "receiver/nominal_quick_vs_audit": {
+    "audio_peak_v_difference_db": 0.01014278686266987,
+    "mixer_if_peak_v_difference_db": 0.041039738254800694,
+    "filtered_if_peak_v_difference_db": 0.020557729768757253,
+    "harmonic_ratio_difference_percentage_points": 0.2931878933613553,
+    "pass": false
+  },
+  "receiver/nominal_audit_vs_accurate": {
+    "audio_peak_v_difference_db": 0.000522494127050328,
+    "mixer_if_peak_v_difference_db": 0.0026281369394427576,
+    "filtered_if_peak_v_difference_db": 0.002205654460510263,
+    "harmonic_ratio_difference_percentage_points": 0.020372824951414237,
+    "pass": true
+  },
+  "receiver/ss_low_cold_quick_vs_audit": {
+    "audio_peak_v_difference_db": 0.023219404503384968,
+    "mixer_if_peak_v_difference_db": 0.026406541833631433,
+    "filtered_if_peak_v_difference_db": 0.0014939257913880344,
+    "harmonic_ratio_difference_percentage_points": 0.1301683407670856,
+    "pass": true
+  },
+  "receiver/ss_low_cold_audit_vs_accurate": {
+    "audio_peak_v_difference_db": 0.00641633711440779,
+    "mixer_if_peak_v_difference_db": 0.005110672188206215,
+    "filtered_if_peak_v_difference_db": 0.00602680782547791,
+    "harmonic_ratio_difference_percentage_points": 0.00657487670237944,
+    "pass": true
+  },
+  "receiver_link100p/nominal_quick_vs_audit": {
+    "audio_peak_v_difference_db": 0.015553831091275245,
+    "mixer_if_peak_v_difference_db": 0.002668342046136163,
+    "filtered_if_peak_v_difference_db": 0.010029502808557645,
+    "harmonic_ratio_difference_percentage_points": 0.3743178119062564,
+    "pass": false
+  },
+  "receiver_link100p/nominal_audit_vs_accurate": {
+    "audio_peak_v_difference_db": 0.0006129469813379415,
+    "mixer_if_peak_v_difference_db": 0.0023268919161397675,
+    "filtered_if_peak_v_difference_db": 0.002047501316298544,
+    "harmonic_ratio_difference_percentage_points": 0.01007706219768073,
+    "pass": true
+  },
+  "receiver_link100p/ss_low_cold_audit_vs_accurate": {
+    "audio_peak_v_difference_db": 0.009234659455102979,
+    "mixer_if_peak_v_difference_db": 0.005315962321036455,
+    "filtered_if_peak_v_difference_db": 0.006028760012135918,
+    "harmonic_ratio_difference_percentage_points": 0.018306677382452285,
+    "pass": true
+  }
+}

@@ -1,0 +1,39 @@
+v {xschem version=3.4.4 file_version=1.2}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+template="name=X1"}
+V {}
+S {}
+E {}
+L 4 -150 -70 150 -70 {}
+L 4 150 -70 150 870 {}
+L 4 150 870 -150 870 {}
+L 4 -150 870 -150 -70 {}
+T {@name} -100 -120 0 0 0.35 0.35 {}
+T {IF filter
++ limiter
++ product
++ audio} -30 160 0 0 0.32 0.32 {}
+L 4 -220 0 -150 0 {}
+T {RF_TEST} -140 -15 0 0 0.23 0.23 {}
+L 4 -220 160 -150 160 {}
+T {LO_RESERVED} -140 145 0 0 0.23 0.23 {}
+L 4 -220 320 -150 320 {}
+T {AUDIO} -140 305 0 0 0.23 0.23 {}
+L 4 -220 480 -150 480 {}
+T {IF_DRIVE} -140 465 0 0 0.23 0.23 {}
+L 4 -220 640 -150 640 {}
+T {IF_RETURN} -140 625 0 0 0.23 0.23 {}
+L 4 -220 800 -150 800 {}
+T {IF_OUT} -140 785 0 0 0.23 0.23 {}
+L 4 0 -140 0 -70 {}
+L 4 0 870 0 940 {}
+B 5 -222.5 -2.5 -217.5 2.5 {name=RF_TEST dir=in}
+B 5 -222.5 157.5 -217.5 162.5 {name=LO_RESERVED dir=inout}
+B 5 -222.5 317.5 -217.5 322.5 {name=AUDIO dir=out}
+B 5 -222.5 477.5 -217.5 482.5 {name=IF_DRIVE dir=out}
+B 5 -222.5 637.5 -217.5 642.5 {name=IF_RETURN dir=in}
+B 5 -222.5 797.5 -217.5 802.5 {name=IF_OUT dir=inout}
+B 5 -2.5 -142.5 2.5 -137.5 {name=VDD dir=inout}
+B 5 -2.5 937.5 2.5 942.5 {name=VGND dir=inout}

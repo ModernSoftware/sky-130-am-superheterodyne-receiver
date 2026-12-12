@@ -1,0 +1,21 @@
+{
+  "baseline_head": "b70712a0bb9bbc2d935983dab82582ae641142f4",
+  "source_analysis_tests_passed": 22,
+  "netlist_agreement": [
+    "stage03",
+    "stage03b",
+    "stage03c"
+  ],
+  "existing_files_intentionally_changed": [
+    "README.md",
+    "docs/roadmap.md",
+    "docs/stage03/README.md",
+    "docs/stage03/validation.md",
+    "scripts/area_stage03.py",
+    "scripts/netlist_stage03.py",
+    "scripts/run_stage03.py"
+  ],
+  "unchanged_materialized_baseline_files": 156,
+  "unmaterialized_baseline_files_preserved_via_git_base_tree": 290,
+  "note": "No earlier circuit/config/result was edited; helper scripts were parameterized and navigation docs updated. Full remote-tree preservation is verified after publication."
+}

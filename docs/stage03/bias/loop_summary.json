@@ -1,0 +1,314 @@
+[
+  {
+    "case": "nominal",
+    "block": "xgain1",
+    "corner": "tt",
+    "vdd_v": 1.8,
+    "temp_c": 27,
+    "downward_unity_crossings": [
+      {
+        "frequency_hz": 987.5405530781952,
+        "phase_margin_estimate_deg": 76.589820511398
+      }
+    ],
+    "local_screen_pass": true,
+    "scope": "Local voltage-injection return-ratio screens, with the complete IF loading.\n\nA zero-DC voltage source is inserted in series with one NMOS gate. This\npreserves the operating point and other feedback loops. -V(return)/V(gate)\nis a local voltage-return estimate, not a general two-injection return ratio\nor proof of multi-loop/extracted-circuit stability. Pair with startup and\nnegative-control transient tests. No injection source enters the silicon.",
+    "provenance": {
+      "sha256": "af891a0416ab8642db666f2a41a9c98b06aa2689d1c9a6e97c96e91554483025",
+      "elapsed_s": 1.3172055170007297,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program"
+    }
+  },
+  {
+    "case": "nominal",
+    "block": "xgain2",
+    "corner": "tt",
+    "vdd_v": 1.8,
+    "temp_c": 27,
+    "downward_unity_crossings": [
+      {
+        "frequency_hz": 51.50491917584404,
+        "phase_margin_estimate_deg": 72.60345859069514
+      }
+    ],
+    "local_screen_pass": true,
+    "scope": "Local voltage-injection return-ratio screens, with the complete IF loading.\n\nA zero-DC voltage source is inserted in series with one NMOS gate. This\npreserves the operating point and other feedback loops. -V(return)/V(gate)\nis a local voltage-return estimate, not a general two-injection return ratio\nor proof of multi-loop/extracted-circuit stability. Pair with startup and\nnegative-control transient tests. No injection source enters the silicon.",
+    "provenance": {
+      "sha256": "ddc74be2ba9f7a306e735593983f6dd0290949f081998f841591de8c32126dca",
+      "elapsed_s": 1.3195947040003375,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program"
+    }
+  },
+  {
+    "case": "nominal",
+    "block": "xboost1",
+    "corner": "tt",
+    "vdd_v": 1.8,
+    "temp_c": 27,
+    "downward_unity_crossings": [
+      {
+        "frequency_hz": 89631.91414095688,
+        "phase_margin_estimate_deg": 66.98989329877716
+      }
+    ],
+    "local_screen_pass": true,
+    "scope": "Local voltage-injection return-ratio screens, with the complete IF loading.\n\nA zero-DC voltage source is inserted in series with one NMOS gate. This\npreserves the operating point and other feedback loops. -V(return)/V(gate)\nis a local voltage-return estimate, not a general two-injection return ratio\nor proof of multi-loop/extracted-circuit stability. Pair with startup and\nnegative-control transient tests. No injection source enters the silicon.",
+    "provenance": {
+      "sha256": "ae1c9dba478ee928f9e55dcc43342f517d788c32089aab0c341e2bd240e405ae",
+      "elapsed_s": 1.268938961999993,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program"
+    }
+  },
+  {
+    "case": "nominal",
+    "block": "xboost2",
+    "corner": "tt",
+    "vdd_v": 1.8,
+    "temp_c": 27,
+    "downward_unity_crossings": [
+      {
+        "frequency_hz": 54284.46938771209,
+        "phase_margin_estimate_deg": 129.96977609589925
+      },
+      {
+        "frequency_hz": 3063489.6483526416,
+        "phase_margin_estimate_deg": 149.30998164979965
+      }
+    ],
+    "local_screen_pass": true,
+    "scope": "Local voltage-injection return-ratio screens, with the complete IF loading.\n\nA zero-DC voltage source is inserted in series with one NMOS gate. This\npreserves the operating point and other feedback loops. -V(return)/V(gate)\nis a local voltage-return estimate, not a general two-injection return ratio\nor proof of multi-loop/extracted-circuit stability. Pair with startup and\nnegative-control transient tests. No injection source enters the silicon.",
+    "provenance": {
+      "sha256": "9c1e5a4ad8d446b43ad6a64d9a1919a27aef091c8cd8a11bd701048a8336b4f6",
+      "elapsed_s": 1.5686148360000516,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program"
+    }
+  },
+  {
+    "case": "nominal",
+    "block": "xisobuf",
+    "corner": "tt",
+    "vdd_v": 1.8,
+    "temp_c": 27,
+    "downward_unity_crossings": [
+      {
+        "frequency_hz": 10730261.225122716,
+        "phase_margin_estimate_deg": 89.26689846988877
+      }
+    ],
+    "local_screen_pass": true,
+    "scope": "Local voltage-injection return-ratio screens, with the complete IF loading.\n\nA zero-DC voltage source is inserted in series with one NMOS gate. This\npreserves the operating point and other feedback loops. -V(return)/V(gate)\nis a local voltage-return estimate, not a general two-injection return ratio\nor proof of multi-loop/extracted-circuit stability. Pair with startup and\nnegative-control transient tests. No injection source enters the silicon.",
+    "provenance": {
+      "sha256": "235be69b2e45bb6b499511c09c280f374d81b85388e91c7657b61c554845df34",
+      "elapsed_s": 1.3670626369994352,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program"
+    }
+  },
+  {
+    "case": "ss_low_cold",
+    "block": "xgain1",
+    "corner": "ss",
+    "vdd_v": 1.71,
+    "temp_c": -20,
+    "downward_unity_crossings": [
+      {
+        "frequency_hz": 917.6247576196282,
+        "phase_margin_estimate_deg": 75.37606784971939
+      }
+    ],
+    "local_screen_pass": true,
+    "scope": "Local voltage-injection return-ratio screens, with the complete IF loading.\n\nA zero-DC voltage source is inserted in series with one NMOS gate. This\npreserves the operating point and other feedback loops. -V(return)/V(gate)\nis a local voltage-return estimate, not a general two-injection return ratio\nor proof of multi-loop/extracted-circuit stability. Pair with startup and\nnegative-control transient tests. No injection source enters the silicon.",
+    "provenance": {
+      "sha256": "a3438b7670c03fb493a0cb82496aa9776f7950ac0f56e79cc518ce1d142f323b",
+      "elapsed_s": 1.4696056099992347,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program"
+    }
+  },
+  {
+    "case": "ss_low_cold",
+    "block": "xgain2",
+    "corner": "ss",
+    "vdd_v": 1.71,
+    "temp_c": -20,
+    "downward_unity_crossings": [
+      {
+        "frequency_hz": 47.644355887061,
+        "phase_margin_estimate_deg": 72.62181899892622
+      }
+    ],
+    "local_screen_pass": true,
+    "scope": "Local voltage-injection return-ratio screens, with the complete IF loading.\n\nA zero-DC voltage source is inserted in series with one NMOS gate. This\npreserves the operating point and other feedback loops. -V(return)/V(gate)\nis a local voltage-return estimate, not a general two-injection return ratio\nor proof of multi-loop/extracted-circuit stability. Pair with startup and\nnegative-control transient tests. No injection source enters the silicon.",
+    "provenance": {
+      "sha256": "eaea3bc062046aa73d568a3db6c5ab3da01244f3937c818100ba70ea658864f7",
+      "elapsed_s": 1.5204916280008547,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program"
+    }
+  },
+  {
+    "case": "ss_low_cold",
+    "block": "xboost1",
+    "corner": "ss",
+    "vdd_v": 1.71,
+    "temp_c": -20,
+    "downward_unity_crossings": [
+      {
+        "frequency_hz": 84021.28928213735,
+        "phase_margin_estimate_deg": 67.68528131375915
+      }
+    ],
+    "local_screen_pass": true,
+    "scope": "Local voltage-injection return-ratio screens, with the complete IF loading.\n\nA zero-DC voltage source is inserted in series with one NMOS gate. This\npreserves the operating point and other feedback loops. -V(return)/V(gate)\nis a local voltage-return estimate, not a general two-injection return ratio\nor proof of multi-loop/extracted-circuit stability. Pair with startup and\nnegative-control transient tests. No injection source enters the silicon.",
+    "provenance": {
+      "sha256": "17155654d22f94e33cb4cce7979ad5e9009793e3593510f0aa2403b73b1455e3",
+      "elapsed_s": 1.671789087000434,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program"
+    }
+  },
+  {
+    "case": "ss_low_cold",
+    "block": "xboost2",
+    "corner": "ss",
+    "vdd_v": 1.71,
+    "temp_c": -20,
+    "downward_unity_crossings": [
+      {
+        "frequency_hz": 50139.096401425246,
+        "phase_margin_estimate_deg": 129.19861527505768
+      },
+      {
+        "frequency_hz": 3019796.3652643343,
+        "phase_margin_estimate_deg": 137.73683117787783
+      }
+    ],
+    "local_screen_pass": true,
+    "scope": "Local voltage-injection return-ratio screens, with the complete IF loading.\n\nA zero-DC voltage source is inserted in series with one NMOS gate. This\npreserves the operating point and other feedback loops. -V(return)/V(gate)\nis a local voltage-return estimate, not a general two-injection return ratio\nor proof of multi-loop/extracted-circuit stability. Pair with startup and\nnegative-control transient tests. No injection source enters the silicon.",
+    "provenance": {
+      "sha256": "355ff0524b3f4453f5d6147a58937eab5c1ad6d04bacf93fb51824c5faf8ebfa",
+      "elapsed_s": 1.8237886029992296,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program"
+    }
+  },
+  {
+    "case": "ss_low_cold",
+    "block": "xisobuf",
+    "corner": "ss",
+    "vdd_v": 1.71,
+    "temp_c": -20,
+    "downward_unity_crossings": [
+      {
+        "frequency_hz": 10018385.284051303,
+        "phase_margin_estimate_deg": 87.58995081805469
+      }
+    ],
+    "local_screen_pass": true,
+    "scope": "Local voltage-injection return-ratio screens, with the complete IF loading.\n\nA zero-DC voltage source is inserted in series with one NMOS gate. This\npreserves the operating point and other feedback loops. -V(return)/V(gate)\nis a local voltage-return estimate, not a general two-injection return ratio\nor proof of multi-loop/extracted-circuit stability. Pair with startup and\nnegative-control transient tests. No injection source enters the silicon.",
+    "provenance": {
+      "sha256": "48525a6bf1eb5caf722dd2cc07c6a5d29a096834328348f95ab45f74cc08904c",
+      "elapsed_s": 1.471395948999998,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program"
+    }
+  },
+  {
+    "case": "ff_high_hot",
+    "block": "xgain1",
+    "corner": "ff",
+    "vdd_v": 1.89,
+    "temp_c": 85,
+    "downward_unity_crossings": [
+      {
+        "frequency_hz": 1045.3174964229536,
+        "phase_margin_estimate_deg": 78.18572488295382
+      }
+    ],
+    "local_screen_pass": true,
+    "scope": "Local voltage-injection return-ratio screens, with the complete IF loading.\n\nA zero-DC voltage source is inserted in series with one NMOS gate. This\npreserves the operating point and other feedback loops. -V(return)/V(gate)\nis a local voltage-return estimate, not a general two-injection return ratio\nor proof of multi-loop/extracted-circuit stability. Pair with startup and\nnegative-control transient tests. No injection source enters the silicon.",
+    "provenance": {
+      "sha256": "2552b8f8d11c6cd6026518261059625df9bfb5bd9bcc5ecd21d53268d38fd53d",
+      "elapsed_s": 1.3204172579999067,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program"
+    }
+  },
+  {
+    "case": "ff_high_hot",
+    "block": "xgain2",
+    "corner": "ff",
+    "vdd_v": 1.89,
+    "temp_c": 85,
+    "downward_unity_crossings": [
+      {
+        "frequency_hz": 55.41072522178571,
+        "phase_margin_estimate_deg": 72.80160104422798
+      }
+    ],
+    "local_screen_pass": true,
+    "scope": "Local voltage-injection return-ratio screens, with the complete IF loading.\n\nA zero-DC voltage source is inserted in series with one NMOS gate. This\npreserves the operating point and other feedback loops. -V(return)/V(gate)\nis a local voltage-return estimate, not a general two-injection return ratio\nor proof of multi-loop/extracted-circuit stability. Pair with startup and\nnegative-control transient tests. No injection source enters the silicon.",
+    "provenance": {
+      "sha256": "944953f059034f637081c323e8c767bd111eac9ce1f6346f9ced82ee40813e7a",
+      "elapsed_s": 1.4215384690005521,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program"
+    }
+  },
+  {
+    "case": "ff_high_hot",
+    "block": "xboost1",
+    "corner": "ff",
+    "vdd_v": 1.89,
+    "temp_c": 85,
+    "downward_unity_crossings": [
+      {
+        "frequency_hz": 95269.25596176615,
+        "phase_margin_estimate_deg": 67.06893274540782
+      }
+    ],
+    "local_screen_pass": true,
+    "scope": "Local voltage-injection return-ratio screens, with the complete IF loading.\n\nA zero-DC voltage source is inserted in series with one NMOS gate. This\npreserves the operating point and other feedback loops. -V(return)/V(gate)\nis a local voltage-return estimate, not a general two-injection return ratio\nor proof of multi-loop/extracted-circuit stability. Pair with startup and\nnegative-control transient tests. No injection source enters the silicon.",
+    "provenance": {
+      "sha256": "cc1a7513995e0c30398ceca75cc3af627f9cf813c2b07119478bb45aea3227bb",
+      "elapsed_s": 1.3187073460003376,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program"
+    }
+  },
+  {
+    "case": "ff_high_hot",
+    "block": "xboost2",
+    "corner": "ff",
+    "vdd_v": 1.89,
+    "temp_c": 85,
+    "downward_unity_crossings": [
+      {
+        "frequency_hz": 57314.30863770754,
+        "phase_margin_estimate_deg": 129.5946788711275
+      },
+      {
+        "frequency_hz": 2017941.7813708705,
+        "phase_margin_estimate_deg": 152.06162882248563
+      }
+    ],
+    "local_screen_pass": true,
+    "scope": "Local voltage-injection return-ratio screens, with the complete IF loading.\n\nA zero-DC voltage source is inserted in series with one NMOS gate. This\npreserves the operating point and other feedback loops. -V(return)/V(gate)\nis a local voltage-return estimate, not a general two-injection return ratio\nor proof of multi-loop/extracted-circuit stability. Pair with startup and\nnegative-control transient tests. No injection source enters the silicon.",
+    "provenance": {
+      "sha256": "1e32958a372506d99f499b815ffbcb92eba6468139dbeb6ac67de3549daf53b3",
+      "elapsed_s": 1.3181910399998742,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program"
+    }
+  },
+  {
+    "case": "ff_high_hot",
+    "block": "xisobuf",
+    "corner": "ff",
+    "vdd_v": 1.89,
+    "temp_c": 85,
+    "downward_unity_crossings": [
+      {
+        "frequency_hz": 11354663.166986797,
+        "phase_margin_estimate_deg": 91.29119797884661
+      }
+    ],
+    "local_screen_pass": true,
+    "scope": "Local voltage-injection return-ratio screens, with the complete IF loading.\n\nA zero-DC voltage source is inserted in series with one NMOS gate. This\npreserves the operating point and other feedback loops. -V(return)/V(gate)\nis a local voltage-return estimate, not a general two-injection return ratio\nor proof of multi-loop/extracted-circuit stability. Pair with startup and\nnegative-control transient tests. No injection source enters the silicon.",
+    "provenance": {
+      "sha256": "83ce6fd300cad28dd71fb83e8a152a2f8743597c3b1799496754881ad4fd9ace",
+      "elapsed_s": 1.317291486000613,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program"
+    }
+  }
+]

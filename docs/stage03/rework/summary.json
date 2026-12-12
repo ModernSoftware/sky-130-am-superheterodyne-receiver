@@ -1,0 +1,334 @@
+{
+  "receiver": [
+    {
+      "file": "receiver/high_supply/quick.json",
+      "audio_mv_peak": 9.414692548474697,
+      "dc_v": 0.7655269059164427,
+      "thd_2_to_5_percent": 2.114651412767014,
+      "current_ua": 383.14567010539724,
+      "screen": {
+        "pass": true,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+      },
+      "runtime_s": 202.2130024500002
+    },
+    {
+      "file": "receiver/low_supply/quick.json",
+      "audio_mv_peak": 0.9523254491082179,
+      "dc_v": 0.6868783713668969,
+      "thd_2_to_5_percent": 5.082303040182778,
+      "current_ua": 295.0853055047997,
+      "screen": {
+        "pass": false,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+      },
+      "runtime_s": 164.2469660239999
+    },
+    {
+      "file": "receiver/nominal/quick.json",
+      "audio_mv_peak": 4.046426770616574,
+      "dc_v": 0.7232389512561879,
+      "thd_2_to_5_percent": 0.40970152502117885,
+      "current_ua": 335.33620892033935,
+      "screen": {
+        "pass": true,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+      },
+      "runtime_s": 179.01368137000009
+    },
+    {
+      "file": "receiver/ss_cold/quick.json",
+      "audio_mv_peak": 0.3385264755316441,
+      "dc_v": 0.7170405552041514,
+      "thd_2_to_5_percent": 0.8336605487411471,
+      "current_ua": 279.80741712343615,
+      "screen": {
+        "pass": true,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+      },
+      "runtime_s": 187.43164396400016
+    }
+  ],
+  "isolated_receiver": [
+    {
+      "file": "isolated_receiver/band_high/quick.json",
+      "audio_mv_peak": 2.6383297276299356,
+      "dc_v": 0.7110647359086215,
+      "thd_2_to_5_percent": 0.38833504562103005,
+      "current_ua": 361.45362737661736,
+      "screen": {
+        "pass": true,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+      },
+      "runtime_s": 566.3281237089996
+    },
+    {
+      "file": "isolated_receiver/band_low/quick.json",
+      "audio_mv_peak": 2.6420219384647656,
+      "dc_v": 0.7110478430467535,
+      "thd_2_to_5_percent": 0.41910263260013403,
+      "current_ua": 361.2396137545998,
+      "screen": {
+        "pass": true,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+      },
+      "runtime_s": 374.213118998
+    },
+    {
+      "file": "isolated_receiver/high_supply/quick.json",
+      "audio_mv_peak": 6.948414426466104,
+      "dc_v": 0.7327823925117911,
+      "thd_2_to_5_percent": 0.8684626290741216,
+      "current_ua": 429.12984759844824,
+      "screen": {
+        "pass": true,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+      },
+      "runtime_s": 227.9912565909999
+    },
+    {
+      "file": "isolated_receiver/lo_off/quick.json",
+      "audio_mv_peak": 9.68531601580067e-09,
+      "dc_v": 0.7156888675022419,
+      "thd_2_to_5_percent": null,
+      "current_ua": 368.40419070945853,
+      "screen": {
+        "pass": true,
+        "criterion": "Every 500 Hz FFT bin from 500 Hz to 20 kHz < 1 \u00b5V peak; numerical consistency passes",
+        "largest_audio_bin_v": 2.075928896084715e-10
+      },
+      "runtime_s": 265.1005781210006
+    },
+    {
+      "file": "isolated_receiver/lo_off_precision/precision.json",
+      "audio_mv_peak": 1.1969206869106756e-08,
+      "dc_v": 0.715688866883821,
+      "thd_2_to_5_percent": null,
+      "current_ua": 368.4041797139551,
+      "screen": {
+        "pass": true,
+        "criterion": "Every 500 Hz FFT bin from 500 Hz to 20 kHz < 1 \u00b5V peak; numerical consistency passes",
+        "largest_audio_bin_v": 9.505464936906363e-11
+      },
+      "runtime_s": 591.7984419120003
+    },
+    {
+      "file": "isolated_receiver/load_10k/quick.json",
+      "audio_mv_peak": 2.526348355935201,
+      "dc_v": 0.6804343416978068,
+      "thd_2_to_5_percent": 0.3458523029192839,
+      "current_ua": 361.3050099557156,
+      "screen": {
+        "pass": true,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+      },
+      "runtime_s": 552.2142915260001
+    },
+    {
+      "file": "isolated_receiver/low_supply/quick.json",
+      "audio_mv_peak": 0.5050644786692943,
+      "dc_v": 0.6843077642487412,
+      "thd_2_to_5_percent": 3.2361309353254852,
+      "current_ua": 308.135676482931,
+      "screen": {
+        "pass": true,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+      },
+      "runtime_s": 179.68195225299996
+    },
+    {
+      "file": "isolated_receiver/low_supply_precision/precision.json",
+      "audio_mv_peak": 0.5069269252973909,
+      "dc_v": 0.684308582415019,
+      "thd_2_to_5_percent": 2.995326127044591,
+      "current_ua": 308.1139311072635,
+      "screen": {
+        "pass": true,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+      },
+      "runtime_s": 2390.5451410250002
+    },
+    {
+      "file": "isolated_receiver/no_rf/quick.json",
+      "audio_mv_peak": 0.0006087019360691599,
+      "dc_v": 0.7156898386169336,
+      "thd_2_to_5_percent": null,
+      "current_ua": 368.56498340140956,
+      "screen": {
+        "pass": false,
+        "criterion": "Every 500 Hz FFT bin from 500 Hz to 20 kHz < 1 \u00b5V peak; numerical consistency passes",
+        "largest_audio_bin_v": 1.5512436034653291e-06
+      },
+      "runtime_s": 809.5299015320006
+    },
+    {
+      "file": "isolated_receiver/no_rf_precision/precision.json",
+      "audio_mv_peak": 3.0635422355614585e-08,
+      "dc_v": 0.7156888664630539,
+      "thd_2_to_5_percent": null,
+      "current_ua": 368.61094200250983,
+      "screen": {
+        "pass": true,
+        "criterion": "Every 500 Hz FFT bin from 500 Hz to 20 kHz < 1 \u00b5V peak; numerical consistency passes",
+        "largest_audio_bin_v": 7.463441697310425e-11
+      },
+      "runtime_s": 2778.3232688569997
+    },
+    {
+      "file": "isolated_receiver/nominal/quick.json",
+      "audio_mv_peak": 2.641899152608682,
+      "dc_v": 0.7110511100890219,
+      "thd_2_to_5_percent": 0.3725244276167334,
+      "current_ua": 361.30784698190985,
+      "screen": {
+        "pass": true,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+      },
+      "runtime_s": 193.32222970199973
+    },
+    {
+      "file": "isolated_receiver/nominal_precision/precision.json",
+      "audio_mv_peak": 2.6452532249639056,
+      "dc_v": 0.7110472596237194,
+      "thd_2_to_5_percent": 0.18078970594229754,
+      "current_ua": 361.2861827837705,
+      "screen": {
+        "pass": true,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+      },
+      "runtime_s": 2728.682107029
+    },
+    {
+      "file": "isolated_receiver/nominal_reference/reference.json",
+      "audio_mv_peak": 2.6584090365018938,
+      "dc_v": 0.7110470921497416,
+      "thd_2_to_5_percent": 0.316338055330402,
+      "current_ua": 361.31082929829654,
+      "screen": {
+        "pass": true,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+      },
+      "runtime_s": 931.1243159330006
+    },
+    {
+      "file": "isolated_receiver/ss_cold/quick.json",
+      "audio_mv_peak": 0.19961097130289684,
+      "dc_v": 0.715984518362047,
+      "thd_2_to_5_percent": 0.489700503101339,
+      "current_ua": 286.7607989240019,
+      "screen": {
+        "pass": true,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+      },
+      "runtime_s": 184.5263174900001
+    },
+    {
+      "file": "isolated_receiver/ss_low_cold/quick.json",
+      "audio_mv_peak": 0.021735710770992366,
+      "dc_v": 0.6863224691026288,
+      "thd_2_to_5_percent": 41.854940644873444,
+      "current_ua": 254.42870257818885,
+      "screen": {
+        "pass": false,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+      },
+      "runtime_s": 615.6717781479992
+    },
+    {
+      "file": "isolated_receiver/ss_low_cold_300u/quick.json",
+      "audio_mv_peak": 0.08378797567409421,
+      "dc_v": 0.6862881747229284,
+      "thd_2_to_5_percent": 3.672554248153363,
+      "current_ua": 254.1023619682556,
+      "screen": {
+        "pass": false,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+      },
+      "runtime_s": 526.3747877400001
+    },
+    {
+      "file": "isolated_receiver/ss_low_cold_reference/reference.json",
+      "audio_mv_peak": 0.022139157310084572,
+      "dc_v": 0.6863227814672542,
+      "thd_2_to_5_percent": 41.273770987419915,
+      "current_ua": 254.43481269695872,
+      "screen": {
+        "pass": false,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+      },
+      "runtime_s": 434.0798465600001
+    },
+    {
+      "file": "isolated_receiver/ss_room/quick.json",
+      "audio_mv_peak": 1.0908850263057273,
+      "dc_v": 0.7133920354878392,
+      "thd_2_to_5_percent": 2.8801732993355253,
+      "current_ua": 339.5988098342564,
+      "screen": {
+        "pass": true,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+      },
+      "runtime_s": 724.0426669850003
+    },
+    {
+      "file": "isolated_receiver/three_high/quick.json",
+      "audio_mv_peak": 2.3367738044646225,
+      "dc_v": 0.7110518356608655,
+      "thd_2_to_5_percent": 0.12772271791344642,
+      "current_ua": 361.30982658446726,
+      "screen": {
+        "pass": true,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; selected tone > 20 dB above the other station-tone bins"
+      },
+      "runtime_s": 588.352537022
+    },
+    {
+      "file": "isolated_receiver/three_low_4k/quick.json",
+      "audio_mv_peak": 2.203367967128416,
+      "dc_v": 0.7110438455906969,
+      "thd_2_to_5_percent": 3.041298206577979,
+      "current_ua": 361.30990044168215,
+      "screen": {
+        "pass": true,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; selected tone > 20 dB above the other station-tone bins"
+      },
+      "runtime_s": 438.5821497329998
+    },
+    {
+      "file": "isolated_receiver/three_wanted/quick.json",
+      "audio_mv_peak": 2.6377075232840355,
+      "dc_v": 0.7110567315633933,
+      "thd_2_to_5_percent": 0.5529288846620837,
+      "current_ua": 361.3095766075289,
+      "screen": {
+        "pass": true,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; selected tone > 20 dB above the other station-tone bins"
+      },
+      "runtime_s": 334.0074462729999
+    },
+    {
+      "file": "isolated_receiver/tt_cold/quick.json",
+      "audio_mv_peak": 0.868850762320359,
+      "dc_v": 0.7163558184776542,
+      "thd_2_to_5_percent": 3.074720051017553,
+      "current_ua": 299.56836408148126,
+      "screen": {
+        "pass": true,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+      },
+      "runtime_s": 540.3733631939999
+    },
+    {
+      "file": "isolated_receiver/tt_hot/quick.json",
+      "audio_mv_peak": 3.9010209972089958,
+      "dc_v": 0.706729458435247,
+      "thd_2_to_5_percent": 0.5331834765969692,
+      "current_ua": 448.91013734028553,
+      "screen": {
+        "pass": true,
+        "criterion": "Selected audio > 100 \u00b5V peak; numerical consistency passes; THD2..5 < 5%"
+      },
+      "runtime_s": 693.8845483899995
+    }
+  ]
+}

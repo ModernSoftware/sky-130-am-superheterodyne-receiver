@@ -1,0 +1,86 @@
+{
+  "duration_s": 0.0001,
+  "profile": "precision",
+  "provenance": {
+    "matrix_solver": "KLU",
+    "sha256": "5076f39ebe6107f69b924f009673dc59e1d946e7c77e7802dfbc0d202fc5ffec",
+    "simulator_elapsed_seconds": 155.91759916299998,
+    "ngspice": "ngspice-44.2 : Circuit level simulation program",
+    "models": {
+      "kind": "upstream_core_mos_only",
+      "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+      "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+      "passive_model_sha256": {
+        "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+        "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+        "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+        "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+        "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+        "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+      }
+    }
+  },
+  "ranges_after_half_window": {
+    "src": [
+      0.0,
+      0.0
+    ],
+    "xic1.xcore.mix_out": [
+      1.456685212572572,
+      1.46162049761769
+    ],
+    "xic1.if_out": [
+      0.6652140406944647,
+      0.6652145421704313
+    ],
+    "xic1.xcore.xif.isolated": [
+      0.642727567548891,
+      0.6427535077273794
+    ],
+    "audio": [
+      0.7156885616332386,
+      0.7156891916285915
+    ],
+    "xic1.lo_in": [
+      -8.35387538810382e-11,
+      1.800000013046943
+    ],
+    "xic1.xcore.xmix.lo_a": [
+      -0.003168712343371351,
+      1.808256054886229
+    ],
+    "xic1.xcore.xmix.lo_b": [
+      -0.03999670020578698,
+      1.854032010766717
+    ],
+    "xic1.xcore.xmix.tail": [
+      0.2830898848962977,
+      0.2844843665624452
+    ],
+    "xic1.xcore.xmix.nb": [
+      0.663088903212375,
+      0.6631280877207136
+    ],
+    "xic1.xcore.xmix.vb": [
+      0.8996536137188411,
+      0.9000520671231697
+    ],
+    "xic1.xcore.xif.limited": [
+      0.5616932131888189,
+      0.9009047478358966
+    ],
+    "xic1.xcore.xif.xdet.lp2": [
+      0.7192809078301249,
+      0.7192815514919263
+    ],
+    "xic1.audio_core": [
+      0.7192670044130536,
+      0.7192676375738761
+    ],
+    "xic1.xcore.xif.det_in": [
+      0.6673463548135529,
+      0.6673766710828024
+    ]
+  },
+  "scope": "Short switching/startup diagnostic, not the full-window audio negative control."
+}

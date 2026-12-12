@@ -1,0 +1,22 @@
+v {xschem version=3.4.4 file_version=1.2}
+G {}
+K {type=primitive
+format="X@name @pinlist stage03_res RVAL=@value"
+template="name=R1 value=1k"
+}
+V {}
+S {}
+E {}
+L 4 0 -30 0 -20 {}
+L 4 0 20 0 30 {}
+L 4 0 -20 -7 -15 {}
+L 4 -7 -15 7 -5 {}
+L 4 7 -5 -7 5 {}
+L 4 -7 5 7 15 {}
+L 4 7 15 0 20 {}
+L 4 10 0 40 0 {}
+B 5 -2.5 -32.5 2.5 -27.5 {name=P dir=inout}
+B 5 -2.5 27.5 2.5 32.5 {name=N dir=inout}
+B 5 37.5 -2.5 42.5 2.5 {name=SUB dir=inout}
+T {@name} 15 -25 0 0 .2 .2 {}
+T {@value} 15 5 0 0 .2 .2 {}

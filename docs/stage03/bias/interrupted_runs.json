@@ -1,0 +1,54 @@
+[
+  {
+    "case": "nominal",
+    "profile": "precision",
+    "status": "interrupted; no completed result",
+    "last_reported_simulated_s": 0.000513074,
+    "purpose": "Investigate excessive strict-profile runtime before running the full matrix. Not evidence of functional failure or pass."
+  },
+  {
+    "case": "ss_low_cold",
+    "profile": "precision",
+    "status": "interrupted; no completed result",
+    "last_reported_simulated_s": 0.000575035,
+    "purpose": "Investigate excessive strict-profile runtime before running the full matrix. Not evidence of functional failure or pass."
+  },
+  {
+    "case": "three_low_4k",
+    "profile": "precision",
+    "status": "interrupted; no completed result",
+    "last_reported_simulated_s": null,
+    "purpose": "Investigate excessive strict-profile runtime before running the full matrix. Not evidence of functional failure or pass."
+  },
+  {
+    "case": "ff_high_hot",
+    "profile": "precision",
+    "status": "interrupted; no completed result",
+    "last_reported_simulated_s": null,
+    "purpose": "Investigate excessive strict-profile runtime before running the full matrix. Not evidence of functional failure or pass."
+  },
+  {
+    "case": "no_rf",
+    "profile": "precision",
+    "status": "interrupted; no completed result",
+    "last_reported_simulated_s": null,
+    "purpose": "Investigate excessive strict-profile runtime before running the full matrix. Not evidence of functional failure or pass."
+  },
+  {
+    "case": "startup_nominal_1ms_ramp_50ms",
+    "status": "interrupted after the already completed 10 us nominal ramp revealed slow settling; no completed result",
+    "variant": "initial 100 nF link"
+  },
+  {
+    "case": "startup_nominal_and_ss_low_cold_1s",
+    "status": "interrupted after the local final-IF loop screen identified poor damping; no completed result",
+    "variant": "initial 100 nF link; constant-zero LO source"
+  },
+  {
+    "case": "no_rf",
+    "profile": "audit",
+    "status": "interrupted after the external coupling capacitor needed correction; no completed result",
+    "last_reported_simulated_s": 0.001221,
+    "variant": "initial 100 nF link"
+  }
+]
