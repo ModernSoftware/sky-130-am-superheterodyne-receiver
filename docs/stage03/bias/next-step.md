@@ -2,9 +2,7 @@
 
 The AM receiver remains the active project. The separate SKY130 preparation experiments are deferred.
 
-The remaining pre-LO work is to close the selected Stage 03d startup, no-input and numerical-repeat checks in [validation](validation.md). Powered-DC AM recovery alone cannot close the startup gate. Retain the initial 100 nF-link results as diagnostic evidence and use the selected 100 pF-link configuration for new integration work.
-
-Once that gate is satisfied, use a retained Stage 04 branch for the oscillator. Keep Stage 03d and its controlled test LO available as a regression bench.
+The [startup, no-input and numerical checks](validation.md) are complete. [Stage 04](../../stage04/README.md) uses the 100 pF link and keeps Stage 03d as a regression bench with a controlled LO. The 100 nF link remains available as a diagnostic. The design objectives follow.
 
 1. Establish an initial physical area plan, retaining the user's four-tile ceiling. The current 54,800 µm² estimate leaves roughly 20,400 µm² in the planning rectangle for the oscillator and integration overhead. This is not a demonstrated Magic fit.
 2. Design an on-chip MOS oscillator and internal mixer drive using one external analog tank connection. Check the actual existing pad model (500 Ω series and 5 pF total in the current experiment), external coil loss, tank capacitance and mixer loading. No spare analog pin is assumed.

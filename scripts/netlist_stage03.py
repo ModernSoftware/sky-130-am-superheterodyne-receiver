@@ -10,8 +10,8 @@ def regenerate(xschem='xschem',check=False,stage='stage03'):
  if r.returncode or re.search(r'(?im)error:|missing fields|undriven node|warning: open net',r.stdout+r.stderr):raise RuntimeError(f'Netlisting failed: {work}/xschem.log')
  text=normalize((work/f'receiver_{stage}_tb.spice').read_text());dest=ROOT/f'xschem/simulation/receiver_{stage}_tb.spice'
  if check:
-  if text!=dest.read_text():raise AssertionError('Schematic/SPICE drift: run scripts/netlist_stage03.py')
+  if text!=dest.read_text():raise AssertionError(f'Schematic/SPICE drift in {dest.name}')
  else:dest.write_text(text)
- print('Xschem/netlist agreement checked.' if check else 'Stage 03 receiver SPICE regenerated.')
+ print('Xschem/netlist agreement checked.' if check else f'{dest.name} regenerated.')
 if __name__=='__main__':
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--xschem',default=os.environ.get('XSCHEM','xschem'));p.add_argument('--check',action='store_true');a=p.parse_args();regenerate(a.xschem,a.check)

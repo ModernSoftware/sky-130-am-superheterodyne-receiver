@@ -1,6 +1,6 @@
 # Stage 03d validation decision
 
-The selected candidate uses current-biased IF stages and **CLINK=100 pF**. The startup correction is complete. The tighter numerical comparisons pass. The full no-RF control is the last running check; **keep PR #3 in draft until its result is recorded**.
+The selected candidate uses current-biased IF stages and **CLINK=100 pF**. The startup correction is complete. The tighter numerical comparisons pass. The VM no-RF audit closed the final check on 2026-12-12. PR #3 is merged. Stage 04 uses this controlled-LO version for comparison.
 
 ## Completed selected-circuit evidence
 
@@ -11,6 +11,7 @@ The selected candidate uses current-biased IF stages and **CLINK=100 pF**. The s
 | Fast MOS / 85 °C / 1.89 V, quick | 3.474 mV peak audio; 0.535% THD2..5 |
 | 10 kΩ external audio load, quick | 3.484 mV peak; 0.294% THD2..5 |
 | Three equal-strength stations, all three LO selections | Pass; other station-tone bins approximately 46–62 dB below selected tone |
+| Nominal no-RF control, audit, LO running | VM log, 2.5 ms, ngspice exit 0 after 5305.4 s. SCREEN no_rf passed. Largest 500 Hz–20 kHz bin 7.29893 nV peak against 1 µV. |
 | Nominal LO-off control, audit | Pass; largest 500 Hz–20 kHz bin below 1 µV |
 | 45 loaded IF DC/AC points | First booster 3.68–5.61 µA; −3 dB IF width 10.175–10.505 kHz |
 | 15 local feedback probes | All pass the chosen 45° local phase-margin estimate screen |

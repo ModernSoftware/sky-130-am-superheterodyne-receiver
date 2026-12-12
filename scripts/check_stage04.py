@@ -6,6 +6,7 @@ import shutil
 from pathlib import Path
 
 import run_stage04 as sim
+import numpy as np
 
 OUT = sim.ROOT / "docs/stage04"
 FREQUENCIES = (530, 1000, 1800)
@@ -72,6 +73,41 @@ def summary(group, result):
     return row
 
 
+def station_plot(work):
+    """Hann-window amplitude display for the 980 kHz selection, 0.5–2.5 ms."""
+    plt = sim.bench.plt
+    t, mixer, filtered, audio = np.loadtxt(
+        work / "time.dat", skiprows=1, usecols=(0, 10, 12, 13), unpack=True)
+    grid = .0005 + np.arange(131072)*(.002 / 131072)
+    window = np.hanning(len(grid))
+    freq = np.fft.rfftfreq(4*len(grid), grid[1] - grid[0]) / 1000
+
+    def spectrum(trace):
+        y = np.interp(grid, t, trace)
+        ft = np.fft.rfft((y-y.mean())*window, n=4*len(grid))
+        peak = 2 * abs(ft) / window.sum()
+        return 20*np.log10(np.maximum(peak, 1e-12) / 1e-6)
+
+    fig, axes = plt.subplots(2, 1, figsize=(10, 5.8), layout="constrained")
+    band = (freq >= 400) & (freq <= 475)
+    axes[0].plot(freq[band], spectrum(mixer)[band], color="#ad5416", label="Mixer output")
+    axes[0].plot(freq[band], spectrum(filtered)[band], color="#146582", label="Filtered IF")
+    axes[0].set(xlim=(400, 475), ylim=(-45, 62), xticks=[400, 415, 425, 435, 445, 455, 465, 475])
+    axes[0].legend(loc="upper left", ncol=2, frameon=False)
+    band = (freq >= .5) & (freq <= 12)
+    axes[1].plot(freq[band], spectrum(audio)[band], color="#087869", label="Recovered audio")
+    axes[1].set(xlim=(.5, 12), ylim=(-45, 80), xticks=list(range(1, 13)))
+    axes[1].legend(loc="upper right", frameon=False)
+    for ax in axes:
+        ax.set(ylabel="dB re 1 µV peak", xlabel="Frequency (kHz)")
+        ax.grid(alpha=.25)
+        ax.spines[["top", "right"]].set_visible(False)
+    fig.suptitle("Three stations   /   tuned to 980 kHz    •    4 kHz audio", weight="bold", color="#1b4468")
+    with plt.rc_context({"svg.fonttype": "none", "svg.hashsalt": "stage04"}):
+        fig.savefig(OUT / "station-selection.svg", metadata={"Date": None})
+    plt.close(fig)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--suite", required=True, choices=("startup", "receiver"))
@@ -92,10 +128,11 @@ def main():
         vars(args).update(options)
         graphic = group in ("dial", "nominal") and args.rf_khz == 1000
         result = sim.run(args, plot=graphic)
+        work = sim.WORK / args.case / args.profile / result["simulation"]["sha256"][:16]
         if graphic:
-            key = result["simulation"]["sha256"][:16]
-            source = sim.WORK / args.case / args.profile / key / "waveforms.svg"
-            shutil.copyfile(source, OUT / (args.case + ".svg"))
+            shutil.copyfile(work / "waveforms.svg", OUT / (args.case + ".svg"))
+        if group == "three_low":
+            station_plot(work)
         rows.append(summary(group, result))
         if cli.suite == "receiver":
             receiver.append({key: result[key] for key in
