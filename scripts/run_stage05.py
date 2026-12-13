@@ -5,6 +5,7 @@ import json
 import run_stage04 as lo
 import numpy as np
 from netlist_stage03 import check_agreement, regenerate
+from plot_stage05 import receiver_plot
 from antenna_stage05 import BASE, CONFIG, WORK, load_path, run_ac
 
 bench = lo.bench
@@ -115,6 +116,15 @@ def arguments(argv=None):
     return args
 
 
+def strongest_other(bins, wanted):
+    """Exclude DC and the wanted tone. Include beats, harmonics and sidebands."""
+    rest = bins.copy()
+    rest[wanted] = 0
+    index = 1 + int(np.argmax(rest[1:]))
+    margin = 20 * np.log10(max(bins[wanted], 1e-30) / max(rest[index], 1e-30))
+    return dict(hz=500*index, peak_v=float(rest[index]), below_selected_db=float(margin))
+
+
 def analyze(data, args, p, signals, station, stop):
     """Keep Stage 04 LO/IF/audio definitions and add RF measurements at the gate."""
     if data.ndim != 2 or data.shape[1] != 17 or len(data) < 100:
@@ -141,6 +151,21 @@ def analyze(data, args, p, signals, station, stop):
                 f = signals["FC_"+name]
                 rf.setdefault(name, {})[key+"_peak_v"] = float(spectrum[round(.002*f)])
     result["rf"] = rf
+    audio = result["audio"]
+    samples = np.interp(grid, t, data[:, -2])
+    bins = 2 * abs(np.fft.rfft(samples-samples.mean())[:41]) / len(grid)
+    audio["peaks_v_500hz_to_20khz"] = bins[1:].tolist()
+    if len(rf) > 1:
+        wanted = int(signals["FM_" + station] / 500)
+        other = strongest_other(bins, wanted)
+        audio["strongest_other"] = other
+        audio["passes_station_tones"] = audio["passes_audio"]
+        audio["passes_audio"] = bool(audio["passes_audio"] and other["below_selected_db"] > 20)
+        result["pass"] = result["pass"] and audio["passes_audio"]
+        # A possible post-detector filter target, applied to measured line
+        # amplitudes only. Never use this estimate to pass the receiver.
+        target = 1 / np.sqrt(1 + (np.arange(len(bins))*500 / 4800.)**8)
+        audio["what_if_4pole_4800hz"] = strongest_other(bins*target, wanted)
     if args.case == "image_only":
         # This control intentionally has no wanted station. Its absolute audio
         # cannot be scored against the minimum wanted-audio requirement.
@@ -202,7 +227,9 @@ def run(args):
     result["simulation"] = meta
     bench.dump(work / "result.json", result)
     print(json.dumps({key: result[key] for key in ("pass", "mean_lo_hz", "rf", "audio")}, indent=2))
+    receiver_plot(data, result, work / "receiver.svg")
     print("Result", work / "result.json")
+    print("Spectra", work / "receiver.svg")
     return result
 
 

@@ -78,6 +78,7 @@ def summarize(scene, result):
     stations = audio.get("stations", {})
     margins = [line["below_selected_db"] for line in stations.values() if "below_selected_db" in line]
     gate = result["rf"].get(sel, {}).get("gate_peak_v")
+    other = audio.get("strongest_other", {})
     return dict(scene=scene, rf_khz=(p["FTARGET"]-p["F0"])/1000, gain=result["gain"],
                 emf_uv=result["signals"]["A_"+sel]*1e6,
                 gate_uv=round(gate*1e6, 5) if gate is not None else None,
@@ -86,6 +87,9 @@ def summarize(scene, result):
                 audio_uv=round(stations[sel]["audio_peak_v"]*1e6, 5) if stations else None,
                 largest_bin_uv=round(audio["largest_audio_bin_v"]*1e6, 5),
                 margin_db=round(min(margins), 3) if margins else None,
+                strongest_other_hz=other.get("hz"),
+                all_bins_margin_db=round(other["below_selected_db"], 3) if other else None,
+                filter_estimate_db=round(audio["what_if_4pole_4800hz"]["below_selected_db"], 3) if other else None,
                 h2_5_percent=audio.get("harmonic_ratio_percent"),
                 passed=result["pass"], simulation_sha256=result["simulation"]["sha256"])
 

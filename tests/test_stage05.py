@@ -129,6 +129,35 @@ class Stage05Tests(unittest.TestCase):
             with self.assertRaises(AssertionError):
                 sim.read_gui(folder, files, ["pad"])
 
+    def test_switched_window_and_interferer_scoring(self):
+        args = sim.arguments(["--analysis", "receiver", "--case", "image"])
+        p, signals, station = sim.settings(args)
+        t = np.linspace(0, .0025, 250001)
+        data = np.zeros((len(t), 17))
+        data[:, 0], data[:, 1] = t, 1.8
+        data[:, 2] = .9 + .35 * np.sin(2*np.pi*p["FTARGET"]*t)
+        data[:, 7] = 1.8 * (data[:, 2] > .9)
+        data[:, 8], data[:, 9] = 1.8 - data[:, 7], data[:, 7]
+        data[:, 11] = .6e-6*np.sin(2*np.pi*1e6*t)
+        data[:, 14] = 54*data[:, 11]
+        data[:, 15] = .709 + .003*np.sin(2*np.pi*1000*t) + .00003*np.sin(2*np.pi*3500*t)
+        result = sim.analyze(data, args, p, signals, station, .0025)
+        self.assertTrue(result["pass"])
+        self.assertAlmostEqual(result["rf"]["WANTED"]["gate_peak_v"], 32.4e-6, delta=.1e-6)
+        self.assertAlmostEqual(result["audio"]["stations"]["HIGH"]["below_selected_db"], 40., places=2)
+        # A strong beat can hide behind an acceptable station-tone margin.
+        data[:, 15] += .0008*np.sin(2*np.pi*10000*t)
+        beat = sim.analyze(data, args, p, signals, station, .0025)
+        self.assertTrue(beat["audio"]["passes_station_tones"])
+        self.assertEqual(beat["audio"]["strongest_other"]["hz"], 10000)
+        self.assertGreater(beat["audio"]["what_if_4pole_4800hz"]["below_selected_db"], 20.)
+        self.assertFalse(beat["pass"])
+        data[:, 15] -= .0008*np.sin(2*np.pi*10000*t)
+        data[:, 15] += .0005*np.sin(2*np.pi*3500*t)
+        self.assertFalse(sim.analyze(data, args, p, signals, station, .0025)["pass"])
+        with self.assertRaises(ValueError):
+            sim.analyze(data[:-10], args, p, signals, station, .0025)
+
     @unittest.skipUnless(shutil.which(os.environ.get("NGSPICE", "ngspice")), "ngspice unavailable")
     def test_passive_ngspice_crosscheck(self):
         args = sim.arguments([])
