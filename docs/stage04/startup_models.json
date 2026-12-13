@@ -1,0 +1,16 @@
+{
+  "models": {
+    "kind": "upstream_core_mos_only",
+    "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+    "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+    "passive_model_sha256": {
+      "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+      "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+      "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+      "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+      "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+      "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+    }
+  },
+  "ngspice": "ngspice-44.2 : Circuit level simulation program"
+}

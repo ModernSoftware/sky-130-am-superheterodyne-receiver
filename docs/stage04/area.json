@@ -1,0 +1,62 @@
+{
+  "capacitance_pf": 57.5,
+  "device_body_areas_um2": {
+    "MIM_m3": 28555.54327263834,
+    "xhigh_poly": 3560.7115340999994,
+    "MOS_gate": 1140.0
+  },
+  "planning_assumptions": {
+    "poly_pitch_um": 1.2,
+    "poly_end_allowance_um": 4.16,
+    "MOS_gate_area_multiplier": 3,
+    "MIM_enclosure_multiplier": 1.1,
+    "routing_multiplier": 1.25
+  },
+  "planning_area_um2": 58986.26428887772,
+  "two_tiles_um2": 36000,
+  "four_tiles_um2": 75150,
+  "remaining_four_tile_planning_area_um2": 16163.735711122281,
+  "warning": "Block allocation only. Actual pad access, matching, isolation, routing and design rules require layout verification.",
+  "blocks": {
+    "LO": {
+      "x_um": 5,
+      "y_um": 142,
+      "width_um": 60,
+      "height_um": 78,
+      "budget_um2": 4680,
+      "estimate_um2": 4188.863812201108
+    },
+    "Mixer": {
+      "x_um": 70,
+      "y_um": 142,
+      "width_um": 60,
+      "height_um": 78,
+      "budget_um2": 4680,
+      "estimate_um2": 4201.413615871842
+    },
+    "Limiter": {
+      "x_um": 135,
+      "y_um": 142,
+      "width_um": 73,
+      "height_um": 78,
+      "budget_um2": 5694,
+      "estimate_um2": 5390.8802731418555
+    },
+    "IF and bias": {
+      "x_um": 5,
+      "y_um": 5,
+      "width_um": 203,
+      "height_um": 132,
+      "budget_um2": 26796,
+      "estimate_um2": 23709.50961369581
+    },
+    "Detector and audio": {
+      "x_um": 214,
+      "y_um": 5,
+      "width_um": 115,
+      "height_um": 215,
+      "budget_um2": 24725,
+      "estimate_um2": 21495.596973967105
+    }
+  }
+}

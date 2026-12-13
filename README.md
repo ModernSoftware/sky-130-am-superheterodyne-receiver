@@ -2,9 +2,13 @@
 
 An open-source TinyTapeout receiver project with MOS active circuits on chip and tuned passive components off chip. We are building and verifying it in stages.
 
-**Stage 03d is on `stage/03-gain-bias`: [current-biased IF stages and startup correction](docs/stage03/bias/README.md).** It retains the three external transformer cans, six analog paths and 53 pF internal capacitance. The selected board uses a 100 pF return coupling capacitor (`CLINKVAL`); the other two external DC-blocking capacitors remain 100 nF. Open `xschem/receiver_stage03d_tb.sch` after [preparing its includes](docs/stage03/bias/running.md). See the [validation decision](docs/stage03/bias/validation.md) for completed results and open integration checks. PR #3 remains a draft while the final checks finish. The earlier [Stage 03c rework](docs/stage03/rework/README.md) and all prior experiments are retained.
+**Stage 04 adds a one-pin LC local oscillator.** The SKY130 oscillator inside IC1 drives the existing mixer. The external tuning network uses io_a1. Start with the [oscillator results](docs/stage04/README.md) and the [short VM startup test](docs/stage04/running.md). The editable receiver is [receiver_stage04_tb.sch](xschem/receiver_stage04_tb.sch).
 
-**Stage 02 adds a SKY130 MOS mixer driven by a controlled test LO to the existing three-transformer 455 kHz IF filter, MOS detector and high-impedance audio output.** Changing the LO selects a station and recovers its audio tone. The actual tracking oscillator and antenna front end are still future work. Gain and bias limitations remain open: this is a transistor-level feasibility experiment, not a tapeout-ready design.
+![Stage 04 tank startup and mixer clocks](docs/stage04/startup.svg)
+
+**The Stage 03d baseline is on `stage/03-gain-bias`: [current-biased IF stages and startup correction](docs/stage03/bias/README.md).** It retains the three external transformer cans, six analog paths and 53 pF internal capacitance. The selected board uses a 100 pF return coupling capacitor (`CLINKVAL`); the other two external DC-blocking capacitors remain 100 nF. Open `xschem/receiver_stage03d_tb.sch` after [preparing its includes](docs/stage03/bias/running.md). See the [validation decision](docs/stage03/bias/validation.md) for completed results and open integration checks. PR #3 merged after the VM RF-off control passed. The earlier [Stage 03c rework](docs/stage03/rework/README.md) and all prior experiments are retained.
+
+**Stage 02 adds a SKY130 MOS mixer driven by a controlled test LO to the existing three-transformer 455 kHz IF filter, MOS detector and high-impedance audio output.** Changing the LO selects a station and recovers its audio tone. This earlier experiment uses a prescribed clock and an RF source. Gain and bias limitations remain open: this is a transistor-level feasibility experiment, not a tapeout-ready design.
 
 ![Wired external board and TinyTapeout chip](docs/stage02/schematics/receiver_board.svg)
 
@@ -31,4 +35,4 @@ This requires ngspice on PATH. Use `--pdk-library` for your installed SKY130A li
 
 The audio output carries a DC bias and is intended for a **high-impedance amplifier input**, not an 8 Ω speaker. There is no AGC yet. Stages 01/02 use ideal on-chip R/C. Stage 03 instantiates PDK devices; area, variation, segmented layout, extracted parasitics and shuttle compatibility still require signoff.
 
-Current development branch: `stage/03-gain-bias`. PR #2 merged Stage 02; PR #1 merged Stage 01; its branch `stage/01-if-envelope-detector` is retained. Keep stage branches after merging. The original filter repository is unchanged. Stage 03 is the gain/bias and PDK-passive hardening experiment before the actual oscillator and final receiver integration.
+Current development branch: `stage/04-local-oscillator`. PRs #1–3 established the IF chain, mixer and controlled-LO baseline. Keep the stage branches after merging.
