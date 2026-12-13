@@ -155,17 +155,22 @@ def simulate(args, params, signals, model):
     files, stop, nodes = inputs(args, params, signals, model)
     netlist = BASE.read_text()
     files["circuit.spice"] = fixture(netlist) if args.case == "startup" else netlist
+    return simulate_files(args, files, nodes, stop, model, WORK, "stage04_params.inc")
+
+
+def simulate_files(args, files, nodes, stop, model, root, params_file):
+    """Run either receiver with its own includes and result directory."""
     program = shutil.which(args.ngspice)
     if not program:
         raise FileNotFoundError(args.ngspice)
     program = str(Path(program).resolve())
     version = subprocess.check_output([program, "--version"], text=True)
     if "Compiled with KLU" in version:
-        files["stage04_params.inc"] += ".options klu\n"
+        files[params_file] += ".options klu\n"
     provenance = {k: v for k, v in model.items() if k != "path"}
     provenance.update(bench.passives_stage03.provenance(model))
     digest = input_digest(files, version, provenance)
-    work = WORK / args.case / args.profile / digest[:16]
+    work = root / args.case / args.profile / digest[:16]
     if args.reuse:
         match = find_completed(work, files, version, provenance)
         if match:
@@ -407,13 +412,11 @@ def run(args, plot=True):
     return result
 
 
-def arguments(argv=None):
-    parser = argparse.ArgumentParser(description=__doc__)
+def receiver_options(parser):
+    """Options shared by the Stage 04 and 05 receivers."""
     parser.add_argument("--raw-models", type=Path)
     parser.add_argument("--pdk-library", type=Path)
     parser.add_argument("--ngspice", default=os.environ.get("NGSPICE", "ngspice"))
-    parser.add_argument("--case", choices=("startup", "nominal", "three_low", "three_wanted",
-                                          "three_high", "powerup", "no_rf"), default="startup")
     parser.add_argument("--rf-khz", type=int, help="530–1800, interpolating the shaped tuning law between entries")
     parser.add_argument("--cap-pf", type=float, help="External tuning capacitance, excluding board stray")
     parser.add_argument("--corner", choices=CORNERS, default="tt")
@@ -428,6 +431,15 @@ def arguments(argv=None):
     action.add_argument("--check-netlist", action="store_true")
     action.add_argument("--netlist", action="store_true")
     parser.add_argument("--xschem", default=os.environ.get("XSCHEM", "xschem"))
+    return action
+
+
+def arguments(argv=None, parser=None):
+    if parser is None:
+        parser = argparse.ArgumentParser(description=__doc__)
+        receiver_options(parser)
+        parser.add_argument("--case", choices=("startup", "nominal", "three_low", "three_wanted",
+                                          "three_high", "powerup", "no_rf"), default="startup")
     args = parser.parse_args(argv)
     if args.prepare_only and args.case == "startup":
         parser.error("Choose --case nominal, powerup, three_low, three_wanted, three_high or no_rf for GUI")

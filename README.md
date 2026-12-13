@@ -2,6 +2,10 @@
 
 An open-source TinyTapeout receiver project with MOS active circuits on chip and tuned passive components off chip. We are building and verifying it in stages.
 
+**Stage 05 connects a tuned ferrite antenna to the six-pin receiver.** The RF capacitor and the external LO tank follow one dial from 530 to 1800 kHz. Open the [short VM guide](docs/stage05/running.md), [circuit and measurements](docs/stage05/README.md) or [editable Xschem board](xschem/receiver_stage05_tb.sch). To explore without a simulator, open [dial.html](docs/stage05/dial.html) locally in a browser.
+
+![Antenna image rejection and manual gain control](docs/stage05/antenna.svg)
+
 **Stage 04 adds a one-pin LC local oscillator.** The SKY130 oscillator inside IC1 drives the existing mixer. The external tuning network uses io_a1. Start with the [oscillator results](docs/stage04/README.md) and the [short VM startup test](docs/stage04/running.md). The editable receiver is [receiver_stage04_tb.sch](xschem/receiver_stage04_tb.sch).
 
 ![Stage 04 tank startup and mixer clocks](docs/stage04/startup.svg)
