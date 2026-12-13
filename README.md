@@ -6,6 +6,8 @@ An open-source TinyTapeout receiver project with MOS active circuits on chip and
 
 ![Antenna image rejection and manual gain control](docs/stage05/antenna.svg)
 
+The [three-station trace](docs/stage05/three_low.svg) recovers 4 kHz audio from a 980 kHz carrier. The [adjacent-channel trace](docs/stage05/adjacent.svg) shows why the full audio spectrum matters. Six of nine powered runs pass the Stage 05 screen. The two interference limits and DX overload are recorded in the [results table](docs/stage05/receiver.csv).
+
 **Stage 04 adds a one-pin LC local oscillator.** The SKY130 oscillator inside IC1 drives the existing mixer. The external tuning network uses io_a1. Start with the [oscillator results](docs/stage04/README.md) and the [short VM startup test](docs/stage04/running.md). The editable receiver is [receiver_stage04_tb.sch](xschem/receiver_stage04_tb.sch).
 
 ![Stage 04 tank startup and mixer clocks](docs/stage04/startup.svg)

@@ -63,6 +63,8 @@ Netlist and simulate in Xschem. The three carriers each induce 0.60 µV peak in 
 | `three_wanted` | 1000 kHz | 92.27 pF | 1455 kHz | 1 kHz |
 | `three_high` | 1020 kHz | 88.17 pF | 1475 kHz | 3.5 kHz |
 
+In the reference `three_low` case, expect roughly 32.6 µV peak for the 980 kHz carrier at the gate, a 1435 kHz LO, a 455 kHz IF and about 2.89 mV peak at 4 kHz. The audio should show eight cycles across the last two milliseconds. [View the saved trace](three_low.svg).
+
 Back in the repository root, measure the saved GUI data without another simulation.
 
 ```bash
@@ -70,7 +72,7 @@ cd ..
 python scripts/run_stage05.py --read-gui --case three_low --pdk-library "$pdk"
 ```
 
-Use the same options as preparation. The reader checks the netlist, includes, modification times, column order and time range. It rejects a stale or incomplete trace. It writes a report under `build/stage05/gui/`. Read it before preparing another GUI case. GUI data and Python simulation caches are separate.
+Use the same options as preparation. The reader checks the netlist, includes, modification times, column order and time range. It rejects a stale or incomplete trace. It writes `result.json` and a four-panel `receiver.svg` under `build/stage05/gui/`. Read it before preparing another GUI case. GUI data and Python simulation caches are separate.
 
 ## Optional batch work
 
@@ -99,3 +101,5 @@ python scripts/check_stage05.py --suite receiver --only nominal image --pdk-libr
 ```
 
 For the upstream-model alternative, substitute `--raw-models _deps/sky130_fd_pr` after the [pinned model setup](../../models/README.md). A failed receiver screen exits nonzero and preserves its measurements. Inspect the case and criteria before interpreting the exit status.
+
+To reproduce the [reference cases](receiver.csv) on another system, the exact scene names are `nominal three_low image adjacent blocker weak strong local no_rf`. Reproducing all nine requires several GB. To do that, list those names after `--only`. The DX overload case and the two interference cases with strong beat components are deliberate limits. They return a nonzero status after saving the report. The optional filter estimate never changes this result.

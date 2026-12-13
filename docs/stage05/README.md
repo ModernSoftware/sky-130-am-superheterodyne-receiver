@@ -36,6 +36,39 @@ These numbers exclude switched noise folding, IF and detector noise, atmospheric
 
 ## Full receiver criteria
 
-The [receiver runner](../../scripts/run_stage05.py) measures the final 2 ms after a 0.5 ms lead-in. It reuses the Stage 04 oscillator, translation and audio checks. Single-station audio must exceed 100 µV peak with harmonics 2–5 below 5%. With interferers the wanted tone must exceed 100 µV peak and each other station tone by more than 20 dB. With RF removed, the largest audio bin through 20 kHz must stay below 1 µV peak. RF-off is a deterministic feedthrough control. A standalone image run reports leakage without requiring a useful wanted tone.
+The [receiver runner](../../scripts/run_stage05.py) measures the final 2 ms after a 0.5 ms lead-in. It reuses the Stage 04 oscillator, translation and audio checks. Single-station audio must exceed 100 µV peak with harmonics 2–5 below 5%. For scenes with interference, the wanted tone must exceed 100 µV peak. The station-tone comparison is retained. After observing a beat that the station tones missed, we added a conservative engineering screen. The wanted tone must exceed **every other 500 Hz bin through 20 kHz by more than 20 dB**. These scenes have coherent audio frequencies over the 2 ms window. This criterion also counts harmonics and near-ultrasonic lines. It is a project design choice, independent of any broadcast standard. With RF removed, the largest audio bin through 20 kHz must stay below 1 µV peak. RF-off is a deterministic feedthrough control. A standalone image run reports leakage without requiring a useful wanted tone.
 
 The reference powered cases start near 1.8 V. The separate cold-start option retains the full switching circuit and can measure a later window. Time to usable audio after an actual power ramp, the five [Stage 04 stress trims](../stage04/README.md), process and layout checks remain open.
+
+## Powered receiver measurements
+
+**Six of nine powered cases passed.** The +10 kHz neighbor, +20 dB blocker and strong signal in DX miss the screen. All nine oscillators ran inside the ±5 kHz tuning window.
+
+The [case table](receiver.csv) and [detailed data](receiver.json) use ngspice 44.2 and the pinned upstream SKY130 core devices and passive includes at TT, 27 °C and 1.8 V. Each JSON entry records the input hash, LO, gate amplitudes, recovered tones and 40 audio bins from 500 Hz through 20 kHz. All input amplitudes below are **peak induced EMF per carrier**. The selected audio values are peak AC voltages on the 100 kΩ load.
+
+![Equal-strength 980, 1000 and 1020 kHz stations with the dial at 980 kHz](three_low.svg)
+
+At a 1000 kHz dial setting the nominal 0.60 µV carrier produced 32.53 µV at the mixer gate. The oscillator averaged 1455.017 kHz, the mixer delivered 71.93 µV at 455.017 kHz and the filtered IF measured 538.03 µV. The recovered 1 kHz tone was 3.852 mV peak with 0.274% harmonics 2–5.
+
+| Scene | Wanted audio | Other station tones below wanted | Strongest other bin | Raw margin | Estimated margin with filter |
+|---|---:|---:|---:|---:|---:|
+| Three equal stations, select 980 kHz | 2.894 mV at 4 kHz | ≥74.9 dB | 20 kHz | 36.7 dB | 65.2 dB |
+| 1910 kHz image, equal EMF | 3.853 mV at 1 kHz | 44.7 dB | 3.5 kHz | 44.7 dB | 45.1 dB |
+| 1010 kHz neighbor, equal EMF | 3.810 mV at 1 kHz | 34.1 dB | 10 kHz | **13.1 dB** | 24.8 dB |
+| 1020 kHz blocker, +20 dB EMF | 3.835 mV at 1 kHz | 41.7 dB | 20 kHz | **19.0 dB** | 42.0 dB |
+
+The single-interferer scenes tune 1000 kHz. The neighbor carries a 3.5 kHz tone. With an equal image, the two translated carriers fall within the same IF resolution interval. The audio tones distinguish the stations. The two IF projections in that case cannot attribute energy to one station each.
+
+![The 1010 kHz neighbor generates strong components at 6.5 and 10 kHz](adjacent.svg)
+
+**Why the neighbor misses the screen.** The other station's 3.5 kHz audio is only 75 µV peak. Its carrier also beats with the wanted signal, producing 843 µV at 10 kHz and 771 µV at 6.5 kHz. The second line is consistent with the 10 kHz spacing minus 3.5 kHz modulation. A check restricted to the station tones misses both. With the +20 dB blocker, the 20 kHz beat is 428 µV. That point narrowly misses the conservative wideband screen.
+
+**Filter experiment.** For each measured bin, the last column applies the ideal magnitude of a fourth-order Butterworth low-pass at 4.8 kHz, then finds the strongest remaining unwanted line. This would attenuate 4 kHz by 0.91 dB, 6.5 kHz by 10.90 dB and 10 kHz by 25.51 dB. This calculation excludes loading, filter noise, distortion and tolerances. There is no such filter in the schematic or in the pass flag.
+
+## Input range and next experiment
+
+At 0.060 µV the deterministic model still produced 281.5 µV peak at 1 kHz with 1.145% harmonics. The input carrier is only 42.4 nV RMS, below the passive input-equivalent noise estimate of 65.14 nV RMS over 10 kHz. A clean transient at this level cannot demonstrate reception in noise. With RF removed the largest measured audio bin was 2.00 nV peak.
+
+At 6.0 µV, DX produces 325.37 µV at the gate and 13.00 mV audio with **22.12%** harmonics 2–5. Local reduces the gate signal to 35.42 µV and delivers 4.209 mV audio with **0.319%** harmonics. This validates manual overload relief at one frequency. It does not establish continuous dynamic range or an AGC threshold.
+
+The next circuit experiment should test the audio filter under load and repeat both signs of the 9 and 10 kHz offsets. At 9 kHz spacing, a 3.5 kHz modulation sideband can land at 5.5 kHz, where the candidate filter gives only 6 dB of attenuation. Check the IF response and gain distribution before committing to additional on-chip components.
