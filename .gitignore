@@ -15,3 +15,5 @@ xschem/simulation/*.raw
 xschem/simulation/.spiceinit
 xschem/simulation/receiver_stage04_gui.spice
 xschem/simulation/receiver_stage05_gui.spice
+xschem/simulation/receiver_stage05b_gui.spice
+xschem/simulation/receiver_stage05b_replay_gui.spice

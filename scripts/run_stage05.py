@@ -1,6 +1,7 @@
 """Stage 05 tuned ferrite antenna, one-pin LO and complete SKY130 receiver."""
 import argparse
 import json
+from pathlib import Path
 
 import run_stage04 as lo
 import numpy as np
@@ -79,12 +80,18 @@ plot mix_db if_db xlimit 400k 510k
 plot audio_db xlimit 500 15k"""
 
 
-def arguments(argv=None):
-    parser = argparse.ArgumentParser(description=__doc__)
+def arguments(argv=None, *, board_filter=False):
+    parser = argparse.ArgumentParser(description=(
+        "Stage 05B loaded audio filter. Default is a short AC sweep. "
+        "Use --analysis receiver for a full transient." if board_filter else __doc__))
     action = lo.receiver_options(parser)
     action.add_argument("--read-gui", action="store_true", help="Measure the last matching Xschem run without simulating")
-    action.add_argument("--analysis", choices=("ac", "mixer", "receiver"),
-                        help="Default AC uses no PDK. Mixer freezes LO low/high. Receiver runs a long transient.")
+    if board_filter:
+        action.add_argument("--analysis", choices=("ac", "receiver"))
+        parser.add_argument("--input", type=Path, help="Stage 05 result.json for AC projection")
+    else:
+        action.add_argument("--analysis", choices=("ac", "mixer", "receiver"),
+                            help="Default AC uses no PDK. Mixer freezes LO low/high. Receiver runs a long transient.")
     parser.add_argument("--case", choices=CASES, default="nominal", help="RF scene for the receiver")
     parser.add_argument("--emf-uv", type=float, default=CONFIG["emf_uv_peak"],
                         help="Peak carrier voltage induced in the coil, in microvolts")
@@ -96,6 +103,16 @@ def arguments(argv=None):
     parser.add_argument("--delay-ms", type=int, default=0, help="Additional simulated startup time for powerup")
     args = lo.arguments(argv, parser)
     args.analysis = args.analysis or ("receiver" if args.prepare_only or args.read_gui else "ac")
+    if board_filter and args.input and (args.analysis != "ac" or args.check_netlist or args.netlist):
+        parser.error("--input is for the short Stage 05B AC experiment")
+    if board_filter and args.analysis == "ac" and not (args.netlist or args.check_netlist):
+        if (args.case != "nominal" or args.rf_khz != 1000 or args.gain != "dx"
+                or args.cap_pf is not None or args.emf_uv != CONFIG["emf_uv_peak"]
+                or args.trim_pf or args.coil_q != CONFIG["coil_q"] or args.q != 50
+                or args.ramp_us != 10 or args.reuse or args.profile != "standard"):
+            parser.error("RF scene and transient options require --analysis receiver")
+        if args.corner != "tt" and not (args.raw_models or args.pdk_library):
+            parser.error("Select MOS models to change the driver corner")
     if not (np.isfinite(args.emf_uv) and args.emf_uv > 0 and np.isfinite(args.trim_pf)
             and np.isfinite(args.coil_q) and args.coil_q > 0 and args.temp > -273.15):
         parser.error("Check EMF, trim, coil Q and temperature")
@@ -174,12 +191,12 @@ def analyze(data, args, p, signals, station, stop):
     return result
 
 
-def read_gui(folder, files, nodes, reference=BASE):
+def read_gui(folder, files, nodes, reference=BASE, *, stage="stage05"):
     """Require the same GUI circuit, include files and column order before measuring."""
-    data = folder / "receiver_stage05_time.dat"
-    netlist = folder / "receiver_stage05_gui.spice"
+    data = folder / f"receiver_{stage}_time.dat"
+    netlist = folder / f"receiver_{stage}_gui.spice"
     if not netlist.is_file() or not data.is_file():
-        raise FileNotFoundError("Netlist with -N receiver_stage05_gui.spice and simulate in Xschem first")
+        raise FileNotFoundError(f"Netlist with -N {netlist.name} and simulate in Xschem first")
     check_agreement(reference, netlist)
     for name, expected in files.items():
         path = folder / name

@@ -1,0 +1,49 @@
+** sch_path: receiver_stage05b_replay_tb.sch
+**.subckt receiver_stage05b_replay_tb
+BREPLAY audio 0 V = af_replay(time)
+XLP audio filtered 0 audio_lpf_s5b
+RLOAD filtered 0 {AUDIOLOAD} m=1
+CLINE filtered 0 {CLINE} m=1
+**** begin user architecture code
+
+.include stage05b_replay.inc
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  audio_lpf_s5b.sym # of pins=3
+** sym_path: audio_lpf_s5b.sym
+** sch_path: audio_lpf_s5b.sch
+.subckt audio_lpf_s5b VIN OUT VGND
+*.ipin VIN
+*.opin OUT
+*.iopin VGND
+RA1 net1 VIN {RA1} m=1
+RA2 net2 net1 {RA2} m=1
+CFA mid net1 {CFA} m=1
+CGA net2 VGND {CGA} m=1
+XFA net2 mid VGND follower_s5b
+RB1 net3 mid {RB1} m=1
+RB2 net4 net3 {RB2} m=1
+CFB OUT net3 {CFB} m=1
+CGB net4 VGND {CGB} m=1
+XFB net4 OUT VGND follower_s5b
+.ends
+
+
+* expanding   symbol:  follower_s5b.sym # of pins=3
+** sym_path: follower_s5b.sym
+** sch_path: follower_s5b.sch
+.subckt follower_s5b VIN VO VGND
+*.ipin VIN
+*.opin VO
+*.iopin VGND
+CIN VIN VGND {CINAMP} m=1
+GERR pole VGND VO VIN {AOL/1e6}
+RP pole VGND 1meg m=1
+CP pole VGND {AOL/(6.283185307179586*GBW*1e6)} m=1
+EBUF net1 VGND pole VGND 1
+RO VO net1 {ROUT} m=1
+.ends
+
+.end
