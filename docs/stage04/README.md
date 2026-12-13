@@ -65,6 +65,8 @@ Seven of eight complete receiver cases passed. The audio screen during the initi
 | RF off, LO running | 1455.028 | 1.40 nV peak maximum bin | 500 Hz spacing, 500 Hz to 20 kHz, limit 1 µV |
 | Unpowered start, 1000 kHz | 1455.027 | 1 kHz, 0.0216 mV peak | Below the 0.1 mV minimum |
 
+An independent run with the installed SKY130A library in the TinyTapeout VM measured 985.005 kHz and 0.524 Vpp at the 530 kHz startup setting. All 31 nominal dial and midpoint cases in that run met the ±5 kHz window. With the full powered receiver at 1000 kHz RF, the VM measured a 455.017 kHz IF, 3.574 mV peak at 1 kHz and 0.233% harmonics 2–5. The 980 kHz Xschem trace showed eight audio periods in 2 ms, about 5.8 mV peak to peak. The VM sweeps were stopped early, so the full tables here remain the upstream-model runs.
+
 ![Three-station IF and audio spectra for the 980 kHz setting](station-selection.svg)
 
 The figure uses a Hann window and fourfold zero padding on the final 2 ms. The mixer and filtered IF use the same absolute scale. For the low selection the filtered 455 kHz line measures 495 µV peak. The 435 and 415 kHz lines measure 12.0 and 1.31 µV peak. RF-off results describe deterministic feedthrough in a transient simulation. A receiver noise floor requires a noise analysis.

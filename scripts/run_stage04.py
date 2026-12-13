@@ -12,7 +12,7 @@ import time
 import run_stage03 as bench
 import numpy as np
 from models import CORNERS
-from netlist_stage03 import regenerate
+from netlist_stage03 import logical_netlist, regenerate
 
 ROOT = bench.ROOT
 WORK = ROOT / "build/stage04"
@@ -124,6 +124,33 @@ plot db(v(audio)) xlimit 500 20k"""
     return files, stop, nodes
 
 
+def input_digest(files, version, provenance):
+    data = json.dumps([files, version, provenance], sort_keys=True).encode()
+    return hashlib.sha256(data).hexdigest()
+
+
+def find_completed(work, files, version, provenance):
+    """Prefer the exact run, then try older Xschem formatting in this case/profile."""
+    current = logical_netlist(files["circuit.spice"])
+    # Retain existing run IDs. Recompute each candidate's full input hash with
+    # the original wrapping, but with today's includes, simulator and models.
+    stamps = work.parent.glob("*/complete.json")
+    for stamp in sorted(stamps, key=lambda path: path.parent != work):
+        folder = stamp.parent
+        if not (folder / "time.dat").is_file():
+            continue
+        try:
+            circuit = (folder / "circuit.spice").read_text()
+            meta = json.loads(stamp.read_text())
+        except (OSError, ValueError):
+            continue
+        if not isinstance(meta, dict) or current != logical_netlist(circuit):
+            continue
+        digest = input_digest({**files, "circuit.spice": circuit}, version, provenance)
+        if folder.name == digest[:16] and meta.get("sha256") == digest:
+            return folder, meta
+
+
 def simulate(args, params, signals, model):
     files, stop, nodes = inputs(args, params, signals, model)
     netlist = BASE.read_text()
@@ -137,16 +164,17 @@ def simulate(args, params, signals, model):
         files["stage04_params.inc"] += ".options klu\n"
     provenance = {k: v for k, v in model.items() if k != "path"}
     provenance.update(bench.passives_stage03.provenance(model))
-    digest = hashlib.sha256(json.dumps([files, version, provenance], sort_keys=True).encode()).hexdigest()
+    digest = input_digest(files, version, provenance)
     work = WORK / args.case / args.profile / digest[:16]
+    if args.reuse:
+        match = find_completed(work, files, version, provenance)
+        if match:
+            saved, meta = match
+            print("Reusing", saved)
+            return saved, nodes, stop, meta
     work.mkdir(exist_ok=True, parents=True)
     stamp = work / "complete.json"
     data = work / "time.dat"
-    if args.reuse and stamp.exists() and data.exists():
-        meta = json.loads(stamp.read_text())
-        if meta["sha256"] == digest:
-            print("Reusing", work)
-            return work, nodes, stop, meta
     stamp.unlink(missing_ok=True)
     data.unlink(missing_ok=True)
     for name, contents in files.items():

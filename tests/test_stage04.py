@@ -1,20 +1,76 @@
 """Check one-pin feedback and guard measurements against false oscillator passes."""
+import json
 from pathlib import Path
 import sys
+from tempfile import TemporaryDirectory
 import unittest
 
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from test_stage02 import blocks
+from netlist_stage03 import check_agreement, logical_netlist
 import run_stage04 as sim
+
+
+class Stage04NetlistTests(unittest.TestCase):
+    # Different Xschem builds break the same MOS instance at different tokens.
+    card = "XS2 mix_neg lo_b rf_d1 VGND sky130_fd_pr__nfet_01v8 w={WSW} ps={2*(WSW+.29)} nf=1 m=1"
+    checked = ("** sch_path: mixer.sch\n.include models.inc\n"
+               + card.replace(" ps=", "\n+ ps=") + "\n.end\n")
+    gui = ("** sch_path: /tmp/board/mixer.sch\n.include models.inc\n"
+           + card.replace(" m=1", "\n+ m=1") + "\n.end\n")
+
+    def test_xschem_wrap_and_paths_on_either_side(self):
+        with TemporaryDirectory() as tmp:
+            dest, fresh = Path(tmp, "saved.spice"), Path(tmp, "fresh.spice")
+            dest.write_text(self.checked)
+            fresh.write_text(self.gui)
+            check_agreement(dest, fresh)
+            check_agreement(fresh, dest)
+            self.assertEqual(fresh.read_text(), self.gui)
+            fresh.write_text(self.gui.replace("lo_b", "lo_a"))
+            with self.assertRaisesRegex(AssertionError, r"\+XS2 mix_neg lo_a"):
+                check_agreement(dest, fresh)
+
+    def test_real_changes_are_visible(self):
+        for old, new in (("m=1", "m=2"), ("+ m=1", "m=1"), ("models.inc", "other.inc"),
+                         ("{WSW}", "{WRF}"), ("lo_b rf_d1", "rf_d1 lo_b")):
+            with self.subTest(change=new):
+                self.assertNotEqual(logical_netlist(self.checked),
+                                    logical_netlist(self.gui.replace(old, new)))
+
+    def test_reuse_requires_the_complete_simulation_inputs(self):
+        with TemporaryDirectory() as tmp:
+            inputs = {"circuit.spice": self.checked, "params.inc": "CTUNE=117.53p"}
+            digest = sim.input_digest(inputs, "ngspice", {"model": "tt"})
+            saved = Path(tmp, digest[:16])
+            saved.mkdir()
+            (saved / "circuit.spice").write_text(self.checked)
+            (saved / "complete.json").write_text(json.dumps({"sha256": digest}))
+            data = saved / "time.dat"
+            data.write_text("time pad\n0 0\n")
+
+            def lookup(circuit=self.gui, tune="CTUNE=117.53p", version="ngspice", model="tt"):
+                files = {"circuit.spice": circuit, "params.inc": tune}
+                work = Path(tmp, sim.input_digest(files, version, {"model": model})[:16])
+                return sim.find_completed(work, files, version, {"model": model})
+
+            self.assertEqual(lookup()[0], saved)
+            self.assertEqual(lookup(self.checked)[0], saved)
+            self.assertIsNone(lookup(self.gui.replace("lo_b", "lo_a")))
+            self.assertIsNone(lookup(tune="CTUNE=110p"))
+            self.assertIsNone(lookup(version="different"))
+            self.assertIsNone(lookup(model="ss"))
+            data.unlink()
+            self.assertIsNone(lookup())
 
 
 class Stage04Tests(unittest.TestCase):
     def test_oscillator_drives_the_existing_mixer_through_six_pad_chip(self):
-        text = sim.BASE.read_text()
+        text = logical_netlist(sim.BASE.read_text())
         new = blocks(text)
-        old = blocks((sim.bench.GUI / "receiver_stage03d_tb.spice").read_text())
+        old = blocks(logical_netlist((sim.bench.GUI / "receiver_stage03d_tb.spice").read_text()))
         for name in old.keys() - {"receiver_stage03d_chip", "receiver_stage03d_core"}:
             self.assertEqual(old[name], new[name], name)
         chip = new["receiver_stage04_chip"]
