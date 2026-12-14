@@ -20,7 +20,10 @@ def include(record, gui=False):
     if (amp.shape != (40,) or phase.shape != (40,) or (amp < 0).any()
             or not np.isfinite(np.r_[amp, phase, pad["audio_dc_v"]]).all()):
         raise ValueError("Expected 40 finite peak amplitudes and phases plus DC")
+    # Preserve the editable 05B replay. For 05C, use the recorded retuned sections.
     params = {**CONFIG, "AUDIOLOAD": record["params"]["AUDIOLOAD"]}
+    if record.get("variant") == "combined":
+        params.update({k: record["params"][k] for k in CONFIG})
     terms = [f"{pad['audio_dc_v']:.15g}"]
     for i, (v, phi) in enumerate(zip(amp, phase), 1):
         terms.append(f"{v:.15g}*cos({2*np.pi*500*i:.15g}*t+({phi:.15g}))")
@@ -60,19 +63,25 @@ def replay(record, folder, ngspice):
 
 
 def main(argv=None):
-    scenes = json.loads(SOURCE.read_text())
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--scene", choices=scenes, default="plus10")
+    parser.add_argument("--stage", choices=("05b", "05c"), default="05b")
+    parser.add_argument("--scene", default="plus10",
+                        help="nominal, three_low, plus9, minus9, plus10, minus10, blocker")
     parser.add_argument("--prepare-only", action="store_true", help="Write just the Xschem include")
     parser.add_argument("--ngspice", default=os.environ.get("NGSPICE", "ngspice"))
     args = parser.parse_args(argv)
+    source = SOURCE if args.stage == "05b" else SOURCE.parents[1]/"stage05c/receiver.json"
+    scenes = json.loads(source.read_text())
+    if args.scene not in scenes:
+        parser.error(f"Choose a saved scene from {', '.join(scenes)}")
     record = scenes[args.scene]
     if args.prepare_only:
         (bench.GUI/"stage05b_replay.inc").write_text(include(record, gui=True))
         print(f"Prepared {args.scene}. Simulate receiver_stage05b_replay_tb.sch in Xschem.")
         return
-    result = replay(record, WORK/"replay"/args.scene, args.ngspice)
-    print(f'Audio replay  |  {args.scene}  |  selected {result["selected_hz"]} Hz')
+    root = WORK if args.stage == "05b" else WORK.parent/"stage05c"
+    result = replay(record, root/"replay"/args.scene, args.ngspice)
+    print(f'Audio replay  |  {args.stage.upper()}  |  {args.scene}  |  selected {result["selected_hz"]} Hz')
     for name in ("pad", "output"):
         level, other = result[name]["tone_v"], result[name]["other"]
         print(f'{name}  {level*1e3:.4f} mV peak  |  {other["hz"]} Hz is '

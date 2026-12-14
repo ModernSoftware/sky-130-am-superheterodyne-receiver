@@ -5,8 +5,8 @@ V {}
 S {}
 E {}
 T {External audio filter   /   fourth-order Sallen-Key low-pass} 0 -280 0 0 .48 .48 {}
-T {A    Low Q first       32.4k / 1.1n / 910p} 0 -200 0 0 .3 .3 {}
-T {B    High Q second       32.4k / 2.7n / 390p} 650 -200 0 0 .3 .3 {}
+T {A    Low Q first       RA1, RA2 / CFA / CGA} 0 -200 0 0 .3 .3 {}
+T {B    High Q second       RB1, RB2 / CFB / CGB} 650 -200 0 0 .3 .3 {}
 C {devices/ipin.sym} 0 0 0 0 {name=p1 lab=VIN}
 C {devices/opin.sym} 1300 0 0 0 {name=p2 lab=OUT}
 C {devices/iopin.sym} 0 200 0 0 {name=p3 lab=VGND}

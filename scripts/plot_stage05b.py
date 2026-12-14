@@ -48,7 +48,7 @@ def response(freq, pad, out, result, path):
     save(fig, path)
 
 
-def comparison(data, result, path):
+def comparison(data, result, path, *, title="Stage 05B"):
     """Compare simultaneous pad and load measurements with no phase alignment."""
     fig, (ax, bars) = plt.subplots(2, 1, figsize=(10.8, 6), layout="constrained")
     sig = result["signals"]
@@ -56,7 +56,7 @@ def comparison(data, result, path):
     name = result["case"].replace("_", " ")
     if name in ("adjacent", "blocker"):
         name += f' {(sig["FC_HIGH"]-dial)/1000:+g} kHz'
-    fig.suptitle(f'Stage 05B    /    {name}    •    tuned to {dial/1000:g} kHz    •    '
+    fig.suptitle(f'{title}    /    {name}    •    tuned to {dial/1000:g} kHz    •    '
                  f'LO {result["mean_lo_hz"]/1000:.3f} kHz',
                  weight="bold", color=NAVY, fontsize=14)
     start = result["window_start_ms"]

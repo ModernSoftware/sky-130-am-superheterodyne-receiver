@@ -5,7 +5,7 @@ V {}
 S {}
 E {}
 
-T {Stage 05B   |   Loaded audio filter} -310 -420 0 0 .5 .5 {}
+T {Stages 05B / 05C   |   IF network and loaded audio filter} -310 -420 0 0 .5 .5 {}
 T {XLP filters the audio pad on the board. Open IC1 for the unchanged Stage 04 receiver.
 io_a0  RF       io_a1  LO tank       io_a2  audio       io_a3 / 4 / 5  IF network} -310 -345 0 0 .28 .28 {}
 C {receiver_stage04_chip.sym} 800 0 0 0 {name=IC1 }
@@ -152,4 +152,4 @@ C {devices/code_shown.sym} 40 1150 0 0 {name=SETUP only_toplevel=false value=".i
 .include stage05b_models.inc
 .temp \{TEMP_C\}"}
 C {devices/code_shown.sym} 900 1150 0 0 {name=CONTROL only_toplevel=false value=".include stage05b_control.inc"}
-T {Prepare the receiver with python scripts/run_stage05b.py --case nominal --prepare-only} 40 1360 0 0 .28 .28 {}
+T {Prepare from the repository root with scripts/run_stage05b.py or scripts/run_stage05c.py --prepare-only} 40 1360 0 0 .28 .28 {}

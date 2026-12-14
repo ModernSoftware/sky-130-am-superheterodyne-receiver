@@ -40,12 +40,12 @@ def settings(args):
     return p, s, station
 
 
-def inputs(args, p, s, model, gui=False):
+def inputs(args, p, s, model, gui=False, *, extra_ms=0):
     files, stop, nodes = lo.inputs(args, p, s, model)
     files = {k.replace("stage04_", "stage05_"): v for k, v in files.items()}
     nodes[-1:-1] = ["ant", "xic1.rf_in"]
     vectors = " ".join(f"v({node})" for node in nodes) + " i(VSUPPLY)"
-    stop += args.delay_ms * .001
+    stop += (args.delay_ms + extra_ms) * .001
     output = "receiver_stage05_time.dat" if gui else "time.dat"
     step = lo.PROFILES[args.profile][0]
     # Simulate from power-on, recording just the last window and a small guard.
@@ -80,15 +80,23 @@ plot mix_db if_db xlimit 400k 510k
 plot audio_db xlimit 500 15k"""
 
 
-def arguments(argv=None, *, board_filter=False):
-    parser = argparse.ArgumentParser(description=(
-        "Stage 05B loaded audio filter. Default is a short AC sweep. "
-        "Use --analysis receiver for a full transient." if board_filter else __doc__))
+def arguments(argv=None, *, board_filter=False, selectivity=False):
+    description = __doc__
+    if board_filter:
+        description = ("Stage 05C IF selectivity. Default compares loaded IF and audio responses."
+                       if selectivity else "Stage 05B loaded audio filter. Default is a short AC sweep.")
+        description += " Use --analysis receiver for a full transient."
+    parser = argparse.ArgumentParser(description=description)
     action = lo.receiver_options(parser)
     action.add_argument("--read-gui", action="store_true", help="Measure the last matching Xschem run without simulating")
     if board_filter:
         action.add_argument("--analysis", choices=("ac", "receiver"))
-        parser.add_argument("--input", type=Path, help="Stage 05 result.json for AC projection")
+        if selectivity:
+            parser.add_argument("--if-only", action="store_true",
+                                help="Retune the IF and keep the Stage 05B audio filter")
+            parser.set_defaults(input=None)
+        else:
+            parser.add_argument("--input", type=Path, help="Stage 05 result.json for AC projection")
     else:
         action.add_argument("--analysis", choices=("ac", "mixer", "receiver"),
                             help="Default AC uses no PDK. Mixer freezes LO low/high. Receiver runs a long transient.")
@@ -111,7 +119,9 @@ def arguments(argv=None, *, board_filter=False):
                 or args.trim_pf or args.coil_q != CONFIG["coil_q"] or args.q != 50
                 or args.ramp_us != 10 or args.reuse or args.profile != "standard"):
             parser.error("RF scene and transient options require --analysis receiver")
-        if args.corner != "tt" and not (args.raw_models or args.pdk_library):
+        if selectivity and args.if_only:
+            parser.error("AC already compares both variants. Use --if-only for the receiver.")
+        if not selectivity and args.corner != "tt" and not (args.raw_models or args.pdk_library):
             parser.error("Select MOS models to change the driver corner")
     if not (np.isfinite(args.emf_uv) and args.emf_uv > 0 and np.isfinite(args.trim_pf)
             and np.isfinite(args.coil_q) and args.coil_q > 0 and args.temp > -273.15):
