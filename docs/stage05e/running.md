@@ -38,7 +38,7 @@ python scripts/run_stage05e.py --case cold --prepare-only --pdk-library "$pdk"
 python scripts/run_stage05e.py --case cold --read-gui --pdk-library "$pdk"
 ```
 
-Netlist and simulate from **receiver_stage05e_step_tb.sch**. Follow XAGC to see TOP, BOT, FLOOR and FB. Return to the top sheet before netlisting again. After simulation, close Xschem without renetlisting. The read command checks the saved netlist, includes, timestamps and trace columns. It does not run ngspice. The short bench shows control voltage and the IF envelope. The complete 05D radio is still the test for demodulated audio.
+Netlist and simulate from **receiver_stage05e_step_tb.sch**. Follow XAGC to see TOP, BOT, FLOOR and FB. Return to the top sheet before netlisting again. After simulation, close Xschem without renetlisting. The read command checks the saved netlist, includes, timestamps and trace columns. It does not run ngspice. In the cold case, `v(amp)` is the constant 5.4 mV carrier setting. The bench applies modulation separately. The loop changes the gain inside the IF chain. Watch `v(xagc.ctrl)` and the envelope of `v(isolated)` for the response. For demodulated audio, use the [complete Stage 05E receiver](receiver/running.md).
 
 If a GUI file contains only `agc_s5d.sch` or `agc_s5e.sch`, readback rejects it because the active sheet was a child. A matching batch result is independent and remains usable. If you need new GUI measurements, prepare the case again and netlist and simulate from the top. Rewriting only the netlist cannot authenticate a previous waveform.
 

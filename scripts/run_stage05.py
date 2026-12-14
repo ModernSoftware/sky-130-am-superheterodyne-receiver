@@ -80,7 +80,7 @@ plot mix_db if_db xlimit 400k 510k
 plot audio_db xlimit 500 15k"""
 
 
-def arguments(argv=None, *, board_filter=False, selectivity=False, agc=False):
+def arguments(argv=None, *, board_filter=False, selectivity=False, agc=False, receiver_only=False):
     description = __doc__
     if board_filter:
         description = ("Stage 05C IF selectivity. Default compares loaded IF and audio responses."
@@ -89,10 +89,17 @@ def arguments(argv=None, *, board_filter=False, selectivity=False, agc=False):
     if agc:
         description = ("Stage 05D IF gain control. Default tests one AM carrier. "
                        "Use --analysis step for attack and release, or receiver for the full radio.")
+    if receiver_only:
+        description = "Stage 05E full radio. Use review_stage05e_receiver.py for the saved results."
     parser = argparse.ArgumentParser(description=description)
     action = lo.receiver_options(parser)
     action.add_argument("--read-gui", action="store_true", help="Measure the last matching Xschem run without simulating")
-    if agc:
+    if receiver_only:
+        parser.add_argument("--analysis", choices=("receiver",), default="receiver")
+        parser.add_argument("--trial-filter", action="store_true",
+                            help="Try the alternative first pair of external audio capacitors")
+        parser.set_defaults(if_only=False)
+    elif agc:
         parser.add_argument("--analysis", choices=("am", "step", "receiver"))
         parser.add_argument("--if-mv", type=float, help="AM fixture carrier in mV peak (default 5.4)")
         parser.add_argument("--fixed-gain", action="store_true",
@@ -120,7 +127,8 @@ def arguments(argv=None, *, board_filter=False, selectivity=False, agc=False):
     parser.add_argument("--interferer-db", type=float, help="Relative EMF, default +20 for blocker and 0 otherwise")
     parser.add_argument("--spacing-khz", type=int, choices=(-10, -9, 9, 10), help="Signed adjacent offset")
     parser.add_argument("--delay-ms", type=int, default=0,
-                        help="Extra settling time for AM or batch receiver" if agc
+                        help="Extra settling time in ms, keeping the whole transient" if receiver_only
+                        else "Extra settling time for AM or batch receiver" if agc
                         else "Additional simulated startup time for powerup")
     args = lo.arguments(argv, parser)
     args.analysis = args.analysis or ("receiver" if args.prepare_only or args.read_gui
@@ -160,7 +168,10 @@ def arguments(argv=None, *, board_filter=False, selectivity=False, agc=False):
     if args.spacing_khz is not None and args.case != "adjacent":
         parser.error("--spacing-khz applies to adjacent only")
     args.spacing_khz = args.spacing_khz or 10
-    if agc and args.delay_ms:
+    if receiver_only:
+        if args.delay_ms < 0:
+            parser.error("--delay-ms must be nonnegative")
+    elif agc and args.delay_ms:
         if args.delay_ms < 0 or args.analysis == "step" or (
                 args.analysis == "receiver" and (args.prepare_only or args.read_gui)):
             parser.error("Use a positive --delay-ms with AM or the batch receiver")
