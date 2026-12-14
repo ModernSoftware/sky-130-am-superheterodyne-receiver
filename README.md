@@ -2,6 +2,10 @@
 
 An open-source TinyTapeout receiver project with a MOS receiver on chip and tuned passive components off chip. We are building and verifying it in stages.
 
+**Stage 05E checks AGC bias, distortion and noise on a short IF bench.** [Review the measured margins](docs/stage05e/README.md) or [try the cold test in Xschem](docs/stage05e/running.md). The extended 05D full receiver run passes the strong-station audio screen at 3.82% H2–H5 over 5.5–7.5 ms.
+
+![Receiver settling and AGC bench comparisons](docs/stage05e/comparison.svg)
+
 **Stage 05D adds automatic gain control inside the six-pin chip.** [Watch the 455 kHz IF respond to a 20 dB step](docs/stage05d/README.md) or [try the short Xschem bench](docs/stage05d/running.md). The 05C board network stays in place. The [new radio](xschem/receiver_stage05d_tb.sch) has a transistor-level feedback loop before the product detector.
 
 ![AGC attack and recovery in the short IF bench](docs/stage05d/step.svg)

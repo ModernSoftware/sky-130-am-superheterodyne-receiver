@@ -17,7 +17,7 @@ BLOCK_MS = .2  # exactly 91 carrier cycles
 GATES = {"supply": "VDD", "bias": "BP", "replica": "pb"}
 
 
-def fixture(args, gui=False):
+def fixture(args, gui=False, *, stage=STAGE, base=BASE):
     """An ideal source replaces the output of the loaded IF network."""
     p, _, _ = rf.settings(args)
     model = bench.resolve_models(args.raw_models, args.pdk_library)
@@ -30,14 +30,14 @@ def fixture(args, gui=False):
     else:
         drive = f"DC {args.if_mv}m"
     files = bench.includes(p, {}, model, "quick", args.corner)
-    files = {k.replace("stage03_", STAGE+"_"): v for k, v in files.items()
+    files = {k.replace("stage03_", stage+"_"): v for k, v in files.items()
              if "signals" not in k}
     files[".spiceinit"] += "set num_threads=1\n"
     fine = args.profile == "fine"
     opts = "reltol=3e-5 vntol=3e-8" if fine else "reltol=1e-4 vntol=1e-7"
-    files[STAGE+"_params.inc"] += (
+    files[stage+"_params.inc"] += (
         f".options {opts} abstol=1e-14 chgtol=1e-16\nVAMP amp 0 {drive}\n")
-    text = BASE.read_text()
+    text = base.read_text()
     nodes = ["amp", "if_out", "isolated"]
     if args.fixed_gain:
         if text.count("\nXAGC ") != 1:
@@ -52,13 +52,13 @@ def fixture(args, gui=False):
             text = text.replace(original, f"XFLOOR VDD {GATES[args.floor_gate]} ctrl VGND")
     files["circuit.spice"] = text
     vectors = " ".join(f"v({node})" for node in nodes) + " i(VSUPPLY)"
-    path = f"receiver_{STAGE}_time.dat" if gui else "time.dat"
+    path = f"receiver_{stage}_time.dat" if gui else "time.dat"
     body = (f"save {vectors}\ntran 40n {ms}m 0 {35 if fine else 75}n\n"
             f"wrdata {path} {vectors}")
     if gui:
         body += ("\nplot v(amp)\nplot v(xagc.ctrl)\nplot v(isolated)"
                  f"\nplot v(isolated) xlimit {ms-2}m {ms}m")
-    files[STAGE+"_control.inc"] = bench.control(body)
+    files[stage+"_control.inc"] = bench.control(body)
     return model, files, ms/1000, nodes
 
 

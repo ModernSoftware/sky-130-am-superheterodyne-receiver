@@ -1,6 +1,6 @@
 # Receiver stages and retained history
 
-Keep each stage branch after merging. Stage 01 and Stage 02 were merged through PR #1 and PR #2. PR #3 merged Stage 03d. Its controlled-LO bench remains on `stage/03-gain-bias`. PR #4 merged the physical oscillator experiment on `stage/04-local-oscillator`. PR #6 merged Stage 05B into Stage 05 on `stage/05-rf-integration`. PR #5 merged both into `main`. PR #7 merged Stage 05C from `stage/05c-if-selectivity`. Stage 05D uses `stage/05d-agc`.
+Keep each stage branch after merging. Stage 01 and Stage 02 were merged through PR #1 and PR #2. PR #3 merged Stage 03d. Its controlled-LO bench remains on `stage/03-gain-bias`. PR #4 merged the physical oscillator experiment on `stage/04-local-oscillator`. PR #6 merged Stage 05B into Stage 05 on `stage/05-rf-integration`. PR #5 merged both into `main`. PR #7 merged Stage 05C from `stage/05c-if-selectivity`. Stage 05D uses `stage/05d-agc`. Stage 05E builds on it in `stage/05e-agc-margins`.
 
 | Stage | Goal and evidence required before moving on |
 |---|---|
@@ -12,6 +12,7 @@ Keep each stage branch after merging. Stage 01 and Stage 02 were merged through 
 | 05B — audio filtering | [External Sallen-Key filter](stage05b/README.md) with the loaded audio pad, equal-strength neighbors at ±9 and ±10 kHz and a +20 dB blocker. Check the remaining 5.5 kHz beat before moving to IF selectivity and automatic gain control. |
 | 05C — selectivity | [Three-can IF retune and audio compensation](stage05c/README.md). Compare both signs at 9 and 10 kHz, settling, a +20 dB blocker and 4 kHz reception. Check alignment and component sensitivity before hardware selection. |
 | 05D — gain control | [IF automatic gain control](stage05d/README.md) with level steps, modulation checks, receiver overload and interference measurements. |
+| 05E — AGC margins | [Revised bias and feedback](stage05e/README.md), cold distortion, gain, leakage sensitivity and small-signal IF noise. The full radio remains on 05D. |
 | Next — verify margins | Check AGC startup, bias and leakage across process, supply, temperature and mismatch. Exercise strong adjacent signals on both sides and during fades. Confirm that the gain range and area justify the loop before committing to layout. |
 | 06 — layout and tapeout | Shuttle-specific wrapper, Magic placement/routing, DRC, Netgen LVS, extraction, post-layout simulations, terminal stress and final pin/area/power checks; then real GDS/LEF and submission metadata. |
 
