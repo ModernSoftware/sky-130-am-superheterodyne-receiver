@@ -168,9 +168,10 @@ class PublishedRadioTests(unittest.TestCase):
     def setUpClass(cls):
         cls.folder = review.DOCS / "measurements"
         cls.records = review.read(cls.folder)
+        cls.trial = review.read(review.DOCS / "trial", trial=True)
 
     def test_metrics_match_the_published_spectral_lines(self):
-        for name, result in self.records.items():
+        for name, result in [*self.records.items(), *self.trial.items()]:
             for win in (result, result["original_window"], result.get("reference_window")):
                 if win is None:
                     continue
@@ -190,6 +191,26 @@ class PublishedRadioTests(unittest.TestCase):
                         else:
                             ratio = 100*np.linalg.norm(bins[tone*np.arange(2, 6)])/bins[tone]
                             self.assertAlmostEqual(a["harmonic_ratio_percent"], ratio, places=5)
+
+    def test_loaded_comparisons_hold_the_chip_and_stimulus_fixed(self):
+        for name, test in self.trial.items():
+            base = self.records[name]
+            self.assertEqual(test["params"], base["params"] | sim.TRIAL_FILTER)
+            self.assertEqual(test["signals"], base["signals"])
+            self.assertEqual(test["simulation"]["models"], base["simulation"]["models"])
+            self.assertNotEqual(test["simulation"]["sha256"], base["simulation"]["sha256"])
+            self.assertEqual(test["window_start_ms"], base["window_start_ms"])
+        self.assertFalse(review.approved(self.trial["mid9"]))
+        self.assertTrue(review.approved(self.trial["plus9"]))
+
+    def test_endpoint_projections_are_separate_from_receiver_screens(self):
+        from copy import deepcopy
+        original = deepcopy(self.trial)
+        lo, hi = review.endpoints(self.trial, .001, .01)
+        self.assertTrue(np.all(lo < hi))
+        self.assertLess(hi[0], 5)
+        self.assertGreater(lo[1], 30)
+        self.assertEqual(self.trial, original)
 
     def test_full_duration_and_listening_review(self):
         for name in ("strong", "cold_strong"):

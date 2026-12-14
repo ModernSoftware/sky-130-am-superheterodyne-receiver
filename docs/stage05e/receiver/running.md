@@ -12,7 +12,7 @@ python scripts/run_stage05e_receiver.py --check-netlist
 python -m unittest discover -s tests
 ```
 
-The review reads the [saved measurements](measurements) without a PDK or a new transient. The second command needs Xschem. Look in `build/stage05e/receiver/review/`.
+The review compares the [16 baseline runs](measurements) and [six full-radio filter trials](trial) without a PDK or a new transient. The second command needs Xschem. Look in `build/stage05e/receiver/review/`.
 
 | File | What to look for |
 |---|---|
@@ -63,7 +63,7 @@ For another batch experiment, start with `python scripts/run_stage05e_receiver.p
 | `--case blocker` | Same 20 dB advantage at +20 kHz |
 | `--corner ff --vdd 1.89`, `--corner ss --vdd 1.71`, `--temp 85` | Three separate checks at nominal RF level |
 
-The full set is optional and can take hours and several GB. Run `python scripts/review_stage05e_receiver.py --sweep --pdk-library "$pdk"` to collect all cases under `build/stage05e/receiver/review/measurements/`. The sweep retains screen misses for comparison and stops on a simulator or measurement error. It leaves the published data unchanged. To use the pinned models after running `python scripts/fetch_models.py`, substitute `--raw-models _deps/sky130_fd_pr` for the library option.
+The set of 16 baseline runs is optional and can take hours and several GB. Run `python scripts/review_stage05e_receiver.py --sweep --pdk-library "$pdk"` to collect all cases under `build/stage05e/receiver/review/measurements/`. Add `--with-trial` to also simulate the six loaded board variants. The sweep retains screen misses for comparison and stops on a simulator or measurement error. It leaves the published data unchanged. To use the pinned models after running `python scripts/fetch_models.py`, substitute `--raw-models _deps/sky130_fd_pr` for the library option.
 
 ## Quick filter experiment
 
@@ -77,6 +77,16 @@ python scripts/replay_stage05b.py --stage 05e --scene cold_strong --trial-filter
 Expect roughly **5.27% → 4.64%** at the filter output, with the same 4.82% pad signal. Try `--scene three_low` to see the cost at 4 kHz. The same scenes work with `--prepare-only` on the existing `receiver_stage05b_replay_tb.sch` replay fixture. The replay uses the measured pad's DC and 40 complex audio bins as a fixed source. It does not run the receiver.
 
 To include the changed load, add `--trial-filter` to a complete radio run. Use the same option for both preparation and readback. The trial results go in the separate `build/stage05e/receiver/trial_filter/` tree. The default always retains the 05C board.
+
+For an optional independent check of the **loaded** cold result, run this command from the root in Bash. It takes the full 7.5 ms. This is the most useful single live check if the original board result is already available.
+
+```bash
+pdk="$PDK_ROOT/sky130A/libs.tech/ngspice/sky130.lib.spice"
+python scripts/run_stage05e_receiver.py --emf-uv 6 --temp -20 --delay-ms 4 \
+  --trial-filter --reuse --pdk-library "$pdk"
+```
+
+Expect the early screen to miss at about 6.29%, then a final filtered tone near **7.09 mV peak at 4.65% H2–H5**. The IF envelope near 5.04% and the filtered audio are separate measurements. To use Xschem instead, add `--trial-filter` to the `radio` array in the live experiment above. Pick one path to avoid running this twice.
 
 The [additional isolated control](cold_level.json) is reproducible with the existing Stage 05E fixture. It changes the carrier setting of the cold bench to the measured IF carrier amplitude.
 

@@ -2,7 +2,7 @@
 
 [Run or listen](running.md) · [Open the board](../../../xschem/receiver_stage05e_tb.sch) · [Inspect the IF chain](../../../xschem/receiver_if_s5e.sch) · [AGC transistors](../../../xschem/agc_s5e.sch) · [All measurements](measurements)
 
-**The revised AGC works in the full receiver.** With the 05C board components, 12 of 16 test cases meet the final targets. A strong station at room temperature falls below 5% audio distortion after settling. The same station at −20 °C finishes at 5.28%. The other three misses involve a stronger neighbor 9 kHz away. The receiver remains at schematic verification.
+**The revised AGC works in the full receiver.** With the 05C board components, 12 of 16 test cases meet the final targets. A strong station at room temperature falls below 5% audio distortion after settling. The same station at −20 °C finishes at 5.28%. The other three misses involve a stronger neighbor 9 kHz away. The [optional two-capacitor change](#a-two-capacitor-board-experiment) brings cold audio down to **4.65%** in a separate full-radio simulation. The receiver remains at schematic verification.
 
 ## From the antenna to the detector
 
@@ -88,5 +88,35 @@ The hierarchical inventory gives 70.5 pF on chip and a planning estimate of **71
 ## A two-capacitor board experiment
 
 The optional `--trial-filter` changes only the first audio section. CFA goes from 3.6 to 3.0 nF and CGA from 1.3 to 1.6 nF. With the **same recorded pad waveform**, the original filter replay gives 5.27% cold H2–H5 and the trial gives 4.64%. The 1 kHz level drops by 0.63 dB. The 4 kHz level drops by 1.08 dB, a further 0.46 dB relative to 1 kHz. At +9 kHz with the stronger neighbor, the 10 dB stress case still gives only 17.50 dB in replay. Repeating a 2 ms pad segment omits earlier transients and any loading change. Keep the full-radio measurements above as the baseline.
+
+### Full receiver with the trial capacitors
+
+Six new switched simulations include the changed load on the audio pad. Each uses the same input, oscillator settings, transistor models, passive models and measurement window as its corresponding baseline. The only parameter changes are CFA and CGA.
+
+| Trial measurement | Tone, original → trial (mV peak) | H2–H5 or margin, original → trial | Trial screen |
+|---|---:|---:|---|
+| [Nominal](trial/nominal.json) | 4.215 → 3.918 | 0.39% → 0.34% | Pass |
+| [6 µV, 27 °C](trial/strong.json) | 6.476 → 6.019 | 3.30% → 2.92% | Pass |
+| [6 µV, −20 °C](trial/cold_strong.json) | 7.626 → 7.088 | 5.28% → 4.65% | Pass |
+| [980 kHz, 4 kHz tone](trial/three_low.json) | 2.951 → 2.609 | 47.27 → 47.05 dB | Pass |
+| [+9 kHz, equal](trial/plus9.json) | 4.191 → 3.896 | 32.44 → 32.48 dB | Pass |
+| [+9 kHz, 10 dB stronger](trial/mid9.json) | 3.962 → 3.682 | 16.81 → 17.46 dB | Miss |
+
+**Use the trial pair for the first bench prototype.** The settled cold result is 0.35 percentage points inside the audio limit. Modest changes in the audio passband reduce the second harmonic relative to the 1 kHz tone. The measured 4 kHz tone loses 1.07 dB and the nominal 1 kHz tone loses 0.63 dB. The default simulation retains the 05C network for reproducibility.
+
+The change has limits. The cold IF envelope still measures 5.04% H2–H5 before detection. The early 1.5–3.5 ms filtered windows still miss at both temperatures (6.18% at 27 °C and 6.29% at −20 °C). The stronger neighbor at +9 kHz still leaks through. The full-radio trial covers only the six rows above.
+
+### Tolerances for the trial pair and the rest of the filter
+
+The offline review uses the measured trial pad spectra and the linear filter model to check all 256 high and low combinations of the four external resistors and four capacitors. It uses the filter output divided by its pad input to avoid applying the pad load twice. These are **fixed-input projections** with the modeled followers held constant. They do not measure production yield or feedback from a changed load.
+
+| Resistors / capacitors | Cold H2–H5 | Equal +9 kHz margin | Filter gain at 4 kHz relative to 1 kHz |
+|---|---:|---:|---:|
+| ±1% / ±5% | 4.31–5.02% | 29.20–35.14 dB | −1.46 to +3.10 dB |
+| ±0.1% / ±1% | 4.58–4.71% | 31.77–32.86 dB | +1.13 to +1.95 dB |
+
+Select the tighter values or measure and sort the parts. Include amplifier input capacitance and board parasitics in the 130 pF section when checking the assembled response.
+
+## Next experiment
 
 The next circuit question is how much additional attenuation the IF network can deliver near ±9 kHz while keeping the ±4 kHz sidebands useful. Check mismatch, alignment, noise, sustained fades, leakage and layout area before committing the core to silicon.
