@@ -1,0 +1,32 @@
+v {xschem version=3.4.4 file_version=1.2}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+template="name=X1"}
+V {}
+S {}
+E {}
+L 4 -100 -80 100 -80 {}
+L 4 100 -80 100 80 {}
+L 4 100 80 -100 80 {}
+L 4 -100 80 -100 -80 {}
+T {IF AGC} -41 -17 0 0 .38 .38 {}
+T {@name} -36 16 0 0 .22 .22 {}
+L 4 0 100 0 80 {}
+L 4 -120 0 -100 0 {}
+L 4 120 0 100 0 {}
+L 4 -70 -100 -70 -80 {}
+L 4 70 -100 70 -80 {}
+L 4 70 100 70 80 {}
+T {IP} -92 -10 0 0 .2 .2 {}
+T {OP} 65 -10 0 0 .2 .2 {}
+T {SENSE} -30 53 0 0 .2 .2 {}
+T {BP} -80 -73 0 0 .2 .2 {}
+T {VDD} 50 -73 0 0 .2 .2 {}
+T {VGND} 43 53 0 0 .2 .2 {}
+B 5 -2.5 97.5 2.5 102.5 {name=SENSE dir=in}
+B 5 -122.5 -2.5 -117.5 2.5 {name=IP dir=inout}
+B 5 117.5 -2.5 122.5 2.5 {name=OP dir=inout}
+B 5 -72.5 -102.5 -67.5 -97.5 {name=BP dir=in}
+B 5 67.5 -102.5 72.5 -97.5 {name=VDD dir=inout}
+B 5 67.5 97.5 72.5 102.5 {name=VGND dir=inout}

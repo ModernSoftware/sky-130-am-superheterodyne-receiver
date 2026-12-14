@@ -80,16 +80,27 @@ plot mix_db if_db xlimit 400k 510k
 plot audio_db xlimit 500 15k"""
 
 
-def arguments(argv=None, *, board_filter=False, selectivity=False):
+def arguments(argv=None, *, board_filter=False, selectivity=False, agc=False):
     description = __doc__
     if board_filter:
         description = ("Stage 05C IF selectivity. Default compares loaded IF and audio responses."
                        if selectivity else "Stage 05B loaded audio filter. Default is a short AC sweep.")
         description += " Use --analysis receiver for a full transient."
+    if agc:
+        description = ("Stage 05D IF gain control. Default tests one AM carrier. "
+                       "Use --analysis step for attack and release, or receiver for the full radio.")
     parser = argparse.ArgumentParser(description=description)
     action = lo.receiver_options(parser)
     action.add_argument("--read-gui", action="store_true", help="Measure the last matching Xschem run without simulating")
-    if board_filter:
+    if agc:
+        parser.add_argument("--analysis", choices=("am", "step", "receiver"))
+        parser.add_argument("--if-mv", type=float, help="AM fixture carrier in mV peak (default 5.4)")
+        parser.add_argument("--fixed-gain", action="store_true",
+                            help="AM fixture only, remove the AGC cell for comparison")
+        parser.add_argument("--floor-gate", choices=("supply", "bias", "replica"), default="supply",
+                            help="Short batch bench only, compare alternative gate biases on FLOOR")
+        parser.set_defaults(if_only=False)
+    elif board_filter:
         action.add_argument("--analysis", choices=("ac", "receiver"))
         if selectivity:
             parser.add_argument("--if-only", action="store_true",
@@ -108,17 +119,31 @@ def arguments(argv=None, *, board_filter=False, selectivity=False):
     parser.add_argument("--trim-pf", type=float, default=0., help="Additive RF capacitance error in pF")
     parser.add_argument("--interferer-db", type=float, help="Relative EMF, default +20 for blocker and 0 otherwise")
     parser.add_argument("--spacing-khz", type=int, choices=(-10, -9, 9, 10), help="Signed adjacent offset")
-    parser.add_argument("--delay-ms", type=int, default=0, help="Additional simulated startup time for powerup")
+    parser.add_argument("--delay-ms", type=int, default=0,
+                        help="Extra settling time for AM or batch receiver" if agc
+                        else "Additional simulated startup time for powerup")
     args = lo.arguments(argv, parser)
-    args.analysis = args.analysis or ("receiver" if args.prepare_only or args.read_gui else "ac")
+    args.analysis = args.analysis or ("receiver" if args.prepare_only or args.read_gui
+                                      else "am" if agc else "ac")
+    if agc:
+        if args.fixed_gain and (args.analysis != "am" or args.prepare_only or args.read_gui):
+            parser.error("--fixed-gain is for the command-line AM fixture only")
+        if args.floor_gate != "supply" and (args.analysis == "receiver" or args.fixed_gain
+                                             or args.read_gui or args.prepare_only):
+            parser.error("Alternate floor gates require the short batch bench with AGC")
+        if args.if_mv is not None and (args.analysis != "am" or not np.isfinite(args.if_mv) or args.if_mv <= 0):
+            parser.error("--if-mv requires a positive AM fixture level")
+        if args.if_mv is None:
+            args.if_mv = 5.4
     if board_filter and args.input and (args.analysis != "ac" or args.check_netlist or args.netlist):
         parser.error("--input is for the short Stage 05B AC experiment")
-    if board_filter and args.analysis == "ac" and not (args.netlist or args.check_netlist):
+    if (board_filter or agc) and args.analysis != "receiver" and not (args.netlist or args.check_netlist):
         if (args.case != "nominal" or args.rf_khz != 1000 or args.gain != "dx"
                 or args.cap_pf is not None or args.emf_uv != CONFIG["emf_uv_peak"]
                 or args.trim_pf or args.coil_q != CONFIG["coil_q"] or args.q != 50
-                or args.ramp_us != 10 or args.reuse or args.profile != "standard"):
-            parser.error("RF scene and transient options require --analysis receiver")
+                or args.ramp_us != 10 or (board_filter and (args.reuse or args.profile != "standard"))):
+            parser.error("RF scene and tuning options require --analysis receiver")
+    if board_filter and args.analysis == "ac" and not (args.netlist or args.check_netlist):
         if selectivity and args.if_only:
             parser.error("AC already compares both variants. Use --if-only for the receiver.")
         if not selectivity and args.corner != "tt" and not (args.raw_models or args.pdk_library):
@@ -135,8 +160,12 @@ def arguments(argv=None, *, board_filter=False, selectivity=False):
     if args.spacing_khz is not None and args.case != "adjacent":
         parser.error("--spacing-khz applies to adjacent only")
     args.spacing_khz = args.spacing_khz or 10
-    if args.delay_ms and (args.delay_ms < 0 or args.case != "powerup" or args.prepare_only or args.read_gui
-                          or args.analysis != "receiver"):
+    if agc and args.delay_ms:
+        if args.delay_ms < 0 or args.analysis == "step" or (
+                args.analysis == "receiver" and (args.prepare_only or args.read_gui)):
+            parser.error("Use a positive --delay-ms with AM or the batch receiver")
+    elif args.delay_ms and (args.delay_ms < 0 or args.case != "powerup" or args.prepare_only or args.read_gui
+                            or args.analysis != "receiver"):
         parser.error("Use a positive --delay-ms with --analysis receiver --case powerup")
     if args.analysis != "receiver" and args.case not in ("nominal", "three_low", "three_wanted", "three_high"):
         parser.error("Use --analysis receiver or --prepare-only to apply a transient RF scene")

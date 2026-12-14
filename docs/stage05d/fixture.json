@@ -1,0 +1,1771 @@
+{
+  "0.054": {
+    "input_peak_mv": 0.05379343575073393,
+    "output_peak_mv": 4.036904206010929,
+    "gain_db": 37.506383212940136,
+    "depth_percent": 49.998029139634724,
+    "envelope_h2_h5_percent": 0.0008553485584005649,
+    "envelope_screen": true,
+    "control_end_v": 1.200358853510953,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "simulation": {
+      "sha256": "14e321bfbd69c620c4dc0663918bb3215d0a0d328af02aad8644efed6c96e8ea",
+      "elapsed_s": 38.654161405000195,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD",
+    "duration_ms": 6
+  },
+  "0.054fixed": {
+    "input_peak_mv": 0.05379343839824684,
+    "output_peak_mv": 4.051274344816133,
+    "gain_db": 37.53724698319408,
+    "depth_percent": 49.99942477109106,
+    "envelope_h2_h5_percent": 0.0005173170793238969,
+    "envelope_screen": true,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": true,
+    "simulation": {
+      "sha256": "552601de6b6cfe60a0de87455ed8a08721a092dc2bae0790ae80e41b24e4f892",
+      "elapsed_s": 30.7215168670009,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": null,
+    "duration_ms": 6
+  },
+  "0.54": {
+    "input_peak_mv": 0.53793485996116,
+    "output_peak_mv": 40.16787441662803,
+    "gain_db": 37.46298323295437,
+    "depth_percent": 49.96167560434033,
+    "envelope_h2_h5_percent": 0.044050861731959476,
+    "envelope_screen": true,
+    "control_end_v": 1.224572330051397,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "simulation": {
+      "sha256": "bcd9d5d4bc6fb6592fa316707c503c7851f93e7d21e862c37399e699410824b9",
+      "elapsed_s": 42.98883743500119,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD",
+    "duration_ms": 6
+  },
+  "0.54fixed": {
+    "input_peak_mv": 0.537934364735993,
+    "output_peak_mv": 40.48882414894764,
+    "gain_db": 37.53211750683835,
+    "depth_percent": 49.9614316847134,
+    "envelope_h2_h5_percent": 0.03177405085223373,
+    "envelope_screen": true,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": true,
+    "simulation": {
+      "sha256": "2b665a4a90a46a9b684121847cad81c3a08b9d82a07e534f9a3447e931df1538",
+      "elapsed_s": 33.92795537799975,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": null,
+    "duration_ms": 6
+  },
+  "1.7": {
+    "input_peak_mv": 1.6934971309824585,
+    "output_peak_mv": 55.63732214974974,
+    "gain_db": 30.331635076011988,
+    "depth_percent": 51.15012602120969,
+    "envelope_h2_h5_percent": 2.1299046747815766,
+    "envelope_screen": true,
+    "control_end_v": 1.363312855532085,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "simulation": {
+      "sha256": "b413a9cb8beede416f3daf5363756fe4d3ecebfc9f0781ada18b4d52cf9260fc",
+      "elapsed_s": 55.64526290499998,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD",
+    "duration_ms": 6
+  },
+  "1.7fixed": {
+    "input_peak_mv": 1.693497721280056,
+    "output_peak_mv": 126.79036823198686,
+    "gain_db": 37.48603293078929,
+    "depth_percent": 49.60516583995119,
+    "envelope_h2_h5_percent": 0.34154512366529255,
+    "envelope_screen": true,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": true,
+    "simulation": {
+      "sha256": "712fcb0325569a451a78d391f7e7a1e084063bbe6c89aba15ea813cb0db22ffb",
+      "elapsed_s": 21.384730186000525,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": null,
+    "duration_ms": 6
+  },
+  "5.4": {
+    "input_peak_mv": 5.379343895484036,
+    "output_peak_mv": 56.051840038864526,
+    "gain_db": 20.35721129622069,
+    "depth_percent": 50.557547528804236,
+    "envelope_h2_h5_percent": 2.1241153468799077,
+    "envelope_screen": true,
+    "control_end_v": 1.435153031795952,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "simulation": {
+      "sha256": "88f7bf277f95db71aea6811ddd39453efb80bc77ec69a1e0a873fc44e5f3a7a6",
+      "elapsed_s": 24.74716809900019,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD",
+    "duration_ms": 6
+  },
+  "5.4fixed": {
+    "input_peak_mv": 5.3804355915430335,
+    "output_peak_mv": 367.76135087021953,
+    "gain_db": 36.69497298247035,
+    "depth_percent": 41.98166990880641,
+    "envelope_h2_h5_percent": 10.150659610670209,
+    "envelope_screen": false,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": true,
+    "simulation": {
+      "sha256": "265406cb6cea6469ac31cacf7d7b1a2f9da24bfaa558e2a90698be263da5ab62",
+      "elapsed_s": 48.87078642800043,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": null,
+    "duration_ms": 6
+  },
+  "17": {
+    "input_peak_mv": 16.934971338050353,
+    "output_peak_mv": 59.99260145869375,
+    "gain_db": 10.9862645740698,
+    "depth_percent": 49.5144726907361,
+    "envelope_h2_h5_percent": 1.14515579349312,
+    "envelope_screen": true,
+    "control_end_v": 1.529991575857357,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "simulation": {
+      "sha256": "b1c3c648b2f905cd0b3ba4f9ebd9a74a5b073ffde7cf33b7b6c9069bc292bd15",
+      "elapsed_s": 50.04820690399902,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD",
+    "duration_ms": 6
+  },
+  "17fixed": {
+    "input_peak_mv": 16.9482411125496,
+    "output_peak_mv": 571.9202653978411,
+    "gain_db": 30.564217035376927,
+    "depth_percent": 5.572519540887634,
+    "envelope_h2_h5_percent": 54.976712743266766,
+    "envelope_screen": false,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": true,
+    "simulation": {
+      "sha256": "e6a9b6e265d7fbe8169f7cc73f578c0a232fe0f33d40e90908215c9386309487",
+      "elapsed_s": 102.38039048000064,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": null,
+    "duration_ms": 6
+  },
+  "ss": {
+    "input_peak_mv": 5.379343550169443,
+    "output_peak_mv": 53.35149962716731,
+    "gain_db": 19.928347000307554,
+    "depth_percent": 50.459776605739506,
+    "envelope_h2_h5_percent": 1.4259323832100133,
+    "envelope_screen": true,
+    "control_end_v": 1.499903254241358,
+    "analysis": "am",
+    "corner": "ss",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "simulation": {
+      "sha256": "c4a5aa5904de61d5c62df5fd280584120a3265dab1dec8177e97bdf1c0b5d18c",
+      "elapsed_s": 50.9369505880004,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD",
+    "duration_ms": 6
+  },
+  "ff": {
+    "input_peak_mv": 5.3793445960197515,
+    "output_peak_mv": 61.28581194993046,
+    "gain_db": 21.132611571326123,
+    "depth_percent": 50.77641557761695,
+    "envelope_h2_h5_percent": 3.9215186543374134,
+    "envelope_screen": true,
+    "control_end_v": 1.369453868596036,
+    "analysis": "am",
+    "corner": "ff",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "simulation": {
+      "sha256": "ed3bc8b4f9e2814b1a3284dd529fb768617c2a164dd0af9ff959fac655e38771",
+      "elapsed_s": 52.39975728900026,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD",
+    "duration_ms": 6
+  },
+  "sf": {
+    "input_peak_mv": 5.379353998388329,
+    "output_peak_mv": 49.574799733398855,
+    "gain_db": 19.29061687379808,
+    "depth_percent": 49.9517939394676,
+    "envelope_h2_h5_percent": 3.308992868811183,
+    "envelope_screen": true,
+    "control_end_v": 1.359586681662384,
+    "analysis": "am",
+    "corner": "sf",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "simulation": {
+      "sha256": "65b810e1fa21a64bdcbd6b4a7c540e51f3c58dbdb6747c7b004c5e46c3bd94e1",
+      "elapsed_s": 47.68872363100127,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD",
+    "duration_ms": 6
+  },
+  "fs": {
+    "input_peak_mv": 5.3793438416807655,
+    "output_peak_mv": 65.90036009046484,
+    "gain_db": 21.76316965735205,
+    "depth_percent": 51.56181484826833,
+    "envelope_h2_h5_percent": 2.1613979101320258,
+    "envelope_screen": true,
+    "control_end_v": 1.50912742174366,
+    "analysis": "am",
+    "corner": "fs",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "simulation": {
+      "sha256": "26b9cedc02c78f109ed1457abc9bd97d2f578c953ad7080f8717a06f3b9d6d65",
+      "elapsed_s": 52.70470769500025,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD",
+    "duration_ms": 6
+  },
+  "ssstep": {
+    "input_mv": [
+      0.5379721118347071,
+      5.379344209281766,
+      0.5379344284020544
+    ],
+    "output_mv": [
+      37.97391331747694,
+      54.437877498865895,
+      36.76970387627178
+    ],
+    "control_v": [
+      1.1937738739507462,
+      1.4963050817356276,
+      1.317327140468097
+    ],
+    "gain_reduction_db": 16.87107485045972,
+    "attack_ms": 3.6,
+    "recovery_ms": 15.4,
+    "step_screen": true,
+    "analysis": "step",
+    "corner": "ss",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "simulation": {
+      "sha256": "9366379d7cb81c9278deedad29e40eb8fd8e7ad400ecdee83a294401b2a2674d",
+      "elapsed_s": 238.09280773799946,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD",
+    "duration_ms": 32
+  },
+  "ffstep": {
+    "input_mv": [
+      0.537934387824144,
+      5.379344220873914,
+      0.5379344262037303
+    ],
+    "output_mv": [
+      39.42090967205059,
+      64.8973254842434,
+      38.572685806774736
+    ],
+    "control_v": [
+      1.2245303317738307,
+      1.364546563404176,
+      1.230481289324217
+    ],
+    "gain_reduction_db": 15.669997404047038,
+    "attack_ms": 1.8,
+    "recovery_ms": 6.4,
+    "step_screen": true,
+    "analysis": "step",
+    "corner": "ff",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "simulation": {
+      "sha256": "9fd82a30c819165dd262fadc7bb8652fa9e696d13583982ab1ab21c06638c97a",
+      "elapsed_s": 238.80583153299995,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD",
+    "duration_ms": 32
+  },
+  "low": {
+    "input_peak_mv": 5.379343630495374,
+    "output_peak_mv": 58.96809613246195,
+    "gain_db": 20.797756369176685,
+    "depth_percent": 51.23861595762315,
+    "envelope_h2_h5_percent": 2.597740633877642,
+    "envelope_screen": true,
+    "control_end_v": 1.40963731914485,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.62,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "simulation": {
+      "sha256": "df5fcc4cb16b6174967e51800c72b7f9d6575f0911fd45af66c589f53a41c9e2",
+      "elapsed_s": 50.35435659599898,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD",
+    "duration_ms": 6
+  },
+  "high": {
+    "input_peak_mv": 5.379345766741941,
+    "output_peak_mv": 52.76781476133465,
+    "gain_db": 19.832792983836995,
+    "depth_percent": 50.139494800915806,
+    "envelope_h2_h5_percent": 1.7312629579466716,
+    "envelope_screen": true,
+    "control_end_v": 1.459054259294319,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.98,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "simulation": {
+      "sha256": "fcfc85a1a58ca04948feac97ece0e4563c5a3e5646ba8406692f164b425ba5cc",
+      "elapsed_s": 44.696174200000314,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD",
+    "duration_ms": 6
+  },
+  "cold": {
+    "input_peak_mv": 5.379343786515846,
+    "output_peak_mv": 60.44737172827524,
+    "gain_db": 21.012962440068755,
+    "depth_percent": 51.00138411945677,
+    "envelope_h2_h5_percent": 5.324036562619926,
+    "envelope_screen": false,
+    "control_end_v": 1.481207352006848,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": -20.0,
+    "profile": "standard",
+    "fixed_gain": false,
+    "simulation": {
+      "sha256": "72e54ec5677dd75535d422c8c9277b20f139a773beba94d7d0198b07a2696d4c",
+      "elapsed_s": 46.54901709099977,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD",
+    "duration_ms": 6
+  },
+  "hot": {
+    "input_peak_mv": 5.379343816969685,
+    "output_peak_mv": 54.5721545533472,
+    "gain_db": 20.124835952573047,
+    "depth_percent": 50.23320550234892,
+    "envelope_h2_h5_percent": 1.5889178558515973,
+    "envelope_screen": true,
+    "control_end_v": 1.382023323551884,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": 85.0,
+    "profile": "standard",
+    "fixed_gain": false,
+    "simulation": {
+      "sha256": "82d4f1c3edccb59d1fcbef2cf2b64b72b4ebd00ce2580b8ef085c95ceadcb642",
+      "elapsed_s": 49.44249648799996,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD",
+    "duration_ms": 6
+  },
+  "fine": {
+    "input_peak_mv": 5.395496099563518,
+    "output_peak_mv": 56.230223719711695,
+    "gain_db": 20.358768569864026,
+    "depth_percent": 50.56654964982342,
+    "envelope_h2_h5_percent": 2.1316165282026382,
+    "envelope_screen": true,
+    "control_end_v": 1.434947425691028,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "fine",
+    "fixed_gain": false,
+    "simulation": {
+      "sha256": "61a841ec7a23a3f8e1819d770d67c3d2b41bdd9b124db1ce65fa5862c97d6c25",
+      "elapsed_s": 90.53415794399916,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD",
+    "duration_ms": 6
+  },
+  "step": {
+    "input_mv": [
+      0.5379346728540193,
+      5.379343727442536,
+      0.5379344262037256
+    ],
+    "output_mv": [
+      40.301816713462934,
+      58.444010452852694,
+      39.94705501058332
+    ],
+    "control_v": [
+      1.2098316563605678,
+      1.4308897140565886,
+      1.2364036181293883
+    ],
+    "gain_reduction_db": 16.77168743069887,
+    "attack_ms": 2.6,
+    "recovery_ms": 10.2,
+    "step_screen": true,
+    "analysis": "step",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "simulation": {
+      "sha256": "f0978c23645eb8451c56613826ce0c48fe7110264c0d9bd1a2cb723fa73a89f5",
+      "elapsed_s": 135.69365547800044,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD",
+    "duration_ms": 32
+  },
+  "cold_late": {
+    "input_peak_mv": 5.379343786549447,
+    "output_peak_mv": 60.373935407057324,
+    "gain_db": 21.002403708691414,
+    "depth_percent": 50.99697339638847,
+    "envelope_h2_h5_percent": 5.383052394189175,
+    "envelope_screen": false,
+    "control_end_v": 1.481224423279673,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": -20.0,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 12,
+    "simulation": {
+      "sha256": "e22cbc4f27dbd90ec7dd1484ca7bb9853a7efad7b6e711f52f0cdc1bc09abb0c",
+      "elapsed_s": 96.28775473500173,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD"
+  },
+  "cold_fine": {
+    "input_peak_mv": 5.395496114042322,
+    "output_peak_mv": 60.64224414015063,
+    "gain_db": 21.014877608646362,
+    "depth_percent": 51.01395817403397,
+    "envelope_h2_h5_percent": 5.334819503008346,
+    "envelope_screen": false,
+    "control_end_v": 1.481031445820034,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": -20.0,
+    "profile": "fine",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "0c90644a3be84b0e13d9078080a491372d02de3aae2b08edbee0aa2b15d4a543",
+      "elapsed_s": 87.65840953600127,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD"
+  },
+  "ff_nominal": {
+    "input_peak_mv": 0.537934357507339,
+    "output_peak_mv": 38.374222176312635,
+    "gain_db": 37.06620604812872,
+    "depth_percent": 49.89720107826648,
+    "envelope_h2_h5_percent": 0.28934574747740976,
+    "envelope_screen": true,
+    "control_end_v": 1.232240108767272,
+    "analysis": "am",
+    "corner": "ff",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "8c35de5391e548284a7791541c4954c4143fe06de7151ce4d56609d92604e91b",
+      "elapsed_s": 50.93876715599981,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD"
+  },
+  "ss_nominal": {
+    "input_peak_mv": 0.5379728997619069,
+    "output_peak_mv": 37.9670419302131,
+    "gain_db": 36.97292726330274,
+    "depth_percent": 49.9851965344993,
+    "envelope_h2_h5_percent": 0.018837784397138617,
+    "envelope_screen": true,
+    "control_end_v": 1.209689925464791,
+    "analysis": "am",
+    "corner": "ss",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "880e02477afa1a2f408b4995abce282c5dd4d2b8f986e33629fc1cb5f179b750",
+      "elapsed_s": 56.41761355400013,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD"
+  },
+  "sf_nominal": {
+    "input_peak_mv": 0.537934357507339,
+    "output_peak_mv": 30.34780381328383,
+    "gain_db": 35.02795969182209,
+    "depth_percent": 49.866966284802125,
+    "envelope_h2_h5_percent": 0.8023983103524562,
+    "envelope_screen": true,
+    "control_end_v": 1.241469360263875,
+    "analysis": "am",
+    "corner": "sf",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "672b1e9ee6824f22ca53fde66e14a192c5a5391f64d85bb206ff3e3128b62387",
+      "elapsed_s": 54.75542994999887,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD"
+  },
+  "fs_nominal": {
+    "input_peak_mv": 0.5379506594599482,
+    "output_peak_mv": 37.83118320524238,
+    "gain_db": 36.94214960451782,
+    "depth_percent": 49.98656143962217,
+    "envelope_h2_h5_percent": 0.018409394207923972,
+    "envelope_screen": true,
+    "control_end_v": 1.192086459537698,
+    "analysis": "am",
+    "corner": "fs",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "2de48c4f95ae9e4de2e79ddd98e4b4e504e15c3e8b4490dd7db7a1f63532229e",
+      "elapsed_s": 45.09646583200083,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD"
+  },
+  "low_nominal": {
+    "input_peak_mv": 0.537965078008276,
+    "output_peak_mv": 35.03101062873596,
+    "gain_db": 36.273971646652285,
+    "depth_percent": 49.98210003429087,
+    "envelope_h2_h5_percent": 0.02320064051745095,
+    "envelope_screen": true,
+    "control_end_v": 1.065836254005404,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.62,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "df5c4d3d0ac9e9e3e540e8ace1e0e9e13edaef71a118757cf5fd04c33f410f1b",
+      "elapsed_s": 51.69847687500078,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD"
+  },
+  "high_nominal": {
+    "input_peak_mv": 0.537934357507339,
+    "output_peak_mv": 23.896021479154808,
+    "gain_db": 32.95192633400438,
+    "depth_percent": 49.930594368824174,
+    "envelope_h2_h5_percent": 0.331727088677425,
+    "envelope_screen": true,
+    "control_end_v": 1.360333097940935,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.98,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "9971baa2b3cd00b39267a4b159af71143104272309a31f07b233a8ec9891911c",
+      "elapsed_s": 48.705617171000995,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD"
+  },
+  "hot_nominal": {
+    "input_peak_mv": 0.537934357507339,
+    "output_peak_mv": 21.26284320746404,
+    "gain_db": 31.937841068775718,
+    "depth_percent": 49.87566654852697,
+    "envelope_h2_h5_percent": 0.24427669779296105,
+    "envelope_screen": true,
+    "control_end_v": 1.274628650265513,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": 85.0,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "4691c634b8f7996bd2b762456e3ecc612082af2c0dcccb8e706b5d28c800817e",
+      "elapsed_s": 45.21051432199965,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD"
+  },
+  "cold_nominal": {
+    "input_peak_mv": 0.5379604136516104,
+    "output_peak_mv": 46.268343202300606,
+    "gain_db": 38.69067259023818,
+    "depth_percent": 49.98162977082602,
+    "envelope_h2_h5_percent": 0.02357972627567591,
+    "envelope_screen": true,
+    "control_end_v": 1.175793174109151,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": -20.0,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "d7d16deb95e9e04ac74b79bd28f4a27e2817773274e5adaeabe743efcc52b43c",
+      "elapsed_s": 48.494937303999905,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD"
+  },
+  "fast_high_nominal": {
+    "input_peak_mv": 0.537934357507339,
+    "output_peak_mv": 7.902972746703721,
+    "gain_db": 23.341224020350445,
+    "depth_percent": 49.85946173502833,
+    "envelope_h2_h5_percent": 0.09098453721036626,
+    "envelope_screen": true,
+    "control_end_v": 1.369816311813466,
+    "analysis": "am",
+    "corner": "ff",
+    "vdd": 1.98,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "5587ca6ad69a191b53215cc55c21e5d37fc87e6fa953b1714aba27df40f5c38e",
+      "elapsed_s": 44.597479571000804,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD"
+  },
+  "slow_low_nominal": {
+    "input_peak_mv": 0.537934357507339,
+    "output_peak_mv": 32.73166237376123,
+    "gain_db": 35.68477559050856,
+    "depth_percent": 49.97637128052263,
+    "envelope_h2_h5_percent": 0.025523117932964356,
+    "envelope_screen": true,
+    "control_end_v": 1.051755445392722,
+    "analysis": "am",
+    "corner": "ss",
+    "vdd": 1.62,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "d10a44929671797cff95e37a6450ba65f7b1747858e386b2bbe33850c860ec61",
+      "elapsed_s": 49.465481921999526,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "VDD"
+  },
+  "fast_high_fixed": {
+    "input_peak_mv": 0.5379343544978366,
+    "output_peak_mv": 47.950547209971084,
+    "gain_db": 39.001285737051354,
+    "depth_percent": 49.96451255633724,
+    "envelope_h2_h5_percent": 0.029109337533309937,
+    "envelope_screen": true,
+    "analysis": "am",
+    "corner": "ff",
+    "vdd": 1.98,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": true,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "f6ff3765c8324c1cba3dd3543e66513f1a5b615df8435644f16e17144dcc8532",
+      "elapsed_s": 34.45783430799929,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": null
+  },
+  "bias_fast_high_nominal": {
+    "input_peak_mv": 0.537934382862993,
+    "output_peak_mv": 47.9229350641434,
+    "gain_db": 38.99628210085212,
+    "depth_percent": 49.96536724050756,
+    "envelope_h2_h5_percent": 0.028699689965042775,
+    "envelope_screen": true,
+    "control_end_v": 0.4477027274965714,
+    "analysis": "am",
+    "corner": "ff",
+    "vdd": 1.98,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "eb0921d1a40fb0fb268598f241d864ffbef57fa1c42b732de1e58650a302326a",
+      "elapsed_s": 40.882360238998444,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "BP"
+  },
+  "bias_am": {
+    "input_peak_mv": 5.379343545483975,
+    "output_peak_mv": 56.41162052076567,
+    "gain_db": 20.412785897668257,
+    "depth_percent": 50.58250779223712,
+    "envelope_h2_h5_percent": 2.040155778430429,
+    "envelope_screen": true,
+    "control_end_v": 1.434924858588787,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "f96342c45117558bdb1374e4bf5a3c24e40772ee3a31cff2c511199c42380579",
+      "elapsed_s": 50.45187355300004,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "BP"
+  },
+  "bias_nominal": {
+    "input_peak_mv": 0.5379343686044036,
+    "output_peak_mv": 40.461368555001634,
+    "gain_db": 37.526225518485845,
+    "depth_percent": 49.961597525468086,
+    "envelope_h2_h5_percent": 0.03165892724352454,
+    "envelope_screen": true,
+    "control_end_v": 0.256896014426218,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "dc8ca6787e4bfd3ae142b353a75708de306a44d8b0a521cec7de7603c472bc87",
+      "elapsed_s": 41.67713115599872,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "BP"
+  },
+  "bias_step": {
+    "input_mv": [
+      0.537934387824144,
+      5.3793434730529945,
+      0.5379343019823146
+    ],
+    "output_mv": [
+      40.467857586116345,
+      58.56437518927787,
+      40.30716258791177
+    ],
+    "control_v": [
+      0.21681525378480226,
+      1.430751317719482,
+      1.2091148713790791
+    ],
+    "gain_reduction_db": 16.78953331994717,
+    "attack_ms": 3.2,
+    "recovery_ms": 10.2,
+    "step_screen": true,
+    "analysis": "step",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 32,
+    "simulation": {
+      "sha256": "d577861ca02aa6fdecf88bb59c91171af610e56b1d489865d01c09617667e260",
+      "elapsed_s": 240.40838112800157,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "BP"
+  },
+  "bias_cold": {
+    "input_peak_mv": 5.379343565225826,
+    "output_peak_mv": 60.463249958456565,
+    "gain_db": 21.015244094984457,
+    "depth_percent": 51.003193057245475,
+    "envelope_h2_h5_percent": 5.308664839317337,
+    "envelope_screen": false,
+    "control_end_v": 1.48120425822442,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": -20.0,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "55f70a0d3a153a9233a6204cbbc4f33d4c317fe5d51aa3fb8b082e6916ad4d21",
+      "elapsed_s": 48.46271350800089,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "BP"
+  },
+  "bias_near": {
+    "input_peak_mv": 1.6934982315322615,
+    "output_peak_mv": 126.709990452954,
+    "gain_db": 37.48052221468211,
+    "depth_percent": 49.61650516145361,
+    "envelope_h2_h5_percent": 0.336744340950852,
+    "envelope_screen": true,
+    "control_end_v": 0.8930279498797178,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "4c7b13fbea4cb8328e5925aec7f058188ed94cb2122faedfa878ae517f9f4ec8",
+      "elapsed_s": 41.71557712200047,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "BP"
+  },
+  "bias_high_nominal": {
+    "input_peak_mv": 0.5379343853153378,
+    "output_peak_mv": 45.34719197738158,
+    "gain_db": 38.51642187612299,
+    "depth_percent": 49.966910644743564,
+    "envelope_h2_h5_percent": 0.027588383294323424,
+    "envelope_screen": true,
+    "control_end_v": 0.4034266180697573,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.98,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "39b992f3a03b2bc80c8bdb77ba7ebbc03177b9a8171a8c2ffcab6901ea3930d0",
+      "elapsed_s": 41.33611634599947,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "BP"
+  },
+  "bias_hot_nominal": {
+    "input_peak_mv": 0.5379343839824682,
+    "output_peak_mv": 34.48176533609812,
+    "gain_db": 36.13720374636926,
+    "depth_percent": 49.97116448563751,
+    "envelope_h2_h5_percent": 0.024200685024312982,
+    "envelope_screen": true,
+    "control_end_v": 0.3373963375306787,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": 85.0,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "a343a25b44b4a3551cf62c7b987e1314cc98009a30bb5c3531769b3787d20cd2",
+      "elapsed_s": 42.4213619150014,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "BP"
+  },
+  "bias_fast_high_am": {
+    "input_peak_mv": 5.379345453889372,
+    "output_peak_mv": 58.20133554343786,
+    "gain_db": 20.68407031101789,
+    "depth_percent": 50.27886581683757,
+    "envelope_h2_h5_percent": 3.435518918080391,
+    "envelope_screen": true,
+    "control_end_v": 1.391148034831933,
+    "analysis": "am",
+    "corner": "ff",
+    "vdd": 1.98,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "8f7d67076973b3011b152bbd91270707932a5b413d6d4b178a1e7d33a0f98eca",
+      "elapsed_s": 51.16978801500045,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "BP"
+  },
+  "replica_fast_high_nominal": {
+    "input_peak_mv": 0.537934383661598,
+    "output_peak_mv": 47.90675512529951,
+    "gain_db": 38.993349026936045,
+    "depth_percent": 49.97907363597199,
+    "envelope_h2_h5_percent": 0.022771741415019316,
+    "envelope_screen": true,
+    "control_end_v": 0.8553541903161513,
+    "analysis": "am",
+    "corner": "ff",
+    "vdd": 1.98,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "5b640b409db3309f7033bdde935cfb2912cafe051d5183116076e1cbbe508f5f",
+      "elapsed_s": 44.50629777099857,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "pb"
+  },
+  "replica_step": {
+    "input_mv": [
+      0.537934387824144,
+      5.379343645216359,
+      0.5379344773040733
+    ],
+    "output_mv": [
+      40.46462523534154,
+      58.28818163381861,
+      40.30093715579551
+    ],
+    "control_v": [
+      0.6335698629236735,
+      1.4310693648914463,
+      1.209940459354443
+    ],
+    "gain_reduction_db": 16.82989992958849,
+    "attack_ms": 3.0,
+    "recovery_ms": 10.2,
+    "step_screen": true,
+    "analysis": "step",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 32,
+    "simulation": {
+      "sha256": "83a368ad5cc5f9c1fb08577d43737dc869b979f7a1fa211af46b94622610f8d2",
+      "elapsed_s": 237.910228929999,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "pb"
+  },
+  "replica_am": {
+    "input_peak_mv": 5.379343838551448,
+    "output_peak_mv": 56.03284587084979,
+    "gain_db": 20.354267520350774,
+    "depth_percent": 50.56536632340233,
+    "envelope_h2_h5_percent": 2.0682160567318886,
+    "envelope_screen": true,
+    "control_end_v": 1.435281409083716,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "4275f4760d1b372a01221d423cce8675ab001d5d97a161fa6d0f661717930913",
+      "elapsed_s": 48.751115785000366,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "pb"
+  },
+  "replica_near": {
+    "input_peak_mv": 1.693569614354481,
+    "output_peak_mv": 125.46259319914427,
+    "gain_db": 37.394224134076424,
+    "depth_percent": 49.22930929411898,
+    "envelope_h2_h5_percent": 2.3071364503344736,
+    "envelope_screen": true,
+    "control_end_v": 1.28044398772638,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": 27,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "41bd8cdaf76066515c5480e6a3addc8724ed7e3ae7c6f31786c10dae2b4ba740",
+      "elapsed_s": 48.83945173000029,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "pb"
+  },
+  "replica_cold": {
+    "input_peak_mv": 5.379343589825231,
+    "output_peak_mv": 60.23687534553378,
+    "gain_db": 20.982663025124864,
+    "depth_percent": 50.99396204152612,
+    "envelope_h2_h5_percent": 5.307439896732006,
+    "envelope_screen": false,
+    "control_end_v": 1.481400475889854,
+    "analysis": "am",
+    "corner": "tt",
+    "vdd": 1.8,
+    "temp_c": -20.0,
+    "profile": "standard",
+    "fixed_gain": false,
+    "duration_ms": 6,
+    "simulation": {
+      "sha256": "1f51f11b7dad5f3ca5390bef85e5eb90e8b18319680a9cc51395e84bec1affd0",
+      "elapsed_s": 48.47995692400036,
+      "ngspice": "ngspice-44.2 : Circuit level simulation program",
+      "models": {
+        "kind": "upstream_core_mos_only",
+        "commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+        "passives": "upstream SKY130 MIM m3 and xhigh poly; typical R/C, zero mismatch",
+        "passive_model_sha256": {
+          "models/r+c/res_typical__cap_typical.spice": "3b1f8cbce726e224bb4afb365393f07140e4f7287d61662bd42cd096d9403d1b",
+          "models/r+c/res_typical__cap_typical__lin.spice": "aa793ec63ab459d26ef90afefde9601494ba6d4baa7311d6890d643b5c6cccc1",
+          "models/sky130_fd_pr__model__r+c.model.spice": "a88510f1299c8b8daa7b53bfc2fe38ec6111d4e79a2c9065c574d6edd8485cfb",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po__base.model.spice": "b757b1ff2e14fe28d3380a173b29235b7db5ec12a7298c55dc87a7807d07e884",
+          "cells/res_xhigh_po/sky130_fd_pr__res_xhigh_po_0p35.model.spice": "940ed59e4935e9f8bda6fe493bf0e5a33f7d7a6961f73fdb15e666637fa50f83",
+          "cells/cap_mim_m3/sky130_fd_pr__cap_mim_m3_1.model.spice": "fdfadaae5e309ac66985a7fc145ab43e8b5366d67cd91d6b776a2c3c9d2b6f91"
+        }
+      }
+    },
+    "floor_gate": "pb"
+  }
+}

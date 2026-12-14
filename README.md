@@ -2,6 +2,10 @@
 
 An open-source TinyTapeout receiver project with a MOS receiver on chip and tuned passive components off chip. We are building and verifying it in stages.
 
+**Stage 05D adds automatic gain control inside the six-pin chip.** [Watch the 455 kHz IF respond to a 20 dB step](docs/stage05d/README.md) or [try the short Xschem bench](docs/stage05d/running.md). The 05C board network stays in place. The [new radio](xschem/receiver_stage05d_tb.sch) has a transistor-level feedback loop before the product detector.
+
+![AGC attack and recovery in the short IF bench](docs/stage05d/step.svg)
+
 **Stage 05C retunes the three IF transformers and compensates the audio response.** The six-pin chip and board wiring stay unchanged. [Compare both measurement windows](docs/stage05c/README.md) or [listen to the saved results and try the short VM checks](docs/stage05c/running.md). Stage 05C uses the same [Xschem board](xschem/receiver_stage05b_tb.sch) as 05B, with its own [component values](config/stage05c.json).
 
 ![Equal-strength interference before and after retuning](docs/stage05c/margins.svg)
@@ -45,6 +49,6 @@ python scripts/run_stage02.py --raw-models _deps/sky130_fd_pr --case three --sta
 
 This requires ngspice on PATH. Use `--pdk-library` for your installed SKY130A library instead of the pinned MOS-only fallback; see the running guide. Published plots and measurements are in `docs/stage02/results/` and the preserved Stage 01 `docs/results/`, so you do not need to rerun simulations to review them.
 
-The audio output carries a DC bias and is intended for a **high-impedance amplifier input**, not an 8 Ω speaker. There is no AGC yet. Stages 01/02 use ideal on-chip R/C. Stage 03 instantiates PDK devices; area, variation, segmented layout, extracted parasitics and shuttle compatibility still require signoff.
+The audio output carries a DC bias and is intended for a **high-impedance amplifier input**, not an 8 Ω speaker. Through Stage 05C the receiver has fixed IF gain. Stage 05D introduces experimental IF gain control. Stages 01/02 use ideal on-chip R/C. Stage 03 instantiates PDK devices; area, variation, segmented layout, extracted parasitics and shuttle compatibility still require signoff.
 
-Stage 05B merged into Stage 05 through PR #6. PR #5 brought both into `main`. Stage 05C starts from that merge on `stage/05c-if-selectivity`. Keep the stage branches after merging.
+Stage 05B merged into Stage 05 through PR #6. PR #5 brought both into `main`. PR #7 merged Stage 05C into `main`. Stage 05D starts from that merge on `stage/05d-agc`. Keep the stage branches after merging.
