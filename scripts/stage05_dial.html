@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stage 05 • AM tuning bench</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#173237;--sea:#146e6d;--red:#c74822;--line:#ced7cf;--slate:#526665}
+body{background:#eeefe9;color:var(--ink);font:16px system-ui,sans-serif;margin:0}
+main{max-width:1090px;padding:30px 24px;margin:auto}
+header,.flex,.row,.level{display:flex;justify-content:space-between;align-items:center;gap:12px}
+header{margin-bottom:20px}
+h1,h2,p{margin:0}h1{letter-spacing:-1.35px;font-size:34px;font-weight:660}
+h2{font-size:19px;letter-spacing:-.35px;margin-bottom:8px}
+.eyebrow,small,button,select{font:600 12px ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.1px}
+small,.eyebrow{display:block;color:var(--slate);font-size:11px}
+.eyebrow{color:var(--sea);margin-bottom:4px}
+button,select{background:#fafaf6;color:var(--ink);border:1px solid #bac9c2;border-radius:6px;padding:10px;cursor:pointer}
+button:hover{background:#dfe8e0}
+:focus-visible{outline:3px solid #fa853f;outline-offset:3px}
+.radio{background:#14343a;color:#fffdf5;border-radius:17px;padding:22px 26px;box-shadow:0 3px 0 #092b2e}
+.radio small{color:#aac7c3}
+.readout{font:500 43px ui-monospace,monospace;letter-spacing:-2px}
+.readout span{font-size:20px;color:#ffbd8f;letter-spacing:0}
+.radio button{background:#28484e;border-color:#4d6a6c;color:white}
+.radio button:hover{background:#426367}
+.radio button[aria-pressed=true]{background:#ffbd8f;color:#202f2f;border-color:transparent}
+#scale{position:relative;margin:17px 0 20px;background:linear-gradient(#ddd8b8,#ffefc4 22%,#fbefca 80%,#e9daa6);border:4px solid #0b272d;border-radius:8px;color:#21363a;height:94px}
+#track{position:absolute;inset:0 22px}
+.tick,.num,#needle{position:absolute}
+.tick{background:#55604f;top:8px;width:1px;height:12px}
+.major{height:25px;width:2px}
+.num{top:41px;transform:translateX(-50%);font:600 14px monospace}
+#needle{background:#cb4318;top:-1px;bottom:-1px;width:3px;box-shadow:1px 0 5px #973e2738;transform:translateX(-50%)}
+#needle:after{content:"";border:7px solid transparent;border-bottom-color:#cb4318;position:absolute;bottom:0;left:-5.5px}
+#dial{position:absolute;top:0;left:-11px;width:calc(100% + 22px);height:100%;opacity:0;margin:0;cursor:ew-resize}
+#scale:focus-within{outline:3px solid #ffbb75}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.metrics>div+div{border-left:1px solid #406066;padding-left:20px}
+.metrics b{display:block;margin-top:5px;font:500 21px ui-monospace,monospace}
+.content{display:grid;grid-template-columns:1.35fr 1fr;gap:18px;margin:23px 0 17px}
+article{background:#fcfcf8;border:1px solid var(--line);border-radius:14px;padding:22px;min-width:0}
+p,footer{font-size:14px;color:var(--slate);line-height:1.5}
+svg{display:block;width:100%;margin:12px 0}
+svg text{font:13px ui-monospace,monospace;fill:#4f6466}
+.row{border-top:1px solid var(--line);padding:10px 0;font-size:14px}
+.row b,.level b,output{font:600 15px ui-monospace,monospace}
+.level{margin:18px 0 7px;font-size:14px}
+fieldset{border:none;padding:0;margin:0}
+#db{width:100%;accent-color:var(--red);margin:7px 0 16px}
+label{font-size:14px}
+#verdict{margin:8px 0;background:#e3eeea;padding:14px;border-radius:8px;font-size:15px;line-height:1.45}
+#verdict.warn{background:#f9e6d7}
+footer{max-width:960px}
+@media(max-width:760px){main{padding:18px 12px}.radio,article{padding:16px}.content{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}.metrics>div:nth-child(3){border:none;padding:0}.metrics b{font-size:17px}.num{font-size:11px}.minorLabel{display:none}.readout{font-size:32px}.radio .flex{flex-wrap:wrap}.radio button{padding:9px}h1{font-size:26px}.eyebrow{letter-spacing:.4px}#track{inset:0 16px}}
+</style>
+<main>
+<header><div><div class="eyebrow">SKY130 / AM receiver / Stage 05</div><h1>Antenna tuning bench</h1></div>
+<button id="reset">Reset</button></header>
+<section class="radio">
+<div class="flex">
+<div class="flex"><button id="prev" aria-label="Previous frequency">−</button>
+<div class="readout"><strong id="freq"></strong> <span>kHz</span></div>
+<button id="next" aria-label="Next frequency">+</button></div>
+<div class="flex"><small>RF gain</small><button id="dx">DX</button><button id="local">Local</button></div>
+</div>
+<div id="scale"><div id="track"><div id="needle"></div><input id="dial" type="range" min="530" max="1800" value="1000" aria-label="RF dial, kilohertz"></div></div>
+<div class="metrics">
+<div><small>RF capacitor</small><b id="rf"></b></div><div><small>LO capacitor</small><b id="lo"></b></div>
+<div><small>LO target</small><b id="target"></b></div><div><small>Image frequency</small><b id="image"></b></div>
+</div></section>
+<div class="content">
+<article>
+<h2>RF selectivity</h2>
+<p>Gate voltage relative to the tuned carrier, in dB</p>
+<svg viewBox="0 0 505 234" role="img" aria-label="Antenna gain versus frequency offset in kilohertz">
+<g id="grid"></g><path id="fill" fill="#168074" opacity=".09"/><path id="line" fill="none" stroke="#146e6d" stroke-width="3"/>
+<circle cx="266" cy="24" r="4" fill="#146e6d"/><g id="dot" fill="#cc4926"></g>
+</svg>
+<div class="row">RF bandwidth at −3 dB <b id="bw"></b></div>
+<div class="row">Gate voltage for 0.60 µV peak <b id="gate"></b></div>
+<div class="row">Image rejection <b id="ir"></b></div>
+</article>
+<article>
+<h2>Interfering station</h2>
+<p>Change the spacing and strength to see what reaches the mixer.</p>
+<div class="level"><label for="sep">Channel offset</label><select id="sep"><option value="-20">−20 kHz</option><option value="-10">−10 kHz</option><option value="-9">−9 kHz</option>
+<option value="9">+9 kHz</option><option value="10">+10 kHz</option><option selected value="20">+20 kHz</option><option value="910">Image</option></select></div>
+<div class="level"><label for="db">Relative voltage in the coil</label><output id="strength"></output></div>
+<input type="range" id="db" min="-20" max="40" value="20">
+<div class="row">Interferer <b id="other"></b></div>
+<div class="row">Antenna rejection <b id="attenuation"></b></div>
+<div id="verdict" aria-live="polite"></div>
+<p id="hint"></p>
+</article></div>
+<footer>Drag the needle or use the arrow keys to visit 31 dial settings. The curves use a 240 µH coil with Q = 60, pad loading and an estimated gate load. DX leaves the loop lightly loaded. Local connects a 10 kΩ shunt. The LO values are targets. This display models the RF input only. Use the full receiver to measure recovered audio.</footer>
+</main>
+<script>
+const data=/*DATA*/{}
+const el=id=>document.getElementById(id), write=(id,v)=>el(id).textContent=v
+const settings=Object.keys(data).map(Number).sort((a,b)=>a-b)
+let f=1000, mode="dx"
+const pos=x=>100*(x-530)/1270+"%", X=x=>266+4.4*x, Y=y=>24-6.2*y
+for(let x=540;x<=1800;x+=20){
+ const tick=document.createElement('span')
+ tick.className='tick'+(x%100===0?' major':'')
+ tick.style.left=pos(x)
+ el('track').prepend(tick)
+ if(x%100===0){
+  const num=document.createElement('span')
+  num.className="num"+(x%200?' minorLabel':'')
+  num.textContent=x
+  num.style.left=pos(x)
+  el('track').prepend(num)
+ }
+}
+let grid=''
+for(let y=0;y>=-25;y-=5){
+ grid+='<path d="M46 '+Y(y)+'h440" stroke="#d5ddd9"/><text x="36" y="'+(Y(y)+5)+'" text-anchor="end">'+y+'</text>'
+}
+for(let x=-50;x<=50;x+=10){
+ grid+='<path d="M'+X(x)+' 16V179" stroke="#d5ddd9"/><text x="'+X(x)+'" y="200" text-anchor="middle">'+x+'</text>'
+}
+el('grid').innerHTML=grid+'<text text-anchor="middle" x="266" y="227">Offset from dial (kHz)</text>'
+function update(){
+ const m=data[f][mode], offset=+el("sep").value, level=+el("db").value, image=offset===910
+ const rejection=image?m.image_db:-m.curve[offset+50], delta=level-rejection
+ el('needle').style.left=pos(f)
+ el('dial').value=f
+ el('dial').setAttribute("aria-valuetext",f+" kHz")
+ for(const name of ['local','dx']) el(name).setAttribute('aria-pressed',name===mode)
+ write('freq',f);write('target',(f+455)+' kHz');write('image',(f+910)+' kHz')
+ write('rf',m.rf_pf.toFixed(2)+' pF');write('lo',m.lo_pf.toFixed(2)+' pF')
+ write('bw',m.bandwidth_khz.toFixed(2)+' kHz');write('gate',(m.gate_v_per_v*.6).toFixed(2)+' µV')
+ write('ir',m.image_db.toFixed(2)+' dB')
+ const d=m.curve.map((v,i)=>(i?'L':'M')+X(i-50)+' '+Y(v)).join(' ')
+ el('line').setAttribute('d',d);el('fill').setAttribute('d',d+' L486 179 H46 Z')
+ el('dot').innerHTML=image?'':'<path stroke="#cc4926" stroke-dasharray="4 3" d="M'+X(offset)+' '+Y(-rejection)+'V179"/><circle cx="'+X(offset)+'" cy="'+Y(-rejection)+'" r="5"/>'
+ write('strength',(level>0?'+':'')+level+' dB');write('other',(f+offset)+' kHz')
+ write('attenuation',rejection.toFixed(2)+' dB')
+ el('verdict').classList.toggle('warn',delta>0)
+ write('verdict','At the mixer input, the interferer is '+Math.abs(delta).toFixed(1)+' dB '+(delta>=0?'above':'below')+' the wanted carrier.')
+ write('hint',image?'The image and wanted carrier both convert to 455 kHz at the target LO. The antenna must separate them.':'At the target LO the interferer converts to '+(455-offset)+' kHz. The IF filter provides additional rejection.')
+}
+function step(dir){f=settings[Math.max(0,Math.min(settings.length-1,settings.indexOf(f)+dir))];update()}
+el('prev').onclick=()=>step(-1)
+el('next').onclick=()=>step(1)
+el('dial').onkeydown=e=>{
+ if(['ArrowLeft','ArrowDown','ArrowRight','ArrowUp'].includes(e.key)){
+  e.preventDefault();step(['ArrowLeft','ArrowDown'].includes(e.key)?-1:1)
+ }
+}
+el('dial').oninput=e=>{
+ const v=Number(e.target.value)
+ f=settings.reduce((a,b)=>Math.abs(b-v)<Math.abs(a-v)?b:a)
+ update()
+}
+for(const gain of ['dx','local']) el(gain).onclick=()=>{mode=gain;update()}
+el('sep').onchange=el('db').oninput=update
+el('reset').onclick=()=>{f=1000;mode='dx';el('db').value=20;el('sep').value='20';update()}
+update()
+</script></html>

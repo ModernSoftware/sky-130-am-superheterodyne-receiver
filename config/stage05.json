@@ -1,0 +1,9 @@
+{
+  "LANT": 0.00024,
+  "CANTSTRAY": 8e-12,
+  "coil_q": 60,
+  "gate_estimate_f": 2.5e-13,
+  "emf_uv_peak": 0.6,
+  "open_ohms": 100000000,
+  "local_ohms": 10000
+}

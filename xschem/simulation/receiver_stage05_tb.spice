@@ -1,0 +1,458 @@
+** sch_path: receiver_stage05_tb.sch
+**.subckt receiver_stage05_tb
+XIC1 rf_in pad audio net1 net3 net5 vdd 0 receiver_stage04_chip
+VSUPPLY vdd 0 PWL(0 {VSTART} {TRAMP} {VDDVAL})
+BSTIM src 0 V =
++ amwave(A_LOW,M_LOW,FC_LOW,FM_LOW,time)+amwave(A_WANTED,M_WANTED,FC_WANTED,FM_WANTED,time)+amwave(A_HIGH,M_HIGH,FC_HIGH,FM_HIGH,time)
+XANT src ant 0 antenna_s5
+CRFEXT rf_in ant {CRFEXT} m=1
+XTANK pad vdd 0 lo_tank_s4
+RLOAD audio 0 {AUDIOLOAD} m=1
+CB1 net1 net2 {CBLOCK} m=1
+CLINK net3 net4 {CLINKVAL} m=1
+CB3 net5 tank_load {CBLOCK} m=1
+XT1 tank_a net2 0 net6 0 can_42if104
+XT2 tank_b net7 0 net4 0 can_42if106
+XT3 tank_load net8 0 net9 0 can_42if104
+CC1 tank_b tank_a {CCOUP} m=1
+CTA tank_a 0 {CTA1} m=1
+CSA tank_a 0 {CSTRAY} m=1
+RDA tank_a 0 {RDAMP} m=1
+CTB tank_b 0 {CTB1} m=1
+CSB tank_b 0 {CSTRAY} m=1
+RDB tank_b 0 {RDAMP} m=1
+CTL tank_load 0 {CTL} m=1
+CSL tank_load 0 {CSTRAY} m=1
+RDL tank_load 0 {RDL} m=1
+* noconn #net6
+* noconn #net7
+* noconn #net8
+* noconn #net9
+**** begin user architecture code
+
+.include stage05_params.inc
+.include stage05_signals.inc
+.include stage05_models.inc
+.temp {TEMP_C}
+
+
+.include stage05_control.inc
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  receiver_stage04_chip.sym # of pins=8
+** sym_path: receiver_stage04_chip.sym
+** sch_path: receiver_stage04_chip.sch
+.subckt receiver_stage04_chip io_a0 io_a1 io_a2 io_a3 io_a4 io_a5 VDD VGND
+*.iopin io_a0
+*.iopin io_a1
+*.iopin io_a2
+*.iopin io_a3
+*.iopin io_a4
+*.iopin io_a5
+*.iopin VDD
+*.iopin VGND
+XCORE rf_in tank audio_core if_drive if_return if_out VDD VGND receiver_stage04_core
+XP0 io_a0 rf_in VGND tt_analog_path
+XP1 io_a1 tank VGND tt_analog_path
+XP2 io_a2 audio_core VGND tt_analog_path
+XP3 io_a3 if_drive VGND tt_analog_path
+XP4 io_a4 if_return VGND tt_analog_path
+XP5 io_a5 if_out VGND tt_analog_path
+.ends
+
+
+* expanding   symbol:  antenna_s5.sym # of pins=3
+** sym_path: antenna_s5.sym
+** sch_path: antenna_s5.sch
+.subckt antenna_s5 EMF ANT VGND
+*.ipin EMF
+*.iopin ANT
+*.iopin VGND
+RCOIL net1 EMF {RANT} m=1
+L1 ANT net1 {LANT} m=1
+CT ANT VGND {CANT} m=1
+CS ANT VGND {CANTSTRAY} m=1
+RATT ANT VGND {RSHUNT} m=1
+.ends
+
+
+* expanding   symbol:  lo_tank_s4.sym # of pins=3
+** sym_path: lo_tank_s4.sym
+** sch_path: lo_tank_s4.sch
+.subckt lo_tank_s4 PAD VDD VGND
+*.iopin PAD
+*.iopin VDD
+*.iopin VGND
+CT PAD VGND {CTUNE} m=1
+CS PAD VGND {CBOARD} m=1
+L1 PAD net1 {LTANK} m=1
+RLOSS net1 net2 {6.283185307179586*FTARGET*LTANK/QTANK} m=1
+CBY net2 VGND {CBYPASS} m=1
+RTOP VDD net2 {RDIV} m=1
+RBOT net2 VGND {RDIV} m=1
+.ends
+
+
+* expanding   symbol:  can_42if104.sym # of pins=5
+** sym_path: can_42if104.sym
+** sch_path: can_42if104.sch
+.subckt can_42if104 P1 P2 P3 S4 S6
+*.iopin P1
+*.iopin P2
+*.iopin P3
+*.iopin S4
+*.iopin S6
+RA P1 net1 {RFULL*82/156} m=1
+LA net1 P2 {LBASE*6724} m=1
+RB P2 net2 {RFULL*74/156} m=1
+LB net2 P3 {LBASE*5476} m=1
+RS S4 net3 {RFULL*(7/156)^2*RS_SCALE} m=1
+LS net3 S6 {LBASE*49} m=1
+CPS P1 S4 {CPS} m=1
+KAB LA LB {KP}
+KAS LA LS {KS}
+KBS LB LS {KS}
+**** begin user architecture code
+
+.param LBASE={L104/(12200+2*KP*6068)}
+.param RFULL={(2*3.141592653589793*F0*L104/(Q104*Q_SCALE))}
+
+**** end user architecture code
+.ends
+
+
+* expanding   symbol:  can_42if106.sym # of pins=5
+** sym_path: can_42if106.sym
+** sch_path: can_42if106.sch
+.subckt can_42if106 P1 P2 P3 S4 S6
+*.iopin P1
+*.iopin P2
+*.iopin P3
+*.iopin S4
+*.iopin S6
+RA P1 net1 {RFULL*103/153} m=1
+LA net1 P2 {LBASE*10609} m=1
+RB P2 net2 {RFULL*50/153} m=1
+LB net2 P3 {LBASE*2500} m=1
+RS S4 net3 {RFULL*(27/153)^2*RS_SCALE} m=1
+LS net3 S6 {LBASE*729} m=1
+CPS P1 S4 {CPS} m=1
+KAB LA LB {KP}
+KAS LA LS {KS}
+KBS LB LS {KS}
+**** begin user architecture code
+
+.param LBASE={L106/(13109+2*KP*5150)}
+.param RFULL={(2*3.141592653589793*F0*L106/(Q106*Q_SCALE))}
+
+**** end user architecture code
+.ends
+
+
+* expanding   symbol:  receiver_stage04_core.sym # of pins=8
+** sym_path: receiver_stage04_core.sym
+** sch_path: receiver_stage04_core.sch
+.subckt receiver_stage04_core RF_IN TANK AUDIO IF_DRIVE IF_RETURN IF_OUT VDD VGND
+*.ipin RF_IN
+*.iopin TANK
+*.opin AUDIO
+*.opin IF_DRIVE
+*.ipin IF_RETURN
+*.iopin IF_OUT
+*.iopin VDD
+*.iopin VGND
+XOSC TANK lo_drive VDD VGND oscillator_s4
+XMIX RF_IN lo_drive mix_out VDD VGND rf_mixer_s3b
+XIF mix_out VGND AUDIO IF_DRIVE IF_RETURN IF_OUT VDD VGND receiver_if_s3d
+.ends
+
+
+* expanding   symbol:  tt_analog_path.sym # of pins=3
+** sym_path: tt_analog_path.sym
+** sch_path: tt_analog_path.sch
+.subckt tt_analog_path PAD CORE VGND
+*.iopin PAD
+*.iopin CORE
+*.iopin VGND
+RPATH CORE PAD {RPAD} m=1
+CP PAD VGND {CPAD/2} m=1
+CC CORE VGND {CPAD/2} m=1
+.ends
+
+
+* expanding   symbol:  oscillator_s4.sym # of pins=4
+** sym_path: oscillator_s4.sym
+** sch_path: oscillator_s4.sch
+.subckt oscillator_s4 TANK LO VDD VGND
+*.iopin TANK
+*.opin LO
+*.iopin VGND
+*.iopin VDD
+XCIN gate TANK stage03_cap CVAL={COSC}
+X1 gate inv VDD VGND lo_buffer
+X2 inv drive VDD VGND lo_buffer
+XRBIAS inv gate VGND stage03_res RVAL={RSELF}
+XRFB drive TANK VGND stage03_res RVAL={RINJECT}
+XRISO LO drive VGND stage03_res RVAL={REDGE}
+XCEDGE LO VGND stage03_cap CVAL={CEDGE}
+.ends
+
+
+* expanding   symbol:  rf_mixer_s3b.sym # of pins=5
+** sym_path: rf_mixer_s3b.sym
+** sch_path: rf_mixer_s3b.sch
+.subckt rf_mixer_s3b RF LO OUT VDD VGND
+*.iopin VDD
+*.opin OUT
+*.ipin RF
+*.iopin VGND
+*.ipin LO
+XRLP VDD OUT VGND stage03_res RVAL={RMIX}
+XRLN VDD mix_neg VGND stage03_res RVAL={RMIX}
+XS1 OUT lo_a rf_d1 VGND sky130_fd_pr__nfet_01v8 w={WSW} l={LSW} ad={WSW*.29} as={WSW*.29} pd={2*(WSW+.29)}
++ ps={2*(WSW+.29)} nf=1 m=1
+XS2 mix_neg lo_b rf_d1 VGND sky130_fd_pr__nfet_01v8 w={WSW} l={LSW} ad={WSW*.29} as={WSW*.29} pd={2*(WSW+.29)}
++ ps={2*(WSW+.29)} nf=1 m=1
+XS3 mix_neg lo_a rf_d2 VGND sky130_fd_pr__nfet_01v8 w={WSW} l={LSW} ad={WSW*.29} as={WSW*.29} pd={2*(WSW+.29)}
++ ps={2*(WSW+.29)} nf=1 m=1
+XS4 OUT lo_b rf_d2 VGND sky130_fd_pr__nfet_01v8 w={WSW} l={LSW} ad={WSW*.29} as={WSW*.29} pd={2*(WSW+.29)}
++ ps={2*(WSW+.29)} nf=1 m=1
+XRF1 rf_d1 RF tail VGND sky130_fd_pr__nfet_01v8 w={WRF} l={LRF} ad={WRF*.29} as={WRF*.29} pd={2*(WRF+.29)}
++ ps={2*(WRF+.29)} nf=1 m=1
+XRF2 rf_d2 vb tail VGND sky130_fd_pr__nfet_01v8 w={WRF} l={LRF} ad={WRF*.29} as={WRF*.29} pd={2*(WRF+.29)}
++ ps={2*(WRF+.29)} nf=1 m=1
+XRGB RF vb VGND stage03_res RVAL={RGMIX}
+XRVP VDD vb VGND stage03_res RVAL={RVMIX}
+XRVN vb VGND VGND stage03_res RVAL={RVMIX}
+XCVB vb VGND stage03_cap CVAL={CVMIX}
+XRBIAS VDD nb VGND stage03_res RVAL={RBIASMIX}
+XBIAS nb nb VGND VGND sky130_fd_pr__nfet_01v8 w={WBIASMIX} l={LBIASMIX} ad={WBIASMIX*.29} as={WBIASMIX*.29}
++ pd={2*(WBIASMIX+.29)} ps={2*(WBIASMIX+.29)} nf=1 m=1
+XTAIL tail nb VGND VGND sky130_fd_pr__nfet_01v8 w={WTAILMIX} l={LBIASMIX} ad={WTAILMIX*.29} as={WTAILMIX*.29}
++ pd={2*(WTAILMIX+.29)} ps={2*(WTAILMIX+.29)} nf=1 m=1
+XLO1 LO lo_a VDD VGND lo_buffer
+XLO2 lo_a lo_b VDD VGND lo_buffer
+.ends
+
+
+* expanding   symbol:  receiver_if_s3d.sym # of pins=8
+** sym_path: receiver_if_s3d.sym
+** sch_path: receiver_if_s3d.sch
+.subckt receiver_if_s3d RF_TEST LO_RESERVED AUDIO IF_DRIVE IF_RETURN IF_OUT VDD VGND
+*.ipin RF_TEST
+*.opin IF_DRIVE
+*.iopin VDD
+*.iopin VGND
+*.iopin LO_RESERVED
+*.ipin IF_RETURN
+*.iopin IF_OUT
+*.opin AUDIO
+XCIN net1 RF_TEST stage03_cap CVAL={CINT}
+XGAIN1 net1 IF_DRIVE VDD VGND bp if_drive_s3d
+XRFB1 IF_DRIVE net1 VGND stage03_res RVAL={RFEED}
+* noconn LO_RESERVED
+XGAIN2 IF_RETURN IF_OUT VDD VGND bp if_pin_s3d
+XRFB2 IF_OUT IF_RETURN VGND stage03_res RVAL={RFEED}
+XCIF net2 IF_OUT stage03_cap CVAL={CI}
+XBOOST1 net2 boost1 VDD VGND bp if_boost_s3d
+XRBOOST1 boost1 net2 VGND stage03_res RVAL={RG}
+XCGAIN net3 boost1 stage03_cap CVAL={CI}
+XRGAIN net4 net3 VGND stage03_res RVAL={RGAIN}
+XBOOST2 net4 det_in VDD VGND bp if_boost_s3d
+XRBOOST2 det_in net4 VGND stage03_res RVAL={RGBACK}
+XRISIN det_in net5 VGND stage03_res RVAL={RISO}
+XISOBUF net5 isolated VDD VGND bp if_isolate_s3d
+XRISFB isolated net5 VGND stage03_res RVAL={RISO}
+XLIMIT det_in limited net6 VDD VGND carrier_limiter_s3
+XDET isolated limited AUDIO VDD VGND product_detector_s3b
+* noconn #net6
+XBIAS bp VDD VGND if_bias_s3d
+.ends
+
+
+* expanding   symbol:  lo_buffer.sym # of pins=4
+** sym_path: lo_buffer.sym
+** sch_path: lo_buffer.sch
+.subckt lo_buffer IN OUT VDD VGND
+*.ipin IN
+*.opin OUT
+*.iopin VDD
+*.iopin VGND
+XP OUT IN VDD VDD sky130_fd_pr__pfet_01v8 w={WLOP} l={LLO} ad={WLOP*.29} as={WLOP*.29} pd={2*(WLOP+.29)}
++ ps={2*(WLOP+.29)} nf=1 m=1
+XN OUT IN VGND VGND sky130_fd_pr__nfet_01v8 w={WLON} l={LLO} ad={WLON*.29} as={WLON*.29} pd={2*(WLON+.29)}
++ ps={2*(WLON+.29)} nf=1 m=1
+.ends
+
+
+* expanding   symbol:  if_drive_s3d.sym # of pins=5
+** sym_path: if_drive_s3d.sym
+** sch_path: if_drive_s3d.sch
+.subckt if_drive_s3d IN OUT VDD VGND BP
+*.iopin VDD
+*.iopin VGND
+*.ipin BP
+*.ipin IN
+*.opin OUT
+XP OUT BP VDD VDD sky130_fd_pr__pfet_01v8 w=4 l=2 ad=1.16 as=1.16 pd=8.58 ps=8.58 nf=1 m=10
+XN OUT IN VGND VGND sky130_fd_pr__nfet_01v8 w=60 l=2 ad=17.4 as=17.4 pd=120.58 ps=120.58 nf=1 m=1
+.ends
+
+
+* expanding   symbol:  if_pin_s3d.sym # of pins=5
+** sym_path: if_pin_s3d.sym
+** sch_path: if_pin_s3d.sch
+.subckt if_pin_s3d IN OUT VDD VGND BP
+*.iopin VDD
+*.iopin VGND
+*.ipin BP
+*.ipin IN
+*.opin OUT
+XP OUT BP VDD VDD sky130_fd_pr__pfet_01v8 w=4 l=2 ad=1.16 as=1.16 pd=8.58 ps=8.58 nf=1 m=1
+XN OUT IN net1 VGND sky130_fd_pr__nfet_01v8 w=20 l=2 ad=5.8 as=5.8 pd=40.58 ps=40.58 nf=1 m=1
+XDEG net1 VGND VGND stage03_res RVAL={RDEGD}
+.ends
+
+
+* expanding   symbol:  if_boost_s3d.sym # of pins=5
+** sym_path: if_boost_s3d.sym
+** sch_path: if_boost_s3d.sch
+.subckt if_boost_s3d IN OUT VDD VGND BP
+*.iopin VDD
+*.iopin VGND
+*.ipin BP
+*.ipin IN
+*.opin OUT
+XP OUT BP VDD VDD sky130_fd_pr__pfet_01v8 w=4 l=2 ad=1.16 as=1.16 pd=8.58 ps=8.58 nf=1 m=1
+XN OUT IN VGND VGND sky130_fd_pr__nfet_01v8 w=4 l=2 ad=1.16 as=1.16 pd=8.58 ps=8.58 nf=1 m=1
+.ends
+
+
+* expanding   symbol:  if_isolate_s3d.sym # of pins=5
+** sym_path: if_isolate_s3d.sym
+** sch_path: if_isolate_s3d.sch
+.subckt if_isolate_s3d IN OUT VDD VGND BP
+*.iopin VDD
+*.iopin VGND
+*.ipin BP
+*.ipin IN
+*.opin OUT
+XP OUT BP VDD VDD sky130_fd_pr__pfet_01v8 w=4 l=2 ad=1.16 as=1.16 pd=8.58 ps=8.58 nf=1 m=4
+XN OUT IN VGND VGND sky130_fd_pr__nfet_01v8 w=20 l=2 ad=5.8 as=5.8 pd=40.58 ps=40.58 nf=1 m=1
+.ends
+
+
+* expanding   symbol:  carrier_limiter_s3.sym # of pins=5
+** sym_path: carrier_limiter_s3.sym
+** sch_path: carrier_limiter_s3.sch
+.subckt carrier_limiter_s3 IN OUT FIRST VDD VGND
+*.ipin IN
+*.opin OUT
+*.opin FIRST
+*.iopin VDD
+*.iopin VGND
+XCLIM net1 IN stage03_cap CVAL={CLIM}
+XL1 net1 FIRST VDD VGND lo_buffer
+XL2 FIRST OUT VDD VGND lo_buffer
+XRFB FIRST net1 VGND stage03_res RVAL={RLIM}
+.ends
+
+
+* expanding   symbol:  product_detector_s3b.sym # of pins=5
+** sym_path: product_detector_s3b.sym
+** sch_path: product_detector_s3b.sch
+.subckt product_detector_s3b SIG CARRIER AUDIO VDD VGND
+*.ipin SIG
+*.ipin CARRIER
+*.iopin VDD
+*.iopin VGND
+*.opin AUDIO
+XPRODUCT SIG VDD CARRIER raw VDD VGND if_product_s3
+XRLP1 lp1 raw VGND stage03_res RVAL={RDLP}
+XRLP2 lp2 lp1 VGND stage03_res RVAL={RDLP}
+XCLP1 lp1 VGND stage03_cap CVAL={CDLP}
+XCLP2 lp2 VGND stage03_cap CVAL={CDLP}
+XRSHUNT lp2 VGND VGND stage03_res RVAL={2*RDLP}
+XBUF lp2 AUDIO AUDIO VDD VGND audio_buffer_s3
+.ends
+
+
+* expanding   symbol:  if_bias_s3d.sym # of pins=3
+** sym_path: if_bias_s3d.sym
+** sch_path: if_bias_s3d.sch
+.subckt if_bias_s3d BP VDD VGND
+*.iopin VDD
+*.iopin VGND
+*.opin BP
+XREF VDD net1 VGND stage03_res RVAL={RIFREF}
+XN net1 net1 VGND VGND sky130_fd_pr__nfet_01v8 w=4 l=2 ad=1.16 as=1.16 pd=8.58 ps=8.58 nf=1 m=1
+XP BP BP VDD VDD sky130_fd_pr__pfet_01v8 w=4 l=2 ad=1.16 as=1.16 pd=8.58 ps=8.58 nf=1 m=1
+XS BP net1 VGND VGND sky130_fd_pr__nfet_01v8 w=4 l=2 ad=1.16 as=1.16 pd=8.58 ps=8.58 nf=1 m=1
+.ends
+
+
+* expanding   symbol:  if_product_s3.sym # of pins=6
+** sym_path: if_product_s3.sym
+** sch_path: if_product_s3.sch
+.subckt if_product_s3 RF lo_a lo_b OUT VDD VGND
+*.iopin VDD
+*.opin OUT
+*.ipin RF
+*.iopin VGND
+*.ipin lo_a
+*.ipin lo_b
+XRLP VDD OUT VGND stage03_res RVAL={RDMIX}
+XRLN VDD mix_neg VGND stage03_res RVAL={RDMIX}
+XS1 OUT lo_a rf_d1 VGND sky130_fd_pr__nfet_01v8 w={WSW} l={LSW} ad={WSW*.29} as={WSW*.29} pd={2*(WSW+.29)}
++ ps={2*(WSW+.29)} nf=1 m=1
+XS2 mix_neg lo_b rf_d1 VGND sky130_fd_pr__nfet_01v8 w={WSW} l={LSW} ad={WSW*.29} as={WSW*.29} pd={2*(WSW+.29)}
++ ps={2*(WSW+.29)} nf=1 m=1
+XS3 mix_neg lo_a rf_d2 VGND sky130_fd_pr__nfet_01v8 w={WSW} l={LSW} ad={WSW*.29} as={WSW*.29} pd={2*(WSW+.29)}
++ ps={2*(WSW+.29)} nf=1 m=1
+XS4 OUT lo_b rf_d2 VGND sky130_fd_pr__nfet_01v8 w={WSW} l={LSW} ad={WSW*.29} as={WSW*.29} pd={2*(WSW+.29)}
++ ps={2*(WSW+.29)} nf=1 m=1
+XRF1 rf_d1 rf_gate tail VGND sky130_fd_pr__nfet_01v8 w={WRF} l={LRF} ad={WRF*.29} as={WRF*.29} pd={2*(WRF+.29)}
++ ps={2*(WRF+.29)} nf=1 m=1
+XRF2 rf_d2 vb tail VGND sky130_fd_pr__nfet_01v8 w={WRF} l={LRF} ad={WRF*.29} as={WRF*.29} pd={2*(WRF+.29)}
++ ps={2*(WRF+.29)} nf=1 m=1
+XCRF rf_gate RF stage03_cap CVAL={CDMIXIN}
+XRGB rf_gate vb VGND stage03_res RVAL={RGMIX}
+XRVP VDD vb VGND stage03_res RVAL={RVMIX}
+XRVN vb VGND VGND stage03_res RVAL={RVMIX}
+XCVB vb VGND stage03_cap CVAL={CDVMIX}
+XRBIAS VDD nb VGND stage03_res RVAL={RBIASMIX}
+XBIAS nb nb VGND VGND sky130_fd_pr__nfet_01v8 w={WBIASMIX} l={LBIASMIX} ad={WBIASMIX*.29} as={WBIASMIX*.29}
++ pd={2*(WBIASMIX+.29)} ps={2*(WBIASMIX+.29)} nf=1 m=1
+XTAIL tail nb VGND VGND sky130_fd_pr__nfet_01v8 w={WTAILMIX} l={LBIASMIX} ad={WTAILMIX*.29} as={WTAILMIX*.29}
++ pd={2*(WTAILMIX+.29)} ps={2*(WTAILMIX+.29)} nf=1 m=1
+XCSH rf_gate VGND stage03_cap CVAL={CDSH}
+.ends
+
+
+* expanding   symbol:  audio_buffer_s3.sym # of pins=5
+** sym_path: audio_buffer_s3.sym
+** sch_path: audio_buffer_s3.sch
+.subckt audio_buffer_s3 INP INM OUT VDD VGND
+*.iopin VDD
+*.iopin VGND
+*.ipin INM
+*.ipin INP
+*.opin OUT
+XRREF VDD nb VGND stage03_res RVAL={RBUF}
+XBN nb nb VGND VGND sky130_fd_pr__nfet_01v8 w=4 l=2 ad=1.16 as=1.16 pd=8.58 ps=8.58 nf=1 m=1
+XBP pb pb VDD VDD sky130_fd_pr__pfet_01v8 w=4 l=2 ad=1.16 as=1.16 pd=8.58 ps=8.58 nf=1 m=1
+XBPULL pb nb VGND VGND sky130_fd_pr__nfet_01v8 w=4 l=2 ad=1.16 as=1.16 pd=8.58 ps=8.58 nf=1 m=1
+XI1 n1 INM net1 VGND sky130_fd_pr__nfet_01v8 w=20 l=2 ad=5.8 as=5.8 pd=40.58 ps=40.58 nf=1 m=1
+XI2 n2 INP net1 VGND sky130_fd_pr__nfet_01v8 w=20 l=2 ad=5.8 as=5.8 pd=40.58 ps=40.58 nf=1 m=1
+XTAIL net1 nb VGND VGND sky130_fd_pr__nfet_01v8 w=8 l=2 ad=2.32 as=2.32 pd=16.58 ps=16.58 nf=1 m=1
+XL1 n1 n1 VDD VDD sky130_fd_pr__pfet_01v8 w=20 l=2 ad=5.8 as=5.8 pd=40.58 ps=40.58 nf=1 m=1
+XL2 n2 n1 VDD VDD sky130_fd_pr__pfet_01v8 w=20 l=2 ad=5.8 as=5.8 pd=40.58 ps=40.58 nf=1 m=1
+XOUTP OUT pb VDD VDD sky130_fd_pr__pfet_01v8 w=20 l=2 ad=5.8 as=5.8 pd=40.58 ps=40.58 nf=1 m=7
+XOUTN OUT n2 VGND VGND sky130_fd_pr__nfet_01v8 w=20 l=1 ad=5.8 as=5.8 pd=40.58 ps=40.58 nf=1 m=5
+XRCOMP net2 n2 VGND stage03_res RVAL={RZ}
+XCCOMP OUT net2 stage03_cap CVAL={CCOMP}
+.ends
+
+.end

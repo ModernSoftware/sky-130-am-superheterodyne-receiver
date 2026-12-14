@@ -1,6 +1,14 @@
 # SKY130 AM superheterodyne receiver
 
-An open-source TinyTapeout receiver project with MOS active circuits on chip and tuned passive components off chip. We are building and verifying it in stages.
+An open-source TinyTapeout receiver project with a MOS receiver on chip and tuned passive components off chip. We are building and verifying it in stages.
+
+**Stage 05B tests a fourth-order audio filter on the board.** The six-pin receiver stays intact. [Explore the filter in Xschem](docs/stage05b/running.md) using a short replay of measured pad signals, or run the complete receiver. [Compare the measured pad with the filtered output](docs/stage05b/README.md) for neighbors at ±9 and ±10 kHz.
+
+**Stage 05 connects a tuned ferrite antenna to the six-pin receiver.** The RF capacitor and the external LO tank follow one dial from 530 to 1800 kHz. Open the [short VM guide](docs/stage05/running.md), [circuit and measurements](docs/stage05/README.md) or [editable Xschem board](xschem/receiver_stage05_tb.sch). To explore without a simulator, open [dial.html](docs/stage05/dial.html) locally in a browser.
+
+![Antenna image rejection and manual gain control](docs/stage05/antenna.svg)
+
+The [three-station trace](docs/stage05/three_low.svg) recovers 4 kHz audio from a 980 kHz carrier. The [adjacent-channel trace](docs/stage05/adjacent.svg) shows why the full audio spectrum matters. Six of nine powered runs pass the Stage 05 screen. The two interference limits and DX overload are recorded in the [results table](docs/stage05/receiver.csv).
 
 **Stage 04 adds a one-pin LC local oscillator.** The SKY130 oscillator inside IC1 drives the existing mixer. The external tuning network uses io_a1. Start with the [oscillator results](docs/stage04/README.md) and the [short VM startup test](docs/stage04/running.md). The editable receiver is [receiver_stage04_tb.sch](xschem/receiver_stage04_tb.sch).
 
@@ -35,4 +43,4 @@ This requires ngspice on PATH. Use `--pdk-library` for your installed SKY130A li
 
 The audio output carries a DC bias and is intended for a **high-impedance amplifier input**, not an 8 Ω speaker. There is no AGC yet. Stages 01/02 use ideal on-chip R/C. Stage 03 instantiates PDK devices; area, variation, segmented layout, extracted parasitics and shuttle compatibility still require signoff.
 
-Current development branch: `stage/04-local-oscillator`. PRs #1–3 established the IF chain, mixer and controlled-LO baseline. Keep the stage branches after merging.
+The Stage 05B experiment is on `stage/05b-audio-filter`, based on `stage/05-rf-integration`. Keep the stage branches after merging.

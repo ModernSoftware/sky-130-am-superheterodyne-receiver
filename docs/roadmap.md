@@ -1,6 +1,6 @@
 # Receiver stages and retained history
 
-Keep each stage branch after merging. Stage 01 and Stage 02 were merged through PR #1 and PR #2. PR #3 merged Stage 03d. Its controlled-LO bench remains on `stage/03-gain-bias`. The physical oscillator experiment is on `stage/04-local-oscillator`.
+Keep each stage branch after merging. Stage 01 and Stage 02 were merged through PR #1 and PR #2. PR #3 merged Stage 03d. Its controlled-LO bench remains on `stage/03-gain-bias`. PR #4 merged the physical oscillator experiment on `stage/04-local-oscillator`. Stage 05 uses `stage/05-rf-integration`.
 
 | Stage | Goal and evidence required before moving on |
 |---|---|
@@ -8,10 +8,11 @@ Keep each stage branch after merging. Stage 01 and Stage 02 were merged through 
 | 02 — mixer with controlled LO | MOS mixer, three RF stations and LO selection, recovered tones, RF-band endpoints, image/negative controls and initial operating-range screens. See [Stage 02](stage02/README.md). |
 | 03 — strengthen silicon implementation | Physical SKY130 passives, area estimate, improved detector/audio interfaces and bias/gain diagnosis. [Stage 03c](stage03/rework/README.md) reduced capacitor area but exposed a combined slow/cold/low-supply gain failure. [Stage 03d](stage03/bias/README.md) introduces current bias and corrects the external return capacitor for startup damping. Follow its [validation decision](stage03/bias/validation.md) and [next steps](stage03/bias/next-step.md). |
 | 04 — internal LO with external tank | [One-pin MOS oscillator](stage04/README.md), startup, amplitude limiting, mixer loading, area allocation and PVT sweeps. Model dual-gang capacitor tracking, padding/trimming and the 455 kHz offset across the band. |
-| 05 — RF-to-audio integration | Antenna tank, actual LO, mixer, IF and audio. Demonstrate station selection, image/blocker behavior, useful input range, noise and gain control. |
+| 05 — RF-to-audio integration | [Tuned loop, shared dial and manual RF gain](stage05/README.md) with the Stage 04 oscillator, mixer, IF and audio. Demonstrate station selection, image/blocker behavior, useful input range, noise and gain control. |
+| 05B — audio filtering | [External Sallen-Key filter](stage05b/README.md) with the loaded audio pad, equal-strength neighbors at ±9 and ±10 kHz and a +20 dB blocker. Check the remaining 5.5 kHz beat before moving to IF selectivity and automatic gain control. |
 | 06 — layout and tapeout | Shuttle-specific wrapper, Magic placement/routing, DRC, Netgen LVS, extraction, post-layout simulations, terminal stress and final pin/area/power checks; then real GDS/LEF and submission metadata. |
 
-The minimum practical area is the goal, with four tiles as the user's ceiling. Stage 03d's planning estimate is about 54,800 µm², leaving about 20,400 µm² against the existing four-tile planning rectangle. This is not a demonstrated layout fit; the current estimate does not support one or two tiles. Preserve room for the physical LO and integration overhead.
+The minimum practical area is the goal, with four tiles as the user's ceiling. Stage 03d's planning estimate is about 54,800 µm², leaving about 20,400 µm² against the existing four-tile planning rectangle. This is not a demonstrated layout fit; the current estimate does not support one or two tiles. The [Stage 04 estimate](stage04/README.md) including the oscillator is 58,986 µm². The Stage 05 antenna and shunt are external.
 
 No negative supply or separate virtual-ground pin is needed. The six analog connections remain RF, the LO/tank interface, audio and three IF nodes. Supplies are separate. The new external RF coupling capacitor uses the existing RF pin; moving other internal capacitors outside generally requires access to their internal nodes.
 
