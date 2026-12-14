@@ -4,7 +4,7 @@ K {}
 V {}
 S {}
 E {}
-T {Stage 05B   /   Replay the measured audio pad} 0 -290 0 0 .51 .51 {}
+T {Stages 05B / 05C   /   Replay the measured audio pad} 0 -290 0 0 .51 .51 {}
 T {Fast filter bench    |    Open XLP to inspect both Sallen-Key sections and the follower models.
 BREPLAY reconstructs the pad bias and 40 complex audio bins from a saved switched run.
 The source holds the pad voltage fixed. Use the full receiver for loading, startup and RF changes.} 0 -200 0 0 .28 .28 {}
@@ -28,5 +28,5 @@ C {devices/capa.sym} 840 100 0 0 {name=CLINE value=\{CLINE\} m=1}
 N 840 130 840 180 {}
 C {devices/gnd.sym} 840 180 0 0 {name=g4 lab=0}
 C {devices/code_shown.sym} 0 300 0 0 {name=REPLAY only_toplevel=false value=".include stage05b_replay.inc"}
-T {From the repository root run python scripts/replay_stage05b.py --prepare-only
+T {python scripts/replay_stage05b.py --stage 05c --scene plus9 --prepare-only   (or use --stage 05b)
 Simulate in Xschem to compare both traces and spectra over the final 2 ms.} 0 390 0 0 .28 .28 {}

@@ -8,26 +8,27 @@ from check_stage05b import BASE, CONFIG, WORK, bench, check
 from netlist_stage03 import regenerate
 
 
-def inputs(args, p, signals, model, gui=False):
+def inputs(args, p, signals, model, gui=False, *, extra_ms=0):
     """Retain the pad waveform alongside the actual loaded output."""
-    files, stop, nodes = rf.inputs(args, p, signals, model)
+    files, stop, nodes = rf.inputs(args, p, signals, model, extra_ms=extra_ms)
     files = {k.replace("stage05_", "stage05b_"): v for k, v in files.items()}
     nodes.append("filtered")
     body = files["stage05b_control.inc"].replace("v(audio)", "v(audio) v(filtered)")
     if gui:
         body = body.replace("tran 10n ", "tran 15.2587890625n ")
         body = body.replace("time.dat", "receiver_stage05b_time.dat")
-        body = body.replace(".endc", plots(p, signals) + "\n.endc")
+        body = body.replace(".endc", plots(p, signals, extra_ms) + "\n.endc")
     files["stage05b_control.inc"] = body
     files["circuit.spice"] = BASE.read_text()
     return files, stop, nodes
 
 
-def setup(args, gui=False):
+def setup(args, gui=False, *, overrides=None, extra_ms=0):
     p, signals, station = rf.settings(args)
     p.update(CONFIG)
+    p.update(overrides or {})
     model = bench.resolve_models(args.raw_models, args.pdk_library)
-    files, stop, nodes = inputs(args, p, signals, model, gui)
+    files, stop, nodes = inputs(args, p, signals, model, gui, extra_ms=extra_ms)
     return p, signals, station, model, files, stop, nodes
 
 
@@ -54,17 +55,19 @@ let filtered_dbuv = db(1e6*mag(after)+1e-14)
 plot pad_dbuv filtered_dbuv xlimit 450 20200"""
 
 
-def plots(p, signals):
-    """GUI only. Keep 2**17 samples starting at 0.5 ms."""
+def plots(p, signals, extra_ms=0):
+    """GUI only. Keep the final 2**17 samples of the 65.536 MHz grid."""
+    start = 32768 + 65536*extra_ms
+    end = start + 131071
     dial = p["FTARGET"] - p["F0"]
     high = max([dial] + [signals["FC_"+k] for k in bench.STATIONS if signals["A_"+k]])
     head = """plot v(pad) xlimit 0 100u
 linearize v(src) v(ant) v(xic1.xcore.mix_out) v(xic1.if_out) v(audio) v(filtered)
 """
-    slices = """let emf = v(src)[32768,163839]
-let tank_rf = v(ant)[32768,163839]
-let mixer = v(xic1.xcore.mix_out)[32768,163839]
-let ifsig = v(xic1.if_out)[32768,163839]
+    slices = f"""let emf = v(src)[{start},{end}]
+let tank_rf = v(ant)[{start},{end}]
+let mixer = v(xic1.xcore.mix_out)[{start},{end}]
+let ifsig = v(xic1.if_out)[{start},{end}]
 let mixer = mixer - mean(mixer)
 let ifsig = ifsig - mean(ifsig)"""
     spectra = f"""let emf_db = db(mag(emf)+1e-20)
@@ -73,7 +76,7 @@ let mix_db = db(mag(mixer)+1e-20)
 let if_db = db(mag(ifsig)+1e-20)
 plot emf_db loop_db xlimit {dial-60000:g} {high+60000:g}
 plot mix_db if_db xlimit 400k 510k"""
-    return head + audio_plots(32768, 163839, slices, " emf tank_rf mixer ifsig", spectra)
+    return head + audio_plots(start, end, slices, " emf tank_rf mixer ifsig", spectra)
 
 
 def analyze(data, args, p, signals, station, stop):
@@ -103,30 +106,36 @@ def run(args):
     if args.analysis == "ac":
         check(args)
         return
+    return receiver(args, WORK, analyze)
+
+
+def receiver(args, root, measure, *, overrides=None, extra_ms=0, title="Stage 05B"):
+    """One physical board for 05B and 05C, with distinct result directories."""
     gui = args.prepare_only or args.read_gui
-    p, signals, station, model, files, stop, nodes = setup(args, gui)
+    p, signals, station, model, files, stop, nodes = setup(
+        args, gui, overrides=overrides, extra_ms=extra_ms)
     if gui:
         files.pop("circuit.spice")
     if args.prepare_only:
         for name, contents in files.items():
             (bench.GUI / name).write_text(contents)
-        print(f"Prepared {args.case}. Netlist and simulate receiver_stage05b_tb.sch "
+        print(f"Prepared {title} {args.case}. Netlist and simulate receiver_stage05b_tb.sch "
               "with -N receiver_stage05b_gui.spice in Xschem.")
         return
     if args.read_gui:
         path = rf.read_gui(bench.GUI, files, nodes, BASE, stage="stage05b")
-        work = WORK / "gui" / args.case
+        work = root / "gui" / args.case
         meta = {"source": "Xschem", "models": {k: v for k, v in model.items() if k != "path"}}
     else:
         work, _, _, meta = rf.lo.simulate_files(
-            args, files, nodes, stop, model, WORK, "stage05b_params.inc")
+            args, files, nodes, stop, model, root, "stage05b_params.inc")
         path = work / "time.dat"
     data = np.loadtxt(path, skiprows=1)
-    result = analyze(data, args, p, signals, station, stop)
+    result = measure(data, args, p, signals, station, stop)
     result["simulation"] = meta
     bench.dump(work / "result.json", result)
     from plot_stage05b import comparison
-    comparison(data, result, work / "receiver.svg")
+    comparison(data, result, work / "receiver.svg", title=title)
     for key, label in (("raw_audio", "Pad"), ("audio", "Filtered")):
         a = result[key]
         other = a.get("strongest_other")

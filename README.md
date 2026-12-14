@@ -2,6 +2,10 @@
 
 An open-source TinyTapeout receiver project with a MOS receiver on chip and tuned passive components off chip. We are building and verifying it in stages.
 
+**Stage 05C retunes the three IF transformers and compensates the audio response.** The six-pin chip and board wiring stay unchanged. [Compare both measurement windows](docs/stage05c/README.md) or [listen to the saved results and try the short VM checks](docs/stage05c/running.md). Stage 05C uses the same [Xschem board](xschem/receiver_stage05b_tb.sch) as 05B, with its own [component values](config/stage05c.json).
+
+![Equal-strength interference before and after retuning](docs/stage05c/margins.svg)
+
 **Stage 05B tests a fourth-order audio filter on the board.** The six-pin receiver stays intact. [Explore the filter in Xschem](docs/stage05b/running.md) using a short replay of measured pad signals, or run the complete receiver. [Compare the measured pad with the filtered output](docs/stage05b/README.md) for neighbors at ±9 and ±10 kHz.
 
 **Stage 05 connects a tuned ferrite antenna to the six-pin receiver.** The RF capacitor and the external LO tank follow one dial from 530 to 1800 kHz. Open the [short VM guide](docs/stage05/running.md), [circuit and measurements](docs/stage05/README.md) or [editable Xschem board](xschem/receiver_stage05_tb.sch). To explore without a simulator, open [dial.html](docs/stage05/dial.html) locally in a browser.
@@ -43,4 +47,4 @@ This requires ngspice on PATH. Use `--pdk-library` for your installed SKY130A li
 
 The audio output carries a DC bias and is intended for a **high-impedance amplifier input**, not an 8 Ω speaker. There is no AGC yet. Stages 01/02 use ideal on-chip R/C. Stage 03 instantiates PDK devices; area, variation, segmented layout, extracted parasitics and shuttle compatibility still require signoff.
 
-The Stage 05B experiment is on `stage/05b-audio-filter`, based on `stage/05-rf-integration`. Keep the stage branches after merging.
+Stage 05B merged into Stage 05 through PR #6. PR #5 brought both into `main`. Stage 05C starts from that merge on `stage/05c-if-selectivity`. Keep the stage branches after merging.
