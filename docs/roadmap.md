@@ -1,6 +1,6 @@
 # Receiver stages and retained history
 
-Keep each stage branch after merging. Stage 01 and Stage 02 were merged through PR #1 and PR #2. PR #3 merged Stage 03d. Its controlled-LO bench remains on `stage/03-gain-bias`. PR #4 merged the physical oscillator experiment on `stage/04-local-oscillator`. PR #6 merged Stage 05B into Stage 05 on `stage/05-rf-integration`. PR #5 merged both into `main`. PR #7 merged Stage 05C from `stage/05c-if-selectivity`. Stage 05D uses `stage/05d-agc`. Stage 05E builds on it in `stage/05e-agc-margins`, followed by the full radio in `stage/05e-receiver`.
+Keep each stage branch after merging. Stage 01 and Stage 02 were merged through PR #1 and PR #2. PR #3 merged Stage 03d. Its controlled-LO bench remains on `stage/03-gain-bias`. PR #4 merged the physical oscillator experiment on `stage/04-local-oscillator`. PR #6 merged Stage 05B into Stage 05 on `stage/05-rf-integration`. PR #5 merged both into `main`. PR #7 merged Stage 05C from `stage/05c-if-selectivity`. Stage 05D uses `stage/05d-agc`. Stage 05E builds on it in `stage/05e-agc-margins`, followed by the full radio in `stage/05e-receiver`. PRs #10, #9 and #8 merged these in order. The schematic baseline is on `stage/05f-receiver-freeze`.
 
 | Stage | Goal and evidence required before moving on |
 |---|---|
@@ -14,7 +14,8 @@ Keep each stage branch after merging. Stage 01 and Stage 02 were merged through 
 | 05D — gain control | [IF automatic gain control](stage05d/README.md) with level steps, modulation checks, receiver overload and interference measurements. |
 | 05E — AGC margins | [Revised bias and feedback](stage05e/README.md), cold distortion, gain, leakage sensitivity and small-signal IF noise. |
 | 05E — receiver | [Full receiver with revised AGC](stage05e/receiver/README.md). Compare early and late audio, loaded IF, neighbors on both sides and selected process, supply and temperature points. |
-| Next — verify margins | Improve pre-detector selectivity against stronger neighbors 9 kHz away. Check the optional audio capacitors, IF alignment and loaded gain on the bench. Check AGC startup, noise, leakage, mismatch and sustained fades before committing to layout. |
+| 05F — schematic freeze | [Six-pin reference and verification](stage05f/README.md). Adopt two external audio capacitors. Preserve the 05E core, the three Mini-Kits IF transformers and their wiring. Keep the stronger-neighbor misses visible. |
+| Next decision | Choose a separate discrete bench experiment or a Magic floorplan study. Use 05F as the reference for either. Before committing to silicon, check the large passives, alignment, startup, noise, leakage, mismatch and device stress. |
 | 06 — layout and tapeout | Shuttle-specific wrapper, Magic placement/routing, DRC, Netgen LVS, extraction, post-layout simulations, terminal stress and final pin/area/power checks; then real GDS/LEF and submission metadata. |
 
 The minimum practical area is the goal, with four tiles as the user's ceiling. Stage 03d's planning estimate is about 54,800 µm², leaving about 20,400 µm² against the existing four-tile planning rectangle. This is not a demonstrated layout fit; the current estimate does not support one or two tiles. The [Stage 04 estimate](stage04/README.md) including the oscillator is 58,986 µm². The Stage 05 antenna and shunt are external. The Stage 05E estimate is about 71,033 µm² including the AGC, leaving about 4,117 µm² of planning headroom.

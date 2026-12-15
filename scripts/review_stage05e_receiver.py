@@ -51,27 +51,34 @@ def collect(name, options=(), *, gui=False, trial=False):
     sim.bench.dump(folder / f"{name}.json", record)
 
 
-def read(folder, *, trial=False):
-    """Reject stale 05D data and mislabelled cases before comparing their performance."""
+def validate(name, r, *, trial=False):
+    """Check one full receiver record, including records from the Xschem GUI."""
     def same_values(saved, expected):
         return saved.keys() == expected.keys() and all(
             np.isclose(saved[k], v, atol=0, rtol=1e-12) for k, v in expected.items())
 
+    args = sim.arguments(CASES[name].split())
+    p, signals, station = sim.radio.rf.settings(args)
+    p.update(sim.radio.board.CONFIG)
+    p.update(sim.radio.selectivity.overrides(False))
+    if trial:
+        p.update(sim.TRIAL_FILTER)
+    if (r["variant"] != "agc_s5e" or r["selected"] != station or r["case"] != args.case
+            or r.get("trial_filter") != (sim.TRIAL_FILTER if trial else None)
+            or not same_values(r["signals"], signals) or not same_values(r["params"], p)
+            or r["corner"] != args.corner
+            or r["profile"] != args.profile or r["window_start_ms"] != 1.5+args.delay_ms):
+        raise ValueError(f"Unexpected configuration for {name}")
+
+
+def read(folder, *, trial=False, names=None):
+    """Reject stale 05D data and mislabelled cases before comparing their performance."""
+    if names is None:
+        names = TRIAL_CASES if trial else CASES
     records = {}
-    for name in TRIAL_CASES if trial else CASES:
+    for name in names:
         r = json.loads((folder / f"{name}.json").read_text())
-        args = sim.arguments(CASES[name].split())
-        p, signals, station = sim.radio.rf.settings(args)
-        p.update(sim.radio.board.CONFIG)
-        p.update(sim.radio.selectivity.overrides(False))
-        if trial:
-            p.update(sim.TRIAL_FILTER)
-        if (r["variant"] != "agc_s5e" or r["selected"] != station or r["case"] != args.case
-                or r.get("trial_filter") != (sim.TRIAL_FILTER if trial else None)
-                or not same_values(r["signals"], signals) or not same_values(r["params"], p)
-                or r["corner"] != args.corner
-                or r["profile"] != args.profile or r["window_start_ms"] != 1.5+args.delay_ms):
-            raise ValueError(f"Unexpected configuration for {name}")
+        validate(name, r, trial=trial)
         records[name] = r
     return records
 
