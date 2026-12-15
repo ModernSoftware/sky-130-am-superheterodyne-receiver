@@ -64,6 +64,8 @@ python scripts/run_stage05d.py --analysis receiver --emf-uv 6 --prepare-only --p
 python scripts/run_stage05d.py --analysis receiver --emf-uv 6 --read-gui --pdk-library "$pdk"
 ```
 
+Netlist and simulate from **receiver_stage05d_tb.sch**. Return to that top sheet after exploring the hierarchy. Netlisting from a child can replace the GUI deck with just that cell, which invalidates readback. A completed batch run is independent. [The 7.5 ms strong-station result](../stage05e/README.md) is archived for review without a rerun.
+
 In the GUI, netlist and simulate before closing. Follow **IC1 → XCORE → XIF → XAGC**. The two additional traces are the control voltage and the isolated IF. Compare the blue filtered audio with the red pad trace over 1.5–3.5 ms. The report also retains the earlier 0.5–2.5 ms measurements. The first 3.5 ms include AGC attack.
 
 To run in batch, replace `--prepare-only` with `--reuse` and skip the GUI and readback. Reuse requires matching input files, models and ngspice version. For a later observation in batch, add `--delay-ms 4` to the receiver or AM fixture. This adds simulation time. A failed receiver or step screen exits nonzero **after** saving the measurements.

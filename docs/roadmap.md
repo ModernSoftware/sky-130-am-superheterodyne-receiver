@@ -1,6 +1,6 @@
 # Receiver stages and retained history
 
-Keep each stage branch after merging. Stage 01 and Stage 02 were merged through PR #1 and PR #2. PR #3 merged Stage 03d. Its controlled-LO bench remains on `stage/03-gain-bias`. PR #4 merged the physical oscillator experiment on `stage/04-local-oscillator`. PR #6 merged Stage 05B into Stage 05 on `stage/05-rf-integration`. PR #5 merged both into `main`. PR #7 merged Stage 05C from `stage/05c-if-selectivity`. Stage 05D uses `stage/05d-agc`.
+Keep each stage branch after merging. Stage 01 and Stage 02 were merged through PR #1 and PR #2. PR #3 merged Stage 03d. Its controlled-LO bench remains on `stage/03-gain-bias`. PR #4 merged the physical oscillator experiment on `stage/04-local-oscillator`. PR #6 merged Stage 05B into Stage 05 on `stage/05-rf-integration`. PR #5 merged both into `main`. PR #7 merged Stage 05C from `stage/05c-if-selectivity`. Stage 05D uses `stage/05d-agc`. Stage 05E builds on it in `stage/05e-agc-margins`, followed by the full radio in `stage/05e-receiver`.
 
 | Stage | Goal and evidence required before moving on |
 |---|---|
@@ -12,10 +12,12 @@ Keep each stage branch after merging. Stage 01 and Stage 02 were merged through 
 | 05B — audio filtering | [External Sallen-Key filter](stage05b/README.md) with the loaded audio pad, equal-strength neighbors at ±9 and ±10 kHz and a +20 dB blocker. Check the remaining 5.5 kHz beat before moving to IF selectivity and automatic gain control. |
 | 05C — selectivity | [Three-can IF retune and audio compensation](stage05c/README.md). Compare both signs at 9 and 10 kHz, settling, a +20 dB blocker and 4 kHz reception. Check alignment and component sensitivity before hardware selection. |
 | 05D — gain control | [IF automatic gain control](stage05d/README.md) with level steps, modulation checks, receiver overload and interference measurements. |
-| Next — verify margins | Check AGC startup, bias and leakage across process, supply, temperature and mismatch. Exercise strong adjacent signals on both sides and during fades. Confirm that the gain range and area justify the loop before committing to layout. |
+| 05E — AGC margins | [Revised bias and feedback](stage05e/README.md), cold distortion, gain, leakage sensitivity and small-signal IF noise. |
+| 05E — receiver | [Full receiver with revised AGC](stage05e/receiver/README.md). Compare early and late audio, loaded IF, neighbors on both sides and selected process, supply and temperature points. |
+| Next — verify margins | Improve pre-detector selectivity against stronger neighbors 9 kHz away. Check the optional audio capacitors, IF alignment and loaded gain on the bench. Check AGC startup, noise, leakage, mismatch and sustained fades before committing to layout. |
 | 06 — layout and tapeout | Shuttle-specific wrapper, Magic placement/routing, DRC, Netgen LVS, extraction, post-layout simulations, terminal stress and final pin/area/power checks; then real GDS/LEF and submission metadata. |
 
-The minimum practical area is the goal, with four tiles as the user's ceiling. Stage 03d's planning estimate is about 54,800 µm², leaving about 20,400 µm² against the existing four-tile planning rectangle. This is not a demonstrated layout fit; the current estimate does not support one or two tiles. The [Stage 04 estimate](stage04/README.md) including the oscillator is 58,986 µm². The Stage 05 antenna and shunt are external. The Stage 05D estimate is about 70,994 µm² including the AGC, leaving just 4,156 µm² of planning headroom.
+The minimum practical area is the goal, with four tiles as the user's ceiling. Stage 03d's planning estimate is about 54,800 µm², leaving about 20,400 µm² against the existing four-tile planning rectangle. This is not a demonstrated layout fit; the current estimate does not support one or two tiles. The [Stage 04 estimate](stage04/README.md) including the oscillator is 58,986 µm². The Stage 05 antenna and shunt are external. The Stage 05E estimate is about 71,033 µm² including the AGC, leaving about 4,117 µm² of planning headroom.
 
 No negative supply or separate virtual-ground pin is needed. The six analog connections remain RF, the LO/tank interface, audio and three IF nodes. Supplies are separate. The new external RF coupling capacitor uses the existing RF pin; moving other internal capacitors outside generally requires access to their internal nodes.
 
