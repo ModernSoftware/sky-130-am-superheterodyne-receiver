@@ -1,0 +1,1494 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4000" height="2720" viewBox="0 0 4000 2720">
+<title>05F • Full AM receiver</title>
+<g transform="translate(0 0)">
+<rect x="0" y="0" width="2000" height="1360" rx="0" fill="#fffefa" stroke="none"/>
+<rect x="18" y="18" width="1964" height="1324" rx="0" fill="none" stroke="#c3d1d6"/>
+<path d="M55 112L1950 112" fill="none" stroke="#c3d1d6" stroke-width="1.6"/>
+<path d="M100 335L100 399" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M100 287L100 230" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M100 230L165 230" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M408 230L787 230" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M445 385L445 409" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M555 385L555 409" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M676 385L676 409" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M875 230L909 230" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M909 230L909 275" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M909 335L909 640" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M909 640L1170 640" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M96 748L451 748" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M96 875L96 899" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M211 875L211 899" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M118 995L328 995" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M118 940L118 929" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M118 1105L118 1129" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M328 1105L328 1129" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M511 748L540 748" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M605 748L635 748" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M635 748L635 889" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M700 774L700 750" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M700 1004L700 1028" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M700 854L700 924" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M660 814L635 814" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M635 814L635 964" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M635 964L660 964" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M850 774L850 750" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M850 1004L850 1028" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M850 854L850 924" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M810 814L785 814" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M785 814L785 964" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M785 964L810 964" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M700 889L785 889" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M635 748L635 675" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M758 675L758 889" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M850 889L903 889" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M903 889L903 1125" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M903 1125L710 1125" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M540 1125L525 1125" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M525 1125L525 748" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1004 889L1035 889" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1035 889L1035 1010" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1035 1010L1075 1010" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1006 1040L1006 1064" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1140 895L1140 871" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1140 1125L1140 1149" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1140 975L1140 1045" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1100 935L1075 935" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1075 935L1075 1085" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1075 1085L1100 1085" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1300 895L1300 871" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1300 1125L1300 1149" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1300 975L1300 1045" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1260 935L1235 935" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1235 935L1235 1085" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1235 1085L1260 1085" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1140 1010L1235 1010" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1168 1010L1168 830" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1168 830L986 830" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M986 830L986 160" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M986 160L1150 160" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1300 1010L1362 1010" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1362 1010L1362 807" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1362 807L1043 807" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1043 807L1043 200" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1043 200L1440 200" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1220 440L1220 360" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1720 440L1720 360" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1220 360L1720 360" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1380 440L1380 410" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1560 440L1560 410" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1380 410L1560 410" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1560 334L1560 410" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1220 256L1220 232" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1560 256L1560 232" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1220 520L1220 560" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1220 560L1380 560" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1380 560L1380 520" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1560 520L1560 560" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1560 560L1720 560" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1720 560L1720 520" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1180 480L1150 480" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1150 480L1150 160" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1150 160L1500 160" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1500 160L1500 480" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1500 480L1520 480" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1420 480L1440 480" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1440 480L1440 200" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1440 200L1790 200" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1790 200L1790 480" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1790 480L1760 480" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1300 560L1300 600" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1300 680L1300 710" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1300 710L1470 710" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1640 560L1640 600" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1640 680L1640 710" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1640 710L1470 710" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1260 640L1170 640" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1170 640L1170 780" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1170 780L1230 780" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1364 780L1750 780" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1750 780L1750 640" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1750 640L1680 640" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1750 640L1895 640" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1790 540L1790 529" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1790 740L1790 764" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1895 740L1895 764" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1470 710L1470 885" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1470 965L1470 989" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1510 925L1610 925" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1580 925L1580 883" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1580 883L1650 883" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1650 883L1650 885" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1650 829L1650 815" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1650 965L1650 989" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1220 360L2000 360" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<text x="55" y="59" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="700" fill="#142f40">01    /    Antenna, local oscillator and RF mixer</text>
+<text x="55" y="91" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#476071">1.000 MHz dial     /     1.455 MHz high-side injection     /     455 kHz difference</text>
+<text x="1940" y="54" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#006a68">SKY130    /    AM RECEIVER</text>
+<text x="1940" y="86" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#476071">05F     •     SERVICE DRAWINGS</text>
+<text x="68" y="166" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#165891">01A     FERRITE ROD     /     DX SETTING</text>
+<circle cx="100" cy="311" r="24" fill="#fffefa" stroke="#165891" stroke-width="2"/>
+<text x="100" y="318" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="25" font-weight="400" fill="#165891">∿</text>
+<path d="M87 399L113 399" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M91 404L109 404" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M95 409L105 409" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(226.0 230.0) rotate(0)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-61.0 0H-24 M24 0H61.0" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="226.0" y="196.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">Rcoil</text>
+<text x="226.0" y="215.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">25.13 Ω</text>
+<path transform="translate(347.5 230.0) rotate(0)" d="M-32 0 a8 8 0 0 1 16 0 a8 8 0 0 1 16 0 a8 8 0 0 1 16 0 a8 8 0 0 1 16 0 M-60.5 0H-32 M32 0H60.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="347.5" y="196.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">Lant</text>
+<text x="347.5" y="215.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">240 µH</text>
+<path transform="translate(445.0 307.5) rotate(90)" d="M-5 -15V15 M5 -15V15 M-77.5 0H-5 M5 0H77.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="464.0" y="304.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">Cant</text>
+<text x="464.0" y="323.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">92.27 pF</text>
+<path d="M432 409L458 409" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M436 414L454 414" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M440 419L450 419" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(555.0 307.5) rotate(90)" d="M-5 -15V15 M5 -15V15 M-77.5 0H-5 M5 0H77.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="574.0" y="304.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">Cs</text>
+<text x="574.0" y="323.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">8 pF</text>
+<path d="M542 409L568 409" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M546 414L564 414" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M550 419L560 419" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(676.0 307.5) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-77.5 0H-24 M24 0H77.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="695.0" y="304.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">Ratt</text>
+<text x="695.0" y="323.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">100 MΩ</text>
+<path d="M663 409L689 409" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M667 414L685 414" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M671 419L681 419" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(831.0 230.0) rotate(0)" d="M-5 -15V15 M5 -15V15 M-44.0 0H-5 M5 0H44.0" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="831.0" y="196.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">CRF</text>
+<text x="831.0" y="215.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">10 nF</text>
+<rect x="879" y="275" width="60" height="60" rx="5" fill="#165891" stroke="none"/>
+<text x="909" y="311" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="white">A0</text>
+<text x="65" y="465" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#006a68">ANTENNA INPUT</text>
+<text x="65" y="494" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">The source represents induced EMF. The coil loss corresponds to Q = 60 at 1 MHz.</text>
+<text x="65" y="519" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">DX opens the shunt. LOCAL selects 10 kΩ. The RF and LO capacitors tune together.</text>
+<text x="70" y="637" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#165891">01B     EXTERNAL TANK</text>
+<path transform="translate(96.0 811.5) rotate(90)" d="M-5 -15V15 M5 -15V15 M-63.5 0H-5 M5 0H63.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="115.0" y="808.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">Ctune</text>
+<text x="115.0" y="827.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">114 pF</text>
+<path d="M83 899L109 899" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M87 904L105 904" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M91 909L101 909" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(211.0 811.5) rotate(90)" d="M-5 -15V15 M5 -15V15 M-63.5 0H-5 M5 0H63.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="230.0" y="808.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">Cboard</text>
+<text x="230.0" y="827.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">3 pF</text>
+<path d="M198 899L224 899" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M202 904L220 904" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M206 909L216 909" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(328.0 812.0) rotate(90)" d="M-32 0 a8 8 0 0 1 16 0 a8 8 0 0 1 16 0 a8 8 0 0 1 16 0 a8 8 0 0 1 16 0 M-64.0 0H-32 M32 0H64.0" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="347.0" y="809.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">Ltank</text>
+<text x="347.0" y="828.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">100 µH</text>
+<path transform="translate(328.0 935.5) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-59.5 0H-24 M24 0H59.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="347.0" y="932.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">Rloss</text>
+<text x="347.0" y="951.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">18.28 Ω</text>
+<path transform="translate(118.0 967.5) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-27.5 0H-24 M24 0H27.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="99.0" y="964.5" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">Rtop</text>
+<text x="99.0" y="983.5" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">4.7 kΩ</text>
+<path d="M105 929L131 929" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="118" y="921" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path transform="translate(118.0 1050.0) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-55.0 0H-24 M24 0H55.0" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="137.0" y="1047.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">Rbot</text>
+<text x="137.0" y="1066.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">4.7 kΩ</text>
+<path d="M105 1129L131 1129" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M109 1134L127 1134" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M113 1139L123 1139" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(328.0 1050.0) rotate(90)" d="M-5 -15V15 M5 -15V15 M-55.0 0H-5 M5 0H55.0" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="347.0" y="1047.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">Cby</text>
+<text x="347.0" y="1066.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">4.7 nF</text>
+<path d="M315 1129L341 1129" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M319 1134L337 1134" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M323 1139L333 1139" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<rect x="451" y="732" width="60" height="32" rx="5" fill="#165891" stroke="none"/>
+<text x="481" y="754" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="white">A1</text>
+<path transform="translate(572.5 748.0) rotate(0)" d="M-5 -15V15 M5 -15V15 M-32.5 0H-5 M5 0H32.5" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="572.5" y="714.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">C01</text>
+<text x="572.5" y="733.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">4 pF</text>
+<path transform="translate(700 814) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H28" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<circle cx="677" cy="814" r="5" fill="#fffefa" stroke="#142f40" stroke-width="2"/>
+<text x="713" y="810" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q01</text>
+<text x="713" y="828" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">P</text>
+<path transform="translate(700 964) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="713" y="960" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q02</text>
+<text x="713" y="978" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M687 750L713 750" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="700" y="742" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path d="M687 1028L713 1028" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M691 1033L709 1033" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M695 1038L705 1038" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(850 814) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H28" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<circle cx="827" cy="814" r="5" fill="#fffefa" stroke="#142f40" stroke-width="2"/>
+<text x="863" y="810" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q03</text>
+<text x="863" y="828" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">P</text>
+<path transform="translate(850 964) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="863" y="960" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q04</text>
+<text x="863" y="978" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M837 750L863 750" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="850" y="742" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path d="M837 1028L863 1028" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M841 1033L859 1033" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M845 1038L855 1038" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(696.5 675.0) rotate(0)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-61.5 0H-24 M24 0H61.5" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="696.5" y="641.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R01</text>
+<text x="696.5" y="660.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">4 MΩ</text>
+<path transform="translate(625.0 1125.0) rotate(0)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-85.0 0H-24 M24 0H85.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="625.0" y="1091.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R02</text>
+<text x="625.0" y="1110.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">82 kΩ</text>
+<path transform="translate(953.5 889.0) rotate(0)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-50.5 0H-24 M24 0H50.5" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="953.5" y="855.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R03</text>
+<text x="953.5" y="874.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">10 kΩ</text>
+<path transform="translate(1006.0 964.5) rotate(90)" d="M-5 -15V15 M5 -15V15 M-75.5 0H-5 M5 0H75.5" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="987.0" y="961.5" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">C02</text>
+<text x="987.0" y="980.5" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">500 fF</text>
+<path d="M993 1064L1019 1064" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M997 1069L1015 1069" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1001 1074L1011 1074" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1140 935) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H28" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<circle cx="1117" cy="935" r="5" fill="#fffefa" stroke="#142f40" stroke-width="2"/>
+<text x="1153" y="931" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q13</text>
+<text x="1153" y="949" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">P</text>
+<path transform="translate(1140 1085) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1153" y="1081" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q14</text>
+<text x="1153" y="1099" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M1127 871L1153 871" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="1140" y="863" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path d="M1127 1149L1153 1149" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1131 1154L1149 1154" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1135 1159L1145 1159" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1300 935) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H28" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<circle cx="1277" cy="935" r="5" fill="#fffefa" stroke="#142f40" stroke-width="2"/>
+<text x="1313" y="931" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q15</text>
+<text x="1313" y="949" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">P</text>
+<path transform="translate(1300 1085) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1313" y="1081" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q16</text>
+<text x="1313" y="1099" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M1287 871L1313 871" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="1300" y="863" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path d="M1287 1149L1313 1149" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1291 1154L1309 1154" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1295 1159L1305 1159" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="1056" y="149" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#a34b12">LO A</text>
+<text x="1056" y="190" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#a34b12">LO B</text>
+<path transform="translate(1220 480) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1233" y="476" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q05</text>
+<text x="1233" y="494" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path transform="translate(1380 480) scale(1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1367" y="476" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q06</text>
+<text x="1367" y="494" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path transform="translate(1560 480) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1573" y="476" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q07</text>
+<text x="1573" y="494" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path transform="translate(1720 480) scale(1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1707" y="476" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q08</text>
+<text x="1707" y="494" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path transform="translate(1220.0 308.0) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-52.0 0H-24 M24 0H52.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1239.0" y="305.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R04</text>
+<text x="1239.0" y="324.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">100 kΩ</text>
+<path transform="translate(1560.0 295.0) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-39.0 0H-24 M24 0H39.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1579.0" y="292.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R05</text>
+<text x="1579.0" y="311.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">100 kΩ</text>
+<path d="M1207 232L1233 232" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="1220" y="224" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path d="M1547 232L1573 232" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="1560" y="224" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path transform="translate(1300 640) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1313" y="636" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q09</text>
+<text x="1313" y="654" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path transform="translate(1640 640) scale(1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1627" y="636" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q10</text>
+<text x="1627" y="654" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path transform="translate(1297.0 780.0) rotate(0)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-67.0 0H-24 M24 0H67.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1297.0" y="746.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R06</text>
+<text x="1297.0" y="765.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">1 MΩ</text>
+<path transform="translate(1790.0 590.0) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-50.0 0H-24 M24 0H50.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1809.0" y="587.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R07</text>
+<text x="1809.0" y="606.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">20 kΩ</text>
+<path d="M1777 529L1803 529" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="1790" y="521" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path transform="translate(1790.0 690.0) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-50.0 0H-24 M24 0H50.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1809.0" y="687.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R08</text>
+<text x="1809.0" y="706.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">20 kΩ</text>
+<path d="M1777 764L1803 764" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1781 769L1799 769" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1785 774L1795 774" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1895.0 690.0) rotate(90)" d="M-5 -15V15 M5 -15V15 M-50.0 0H-5 M5 0H50.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1914.0" y="687.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">C03</text>
+<text x="1914.0" y="706.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">5 pF</text>
+<path d="M1882 764L1908 764" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1886 769L1904 769" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1890 774L1900 774" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1470 925) scale(1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1457" y="921" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q12</text>
+<text x="1457" y="939" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M1457 989L1483 989" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1461 994L1479 994" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1465 999L1475 999" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1650 925) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1663" y="921" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q11</text>
+<text x="1663" y="939" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path transform="translate(1650.0 856.0) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-27.0 0H-24 M24 0H27.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1669.0" y="853.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R09</text>
+<text x="1669.0" y="872.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">360 kΩ</text>
+<path d="M1637 815L1663 815" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="1650" y="807" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path d="M1637 989L1663 989" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1641 994L1659 994" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1645 999L1655 999" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="1810" y="348" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#006a68">MIX OUT    →    02</text>
+<text x="1437" y="1078" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#006a68">01C     SWITCHING QUAD</text>
+<text x="1437" y="1107" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">Two clock buffers provide complementary phases.</text>
+<text x="1437" y="1132" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">The selected IF signal leaves the left load.</text>
+<text x="1437" y="1157" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">Trace MIX OUT into sheet 02.</text>
+<text x="62" y="1205" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#006a68">READING THE SET</text>
+<text x="62" y="1234" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">Dots join wires. Crossings without dots are insulated. Blue devices are external. A0–A5 are analog pad paths. N bodies and resistor substrates go to ground, P bodies to VDD.</text>
+<path d="M52 1285L1940 1285" fill="none" stroke="#c3d1d6" stroke-width="1.4"/>
+<text x="52" y="1319" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">Nominal 1.8 V supply     •     Q references identify MOS instances     •     All resistor and capacitor values are nominal.</text>
+<text x="1940" y="1319" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#006a68">05F   /   1 of 4</text>
+<circle cx="118" cy="995" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="211" cy="748" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="328" cy="748" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="328" cy="995" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="445" cy="230" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="525" cy="748" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="555" cy="230" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="635" cy="748" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="635" cy="814" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="676" cy="230" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="700" cy="889" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="758" cy="889" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="785" cy="889" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="850" cy="889" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="903" cy="889" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1006" cy="889" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1075" cy="1010" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1140" cy="1010" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1150" cy="160" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1168" cy="1010" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1170" cy="640" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1220" cy="360" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1235" cy="1010" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1300" cy="560" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1300" cy="1010" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1440" cy="200" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1470" cy="710" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1560" cy="410" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1580" cy="925" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1640" cy="560" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1650" cy="883" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1720" cy="360" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1750" cy="640" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1790" cy="640" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+</g>
+<g transform="translate(2000 0)">
+<rect x="0" y="0" width="2000" height="1360" rx="0" fill="#fffefa" stroke="none"/>
+<rect x="18" y="18" width="1964" height="1324" rx="0" fill="none" stroke="#c3d1d6"/>
+<path d="M245 112L1950 112" fill="none" stroke="#c3d1d6" stroke-width="1.6"/>
+<path d="M432 512L432 536" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M518 477L518 536" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M960 512L960 536" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1046 477L1046 536" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1550 512L1550 536" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1636 477L1636 536" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M432 292L432 177" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M432 177L745 177" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M881 177L960 177" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M960 177L960 292" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M960 177L1368 177" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M1550 292L1550 177" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M1550 177L1915 177" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M560 354L560 378" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M657 354L657 378" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M742 354L742 378" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1167 354L1167 378" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1279 354L1279 378" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1368 354L1368 378" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1700 354L1700 378" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1800 354L1800 378" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1915 354L1915 378" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M0 360L78 360" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M78 360L78 888" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M78 888L125 888" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M251 888L396 888" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M436 776L436 848" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M436 696L436 672" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M436 928L436 952" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M436 812L496 812" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M496 812L496 583" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M496 583L297 583" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M297 583L297 528" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M297 468L297 402" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M297 402L305 402" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M275 888L275 1088" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M275 1088L363 1088" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M470 1088L496 1088" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M496 1088L496 812" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1046 327L1123 327" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M1123 327L1123 572" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M1123 572L829 572" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M829 572L829 654" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M829 809L829 888" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M829 888L1046 888" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M1086 776L1086 848" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1086 696L1086 672" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1086 1010L1086 1034" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1086 812L1190 812" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M1190 812L1330 812" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M1390 812L1440 812" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M1440 812L1440 584" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M1440 476L1440 220" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M1440 220L1550 220" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M915 888L915 1088" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M915 1088L1008 1088" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1134 1088L1190 1088" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1190 1088L1190 812" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1190 1088L1190 1162" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M1190 1162L97 1162" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M97 1162L97 1360" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M396 736L369 736" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M369 736L369 640" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M369 640L1860 640" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M1046 736L1018 736" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M1018 736L1018 640" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M1624 760L1624 736" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1624 1031L1624 1055" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1624 881L1624 951" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1584 991L1540 991" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1540 991L1540 912" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1540 912L1624 912" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1624 912L1750 912" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1750 912L1750 991" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1750 991L1820 991" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1860 771L1860 747" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1860 1031L1860 1055" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1860 851L1860 951" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1820 811L1790 811" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M1790 811L1790 884" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M1790 884L1860 884" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M1860 640L1924 640" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M1924 640L1924 884" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M1924 884L1860 884" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M1924 884L1924 1228" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M1924 1228L170 1228" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M170 1228L170 1360" fill="none" stroke="#714284" stroke-width="2.5"/>
+<text x="245" y="59" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="700" fill="#142f40">02    /    The 455 kHz network and its bias source</text>
+<text x="245" y="91" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#476071">External components in blue     /     dots mark the start of each winding     /     NC terminals stay open</text>
+<text x="1940" y="54" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#006a68">SKY130    /    AM RECEIVER</text>
+<text x="1940" y="86" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#476071">05F     •     SERVICE DRAWINGS</text>
+<rect x="397" y="311" width="155" height="182" rx="6" fill="none" stroke="#c3d1d6"/>
+<text x="416" y="252" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#165891">T1   /   42IF104</text>
+<path d="M432 322 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20" fill="none" stroke="#165891" stroke-width="2.6"/>
+<path d="M518 362 a10 10 0 0 0 0 20 a10 10 0 0 0 0 20 a10 10 0 0 0 0 20 a10 10 0 0 0 0 20" fill="none" stroke="#165891" stroke-width="2.6"/>
+<path d="M472 323L472 481" fill="none" stroke="#165891" stroke-width="3"/>
+<path d="M478 323L478 481" fill="none" stroke="#165891" stroke-width="3"/>
+<path d="M432 292L432 322" fill="none" stroke="#165891" stroke-width="2.2"/>
+<path d="M432 512L432 482" fill="none" stroke="#165891" stroke-width="2.2"/>
+<path d="M518 327L518 362" fill="none" stroke="#165891" stroke-width="2.2"/>
+<path d="M518 477L518 442" fill="none" stroke="#165891" stroke-width="2.2"/>
+<path d="M367 402L432 402" fill="none" stroke="#165891" stroke-width="2.2"/>
+<circle cx="451" cy="320" r="4" fill="#165891" stroke="none" stroke-width="2"/>
+<circle cx="500" cy="344" r="4" fill="#165891" stroke="none" stroke-width="2"/>
+<text x="412" y="304" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="700" fill="#165891">1</text>
+<text x="375" y="393" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="700" fill="#165891">2</text>
+<text x="411" y="511" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="700" fill="#165891">3</text>
+<text x="528" y="340" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="700" fill="#165891">4</text>
+<text x="528" y="476" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="700" fill="#165891">6</text>
+<path d="M419 536L445 536" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M423 541L441 541" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M427 546L437 546" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M505 536L531 536" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M509 541L527 541" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M513 546L523 546" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<circle cx="518" cy="327" r="4" fill="#fffefa" stroke="#165891" stroke-width="2"/>
+<text x="530" y="303" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" fill="#165891">NC</text>
+<rect x="925" y="311" width="155" height="182" rx="6" fill="none" stroke="#c3d1d6"/>
+<text x="976" y="252" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#165891">T2   /   42IF106</text>
+<path d="M960 322 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20" fill="none" stroke="#165891" stroke-width="2.6"/>
+<path d="M1046 362 a10 10 0 0 0 0 20 a10 10 0 0 0 0 20 a10 10 0 0 0 0 20 a10 10 0 0 0 0 20" fill="none" stroke="#165891" stroke-width="2.6"/>
+<path d="M1000 323L1000 481" fill="none" stroke="#165891" stroke-width="3"/>
+<path d="M1006 323L1006 481" fill="none" stroke="#165891" stroke-width="3"/>
+<path d="M960 292L960 322" fill="none" stroke="#165891" stroke-width="2.2"/>
+<path d="M960 512L960 482" fill="none" stroke="#165891" stroke-width="2.2"/>
+<path d="M1046 327L1046 362" fill="none" stroke="#165891" stroke-width="2.2"/>
+<path d="M1046 477L1046 442" fill="none" stroke="#165891" stroke-width="2.2"/>
+<path d="M895 402L960 402" fill="none" stroke="#165891" stroke-width="2.2"/>
+<circle cx="979" cy="320" r="4" fill="#165891" stroke="none" stroke-width="2"/>
+<circle cx="1028" cy="344" r="4" fill="#165891" stroke="none" stroke-width="2"/>
+<text x="940" y="304" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="700" fill="#165891">1</text>
+<text x="903" y="393" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="700" fill="#165891">2</text>
+<text x="939" y="511" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="700" fill="#165891">3</text>
+<text x="1056" y="340" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="700" fill="#165891">4</text>
+<text x="1056" y="476" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="700" fill="#165891">6</text>
+<path d="M947 536L973 536" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M951 541L969 541" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M955 546L965 546" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1033 536L1059 536" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1037 541L1055 541" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1041 546L1051 546" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<circle cx="895" cy="402" r="4" fill="#fffefa" stroke="#165891" stroke-width="2"/>
+<text x="885" y="407" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" fill="#165891">NC</text>
+<rect x="1515" y="311" width="155" height="182" rx="6" fill="none" stroke="#c3d1d6"/>
+<text x="1566" y="252" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#165891">T3   /   42IF104</text>
+<path d="M1550 322 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20" fill="none" stroke="#165891" stroke-width="2.6"/>
+<path d="M1636 362 a10 10 0 0 0 0 20 a10 10 0 0 0 0 20 a10 10 0 0 0 0 20 a10 10 0 0 0 0 20" fill="none" stroke="#165891" stroke-width="2.6"/>
+<path d="M1590 323L1590 481" fill="none" stroke="#165891" stroke-width="3"/>
+<path d="M1596 323L1596 481" fill="none" stroke="#165891" stroke-width="3"/>
+<path d="M1550 292L1550 322" fill="none" stroke="#165891" stroke-width="2.2"/>
+<path d="M1550 512L1550 482" fill="none" stroke="#165891" stroke-width="2.2"/>
+<path d="M1636 327L1636 362" fill="none" stroke="#165891" stroke-width="2.2"/>
+<path d="M1636 477L1636 442" fill="none" stroke="#165891" stroke-width="2.2"/>
+<path d="M1485 402L1550 402" fill="none" stroke="#165891" stroke-width="2.2"/>
+<circle cx="1569" cy="320" r="4" fill="#165891" stroke="none" stroke-width="2"/>
+<circle cx="1618" cy="344" r="4" fill="#165891" stroke="none" stroke-width="2"/>
+<text x="1530" y="304" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="700" fill="#165891">1</text>
+<text x="1493" y="393" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="700" fill="#165891">2</text>
+<text x="1529" y="511" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="700" fill="#165891">3</text>
+<text x="1646" y="340" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="700" fill="#165891">4</text>
+<text x="1646" y="476" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="700" fill="#165891">6</text>
+<path d="M1537 536L1563 536" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1541 541L1559 541" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1545 546L1555 546" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1623 536L1649 536" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1627 541L1645 541" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1631 546L1641 546" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<circle cx="1485" cy="402" r="4" fill="#fffefa" stroke="#165891" stroke-width="2"/>
+<text x="1475" y="407" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" fill="#165891">NC</text>
+<circle cx="1636" cy="327" r="4" fill="#fffefa" stroke="#165891" stroke-width="2"/>
+<text x="1648" y="303" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" fill="#165891">NC</text>
+<path transform="translate(813.0 177.0) rotate(0)" d="M-5 -15V15 M5 -15V15 M-68.0 0H-5 M5 0H68.0" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="813.0" y="143.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">CC1</text>
+<text x="813.0" y="162.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">1.8 pF</text>
+<path transform="translate(560.0 265.5) rotate(90)" d="M-5 -15V15 M5 -15V15 M-88.5 0H-5 M5 0H88.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="579.0" y="262.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">CTA</text>
+<text x="579.0" y="281.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">176 pF</text>
+<path d="M547 378L573 378" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M551 383L569 383" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M555 388L565 388" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(657.0 265.5) rotate(90)" d="M-5 -15V15 M5 -15V15 M-88.5 0H-5 M5 0H88.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="676.0" y="262.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">CSA</text>
+<text x="676.0" y="281.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">3 pF</text>
+<path d="M644 378L670 378" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M648 383L666 383" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M652 388L662 388" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(742.0 265.5) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-88.5 0H-24 M24 0H88.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="761.0" y="262.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">RDA</text>
+<text x="761.0" y="281.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">10 MΩ</text>
+<path d="M729 378L755 378" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M733 383L751 383" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M737 388L747 388" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1167.0 265.5) rotate(90)" d="M-5 -15V15 M5 -15V15 M-88.5 0H-5 M5 0H88.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="1186.0" y="262.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">CTB</text>
+<text x="1186.0" y="281.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">172.8 pF</text>
+<path d="M1154 378L1180 378" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1158 383L1176 383" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1162 388L1172 388" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1279.0 265.5) rotate(90)" d="M-5 -15V15 M5 -15V15 M-88.5 0H-5 M5 0H88.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="1298.0" y="262.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">CSB</text>
+<text x="1298.0" y="281.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">3 pF</text>
+<path d="M1266 378L1292 378" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1270 383L1288 383" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1274 388L1284 388" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1368.0 265.5) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-88.5 0H-24 M24 0H88.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="1387.0" y="262.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">RDB</text>
+<text x="1387.0" y="281.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">10 MΩ</text>
+<path d="M1355 378L1381 378" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1359 383L1377 383" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1363 388L1373 388" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1700.0 265.5) rotate(90)" d="M-5 -15V15 M5 -15V15 M-88.5 0H-5 M5 0H88.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="1719.0" y="262.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">CTL</text>
+<text x="1719.0" y="281.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">172.5 pF</text>
+<path d="M1687 378L1713 378" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1691 383L1709 383" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1695 388L1705 388" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1800.0 265.5) rotate(90)" d="M-5 -15V15 M5 -15V15 M-88.5 0H-5 M5 0H88.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="1819.0" y="262.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">CSL</text>
+<text x="1819.0" y="281.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">3 pF</text>
+<path d="M1787 378L1813 378" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1791 383L1809 383" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1795 388L1805 388" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1915.0 265.5) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-88.5 0H-24 M24 0H88.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="1934.0" y="262.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">RDL</text>
+<text x="1934.0" y="281.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">1 MΩ</text>
+<path d="M1902 378L1928 378" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1906 383L1924 383" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1910 388L1920 388" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="94" y="349" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#006a68">01    →    MIX OUT</text>
+<path transform="translate(188.0 888.0) rotate(0)" d="M-5 -15V15 M5 -15V15 M-63.0 0H-5 M5 0H63.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="188.0" y="854.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">C04</text>
+<text x="188.0" y="873.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">10 pF</text>
+<path transform="translate(436 736) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H28" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<circle cx="413" cy="736" r="5" fill="#fffefa" stroke="#142f40" stroke-width="2"/>
+<text x="449" y="732" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q17</text>
+<text x="449" y="750" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">P</text>
+<path transform="translate(436 888) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="449" y="884" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q18</text>
+<text x="449" y="902" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M423 672L449 672" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="436" y="664" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path d="M423 952L449 952" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M427 957L445 957" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M431 962L441 962" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<rect x="267" y="468" width="60" height="60" rx="5" fill="#165891" stroke="none"/>
+<text x="297" y="504" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="white">A3</text>
+<path transform="translate(336.0 402.0) rotate(0)" d="M-5 -15V15 M5 -15V15 M-31.0 0H-5 M5 0H31.0" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="336.0" y="368.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">CB1</text>
+<text x="336.0" y="387.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">100 nF</text>
+<path transform="translate(416.5 1088.0) rotate(0)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-53.5 0H-24 M24 0H53.5" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="416.5" y="1054.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R10</text>
+<text x="416.5" y="1073.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">10 MΩ</text>
+<path transform="translate(829.0 701.5) rotate(90)" d="M-5 -15V15 M5 -15V15 M-47.5 0H-5 M5 0H47.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="848.0" y="698.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">CLINK</text>
+<text x="848.0" y="717.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">100 pF</text>
+<rect x="799" y="749" width="60" height="60" rx="5" fill="#165891" stroke="none"/>
+<text x="829" y="785" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="white">A4</text>
+<path transform="translate(1086 736) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H28" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<circle cx="1063" cy="736" r="5" fill="#fffefa" stroke="#142f40" stroke-width="2"/>
+<text x="1099" y="732" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q19</text>
+<text x="1099" y="750" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">P</text>
+<path transform="translate(1086 888) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1099" y="884" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q20</text>
+<text x="1099" y="902" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M1073 672L1099 672" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="1086" y="664" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path transform="translate(1086.0 969.0) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-41.0 0H-24 M24 0H41.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1105.0" y="966.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R11</text>
+<text x="1105.0" y="985.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">15 kΩ</text>
+<path d="M1073 1034L1099 1034" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1077 1039L1095 1039" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1081 1044L1091 1044" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<rect x="1330" y="796" width="60" height="32" rx="5" fill="#165891" stroke="none"/>
+<text x="1360" y="818" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="white">A5</text>
+<path transform="translate(1440.0 530.0) rotate(90)" d="M-5 -15V15 M5 -15V15 M-54.0 0H-5 M5 0H54.0" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="1421.0" y="527.0" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">CB3</text>
+<text x="1421.0" y="546.0" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">100 nF</text>
+<path transform="translate(1071.0 1088.0) rotate(0)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-63.0 0H-24 M24 0H63.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1008.0" y="1054.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R12</text>
+<text x="1008.0" y="1073.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">10 MΩ</text>
+<text x="199" y="1150" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#006a68">IF OUT    →    03</text>
+<text x="572" y="625" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#714284">BP    /    SHARED PMOS BIAS</text>
+<path transform="translate(1624.0 820.5) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-60.5 0H-24 M24 0H60.5" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1643.0" y="817.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R30</text>
+<text x="1643.0" y="836.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">240 kΩ</text>
+<path d="M1611 736L1637 736" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="1624" y="728" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path transform="translate(1624 991) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1637" y="987" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q49</text>
+<text x="1637" y="1005" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M1611 1055L1637 1055" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1615 1060L1633 1060" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1619 1065L1629 1065" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1860 811) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H28" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<circle cx="1837" cy="811" r="5" fill="#fffefa" stroke="#142f40" stroke-width="2"/>
+<text x="1873" y="807" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q50</text>
+<text x="1873" y="825" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">P</text>
+<path d="M1847 747L1873 747" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="1860" y="739" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path transform="translate(1860 991) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1873" y="987" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q51</text>
+<text x="1873" y="1005" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M1847 1055L1873 1055" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1851 1060L1869 1060" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1855 1065L1865 1065" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="233" y="1215" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#714284">BP    →    03</text>
+<g transform="translate(-5 54)">
+<rect x="537" y="854" width="320" height="238" rx="6" fill="#f1f6fa" stroke="#c3d1d6"/>
+<text x="697" y="886" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#165891">A0–A5    /    each path</text>
+<text x="563" y="929" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#165891">PAD</text>
+<text x="829" y="929" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#165891">CORE</text>
+<text x="697" y="929" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#142f40">500 Ω</text>
+<path d="M560 950L673 950" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M721 950L833 950" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M673 950l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<circle cx="596" cy="950" r="4" fill="#142f40" stroke="none" stroke-width="2"/>
+<path d="M596 950L596 999" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M579 999L613 999" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M579 1009L613 1009" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M596 1009L596 1062" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="616" y="1009" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#142f40">2.5 pF</text>
+<path d="M583 1062L609 1062" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M587 1067L605 1067" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M591 1072L601 1072" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<circle cx="750" cy="950" r="4" fill="#142f40" stroke="none" stroke-width="2"/>
+<path d="M750 950L750 999" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M733 999L767 999" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M733 1009L767 1009" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M750 1009L750 1062" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="770" y="1009" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#142f40">2.5 pF</text>
+<path d="M737 1062L763 1062" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M741 1067L759 1067" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M745 1072L755 1072" fill="none" stroke="#142f40" stroke-width="2.2"/>
+</g>
+<text x="556" y="735" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#006a68">DRIVE</text>
+<text x="556" y="764" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">A3 drives the T1 tap.</text>
+<text x="556" y="789" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">Cans T1 and T2 couple</text>
+<text x="556" y="814" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">through CC1.</text>
+<text x="1253" y="940" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#006a68">LOADED IF</text>
+<text x="1253" y="969" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">A4 takes the T2 return.</text>
+<text x="1253" y="994" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">A5 sees the T3 primary.</text>
+<text x="1253" y="1019" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">The booster stays on chip.</text>
+<path d="M244 1285L1940 1285" fill="none" stroke="#c3d1d6" stroke-width="1.4"/>
+<text x="244" y="1319" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">T1 and T3 use the 82 + 74 turn primary and 7 turn secondary. T2 uses 103 + 50 and 27 turns. Pin numbers are electrical.</text>
+<text x="1940" y="1319" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#006a68">05F   /   2 of 4</text>
+<circle cx="275" cy="888" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="436" cy="812" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="496" cy="812" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="560" cy="177" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="657" cy="177" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="742" cy="177" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="915" cy="888" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="960" cy="177" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1018" cy="640" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1086" cy="812" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1167" cy="177" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1190" cy="812" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1190" cy="1088" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1279" cy="177" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1550" cy="220" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1624" cy="912" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1700" cy="177" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1800" cy="177" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1860" cy="884" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1924" cy="884" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+</g>
+<g transform="translate(2000 1360)">
+<rect x="0" y="0" width="2000" height="1360" rx="0" fill="#fffefa" stroke="none"/>
+<rect x="18" y="18" width="1964" height="1324" rx="0" fill="none" stroke="#c3d1d6"/>
+<path d="M245 112L1950 112" fill="none" stroke="#c3d1d6" stroke-width="1.6"/>
+<path d="M97 0L97 236" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M97 236L258 236" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M383 236L465 236" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M465 236L465 494" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M465 494L497 494" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M170 0L170 156" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M170 156L1490 156" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M537 382L537 454" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M537 302L537 278" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M537 534L537 558" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M497 342L472 342" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M472 342L472 156" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M999 382L999 454" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M999 302L999 278" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M999 534L999 558" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M959 342L934 342" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M934 342L934 156" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M1422 382L1422 454" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1422 302L1422 278" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1422 534L1422 558" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1382 342L1357 342" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M1357 342L1357 156" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M537 418L637 418" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M637 418L637 494" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M637 494L712 494" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M918 494L959 494" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M999 418L1091 418" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M1091 418L1091 494" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M1091 494L1159 494" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M1285 494L1382 494" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M465 494L465 640" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M637 640L637 494" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M929 494L929 640" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1091 640L1091 494" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1310 494L1310 640" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1520 640L1520 494" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1422 418L1520 418" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M1520 418L1520 705" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M1520 705L48 705" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M48 705L48 600" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M48 600L0 600" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M1091 418L1091 256" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1091 256L1427 256" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1535 256L1655 256" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1655 256L1655 456" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1655 456L1675 456" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1740 341L1740 317" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1740 571L1740 595" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1740 421L1740 491" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1700 381L1675 381" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1675 381L1675 531" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1675 531L1700 531" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1892 341L1892 317" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1892 571L1892 595" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1892 421L1892 491" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1852 381L1827 381" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1827 381L1827 531" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1827 531L1852 531" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1740 456L1827 456" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1655 256L1655 198" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1795 198L1795 456" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1892 456L1960 456" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1960 456L1960 125" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1960 125L222 125" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M222 125L222 330" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M222 330L0 330" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M637 640L637 745" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M637 745L529 745" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M529 745L529 764" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M465 640L465 869" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M465 869L529 869" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M529 869L529 844" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M489 804L397 804" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M397 804L397 1010" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M397 1010L778 1010" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M125 872L90 872" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M90 872L90 1065" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M90 1065L125 1065" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M90 1065L90 1130" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M165 832L165 808" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M165 1105L165 1130" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M165 912L165 1025" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M165 934L265 934" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M305 894L305 870" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M305 974L305 1010" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M305 1010L397 1010" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M612 1108L612 1132" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M778 855L778 831" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M778 935L778 1070" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M778 1150L778 1174" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M818 895L992 895" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1235 804L1235 780" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1120 895L1235 895" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1235 895L1235 884" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1195 844L1157 844" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1157 844L1157 895" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1235 895L1235 1070" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1235 1150L1235 1174" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1500 804L1500 780" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1500 1150L1500 1174" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1500 884L1500 1070" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1460 1110L1410 1110" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1410 1110L1410 970" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1410 970L1500 970" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M818 1110L1195 1110" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M993 1110L993 1196" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M993 1196L1410 1196" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1410 1196L1410 1110" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1540 844L1584 844" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M1584 844L1584 156" fill="none" stroke="#714284" stroke-width="2.5"/>
+<path d="M1584 156L1490 156" fill="none" stroke="#714284" stroke-width="2.5"/>
+<text x="245" y="59" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="700" fill="#142f40">03    /    IF gain, carrier recovery and AGC</text>
+<text x="245" y="91" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#476071">Two feedback stages     /     isolated signal path     /     channel gain set by the control voltage</text>
+<text x="1940" y="54" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#006a68">SKY130    /    AM RECEIVER</text>
+<text x="1940" y="86" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#476071">05F     •     SERVICE DRAWINGS</text>
+<text x="114" y="191" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#006a68">02   IF OUT</text>
+<path transform="translate(320.5 236.0) rotate(0)" d="M-5 -15V15 M5 -15V15 M-62.5 0H-5 M5 0H62.5" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="320.5" y="202.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">C05</text>
+<text x="320.5" y="221.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">5 pF</text>
+<text x="181" y="141" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#714284">BP</text>
+<path transform="translate(537 342) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H28" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<circle cx="514" cy="342" r="5" fill="#fffefa" stroke="#142f40" stroke-width="2"/>
+<text x="550" y="338" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q21</text>
+<text x="550" y="356" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">P</text>
+<path transform="translate(537 494) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="550" y="490" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q22</text>
+<text x="550" y="508" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M524 278L550 278" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="537" y="270" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path d="M524 558L550 558" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M528 563L546 563" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M532 568L542 568" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(999 342) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H28" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<circle cx="976" cy="342" r="5" fill="#fffefa" stroke="#142f40" stroke-width="2"/>
+<text x="1012" y="338" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q23</text>
+<text x="1012" y="356" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">P</text>
+<path transform="translate(999 494) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1012" y="490" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q24</text>
+<text x="1012" y="508" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M986 278L1012 278" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="999" y="270" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path d="M986 558L1012 558" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M990 563L1008 563" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M994 568L1004 568" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1422 342) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H28" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<circle cx="1399" cy="342" r="5" fill="#fffefa" stroke="#142f40" stroke-width="2"/>
+<text x="1435" y="338" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q25</text>
+<text x="1435" y="356" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">P</text>
+<path transform="translate(1422 494) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1435" y="490" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q26</text>
+<text x="1435" y="508" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M1409 278L1435 278" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="1422" y="270" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path d="M1409 558L1435 558" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1413 563L1431 563" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1417 568L1427 568" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(762.0 494.0) rotate(0)" d="M-5 -15V15 M5 -15V15 M-50.0 0H-5 M5 0H50.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="762.0" y="460.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">C06</text>
+<text x="762.0" y="479.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">5 pF</text>
+<path transform="translate(865.0 494.0) rotate(0)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-53.0 0H-24 M24 0H53.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="865.0" y="460.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R14</text>
+<text x="865.0" y="479.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">200 kΩ</text>
+<path transform="translate(1222.0 494.0) rotate(0)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-63.0 0H-24 M24 0H63.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1222.0" y="460.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R16</text>
+<text x="1222.0" y="479.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">100 kΩ</text>
+<path transform="translate(551.0 640.0) rotate(0)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-86.0 0H-24 M24 0H86.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="551.0" y="606.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R13</text>
+<text x="551.0" y="625.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">10 MΩ</text>
+<path transform="translate(1010.0 640.0) rotate(0)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-81.0 0H-24 M24 0H81.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1010.0" y="606.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R15</text>
+<text x="1010.0" y="625.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">2 MΩ</text>
+<path transform="translate(1415.0 640.0) rotate(0)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-105.0 0H-24 M24 0H105.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1415.0" y="606.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R17</text>
+<text x="1415.0" y="625.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">100 kΩ</text>
+<text x="123" y="692" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#006a68">04    ←    ISOLATED IF</text>
+<text x="1110" y="242" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#006a68">TO LIMITER</text>
+<path transform="translate(1481.0 256.0) rotate(0)" d="M-5 -15V15 M5 -15V15 M-54.0 0H-5 M5 0H54.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1481.0" y="222.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">C07</text>
+<text x="1481.0" y="241.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">4 pF</text>
+<path transform="translate(1740 381) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H28" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<circle cx="1717" cy="381" r="5" fill="#fffefa" stroke="#142f40" stroke-width="2"/>
+<text x="1753" y="377" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q27</text>
+<text x="1753" y="395" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">P</text>
+<path transform="translate(1740 531) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1753" y="527" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q28</text>
+<text x="1753" y="545" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M1727 317L1753 317" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="1740" y="309" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path d="M1727 595L1753 595" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1731 600L1749 600" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1735 605L1745 605" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1892 381) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H28" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<circle cx="1869" cy="381" r="5" fill="#fffefa" stroke="#142f40" stroke-width="2"/>
+<text x="1905" y="377" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q29</text>
+<text x="1905" y="395" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">P</text>
+<path transform="translate(1892 531) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1905" y="527" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q30</text>
+<text x="1905" y="545" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M1879 317L1905 317" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="1892" y="309" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path d="M1879 595L1905 595" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1883 600L1901 600" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1887 605L1897 605" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1725.0 198.0) rotate(0)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-70.0 0H-24 M24 0H70.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1725.0" y="164.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R18</text>
+<text x="1725.0" y="183.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">10 MΩ</text>
+<text x="52" y="317" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#a34b12">04   ←   CARRIER</text>
+<path transform="translate(529 804) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="542" y="800" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q61</text>
+<text x="542" y="818" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<text x="416" y="990" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#714284">CTRL    /    GAIN REDUCTION</text>
+<path transform="translate(165 872) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H28" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<circle cx="142" cy="872" r="5" fill="#fffefa" stroke="#142f40" stroke-width="2"/>
+<text x="178" y="868" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q59</text>
+<text x="178" y="886" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">P</text>
+<path transform="translate(165 1065) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H28" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<circle cx="142" cy="1065" r="5" fill="#fffefa" stroke="#142f40" stroke-width="2"/>
+<text x="178" y="1061" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q60</text>
+<text x="178" y="1079" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">P</text>
+<path d="M77 1130L103 1130" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M81 1135L99 1135" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M85 1140L95 1140" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M152 808L178 808" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="165" y="800" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path d="M152 1130L178 1130" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M156 1135L174 1135" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M160 1140L170 1140" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(305 934) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="318" y="930" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q58</text>
+<text x="318" y="948" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M292 870L318 870" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="305" y="862" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path transform="translate(612.0 1059.0) rotate(90)" d="M-5 -15V15 M5 -15V15 M-49.0 0H-5 M5 0H49.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="631.0" y="1056.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">C15</text>
+<text x="631.0" y="1075.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">12 pF</text>
+<path d="M599 1132L625 1132" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M603 1137L621 1137" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M607 1142L617 1142" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(778 895) scale(1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H28" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<circle cx="801" cy="895" r="5" fill="#fffefa" stroke="#142f40" stroke-width="2"/>
+<text x="765" y="891" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q54</text>
+<text x="765" y="909" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">P</text>
+<path d="M765 831L791 831" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="778" y="823" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path transform="translate(778 1110) scale(1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="765" y="1106" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q57</text>
+<text x="765" y="1124" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M765 1174L791 1174" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M769 1179L787 1179" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M773 1184L783 1184" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(913.0 800.0) rotate(90)" d="M-5 -15V15 M5 -15V15 M-95.0 0H-5 M5 0H95.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="932.0" y="797.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">C14</text>
+<text x="932.0" y="816.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">1 pF</text>
+<path transform="translate(1056.0 895.0) rotate(0)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-64.0 0H-24 M24 0H64.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1056.0" y="861.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R31</text>
+<text x="1056.0" y="880.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">10 MΩ</text>
+<path transform="translate(1235 844) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H28" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<circle cx="1212" cy="844" r="5" fill="#fffefa" stroke="#142f40" stroke-width="2"/>
+<text x="1248" y="840" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q53</text>
+<text x="1248" y="858" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">P</text>
+<path d="M1222 780L1248 780" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="1235" y="772" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path transform="translate(1235 1110) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1248" y="1106" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q56</text>
+<text x="1248" y="1124" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M1222 1174L1248 1174" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1226 1179L1244 1179" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1230 1184L1240 1184" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1500 844) scale(1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H28" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<circle cx="1523" cy="844" r="5" fill="#fffefa" stroke="#142f40" stroke-width="2"/>
+<text x="1487" y="840" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q52</text>
+<text x="1487" y="858" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">P</text>
+<path d="M1487 780L1513 780" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="1500" y="772" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path transform="translate(1500 1110) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1513" y="1106" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q55</text>
+<text x="1513" y="1124" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M1487 1174L1513 1174" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1491 1179L1509 1179" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1495 1184L1505 1184" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="1634" y="780" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#006a68">03C     AGC LOOP</text>
+<text x="1634" y="809" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">The isolated IF drives the</text>
+<text x="1634" y="834" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">sense capacitor. The PMOS</text>
+<text x="1634" y="859" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">detector charges the 12 pF</text>
+<text x="1634" y="884" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">hold node. A current sink</text>
+<text x="1634" y="909" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">provides release. The shunt</text>
+<text x="1634" y="934" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">changes the first booster’s</text>
+<text x="1634" y="959" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">closed-loop gain.</text>
+<text x="253" y="1199" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#006a68">FOLLOW THE FEEDBACK</text>
+<text x="253" y="1228" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">The control path changes gain after the tuned network. It acts on every carrier still present at IF OUT.</text>
+<path d="M52 1285L1940 1285" fill="none" stroke="#c3d1d6" stroke-width="1.4"/>
+<text x="52" y="1319" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">The two lines entering 04 are the limited carrier and the regulated IF. The detector multiplies them to recover audio.</text>
+<text x="1940" y="1319" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#006a68">05F   /   3 of 4</text>
+<circle cx="90" cy="1065" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="165" cy="934" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="397" cy="1010" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="465" cy="494" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="465" cy="640" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="472" cy="156" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="537" cy="418" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="612" cy="1010" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="637" cy="494" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="637" cy="640" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="778" cy="1010" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="913" cy="705" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="913" cy="895" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="929" cy="494" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="934" cy="156" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="993" cy="1110" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="999" cy="418" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1091" cy="418" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1091" cy="494" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1157" cy="895" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1235" cy="895" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1310" cy="494" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1357" cy="156" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1410" cy="1110" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1422" cy="418" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1500" cy="970" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1520" cy="640" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1655" cy="256" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1675" cy="456" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1740" cy="456" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1795" cy="456" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1827" cy="456" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1892" cy="456" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+</g>
+<g transform="translate(0 1360)">
+<rect x="0" y="0" width="2000" height="1360" rx="0" fill="#fffefa" stroke="none"/>
+<rect x="18" y="18" width="1964" height="1324" rx="0" fill="none" stroke="#c3d1d6"/>
+<path d="M55 112L1950 112" fill="none" stroke="#c3d1d6" stroke-width="1.6"/>
+<path d="M1220 440L1220 360" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1720 440L1720 360" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1220 360L1720 360" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1380 440L1380 410" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1560 440L1560 410" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1380 410L1560 410" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1560 334L1560 410" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1220 256L1220 232" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1560 256L1560 232" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1220 520L1220 560" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1220 560L1380 560" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1380 560L1380 520" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1560 520L1560 560" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1560 560L1720 560" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1720 560L1720 520" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1180 480L1150 480" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1150 480L1150 160" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1150 160L1500 160" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1500 160L1500 480" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1500 480L1520 480" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1420 480L1440 480" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1440 480L1440 200" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1440 200L1790 200" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1790 200L1790 480" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1790 480L1760 480" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1150 160L1150 136" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1300 560L1300 600" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1300 680L1300 710" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1300 710L1470 710" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1640 560L1640 600" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1640 680L1640 710" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1640 710L1470 710" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1260 640L1170 640" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1170 640L1170 780" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1170 780L1230 780" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1364 780L1750 780" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1750 780L1750 640" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1750 640L1680 640" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1750 640L1895 640" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1790 540L1790 529" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1790 740L1790 764" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1895 740L1895 764" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1470 710L1470 885" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1470 965L1470 989" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1510 925L1610 925" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1580 925L1580 883" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1580 883L1650 883" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1650 883L1650 885" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1650 829L1650 815" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1650 965L1650 989" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1170 890L1170 914" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M2000 330L1933 330" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1933 330L1933 200" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M1933 200L1790 200" fill="none" stroke="#a34b12" stroke-width="2.5"/>
+<path d="M2000 600L1970 600" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M1970 600L1970 1010" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M1970 1010L1014 1010" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M1014 1010L1014 640" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M1014 640L1045 640" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M1220 360L1117 360" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M900 360L711 360" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M711 360L711 535" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M711 535L660 535" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M990 457L990 481" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M726 457L726 481" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M807 457L807 481" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M116 584L116 608" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M116 325L116 301" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M116 453L116 504" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M76 544L61 544" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M61 544L61 475" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M61 475L116 475" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M116 475L200 475" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M200 475L200 544" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M200 544L224 544" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M264 584L264 608" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M264 325L264 301" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M264 405L264 504" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M224 365L202 365" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M202 365L202 434" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M202 434L264 434" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M202 365L202 175" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M202 175L745 175" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M745 175L745 244" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M745 244L835 244" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M400 325L400 301" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M620 325L620 301" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M440 365L580 365" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M470 365L470 448" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M470 448L400 448" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M400 405L400 495" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M620 405L620 495" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M400 575L400 607" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M400 607L620 607" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M620 607L620 575" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M507 607L507 693" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M507 773L507 797" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M200 544L200 733" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M200 733L467 733" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M875 204L875 180" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M875 805L875 829" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M875 284L875 725" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M620 450L681 450" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M681 450L681 765" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M681 765L835 765" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M360 535L334 535" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M334 535L334 893" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M334 893L960 893" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M960 893L960 556" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M960 556L875 556" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M334 893L112 893" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M112 893L112 1080" fill="none" stroke="#006a68" stroke-width="2.5"/>
+<path d="M112 1140L112 1165" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M112 1165L330 1165" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M216 1237L216 1254" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M648 1237L648 1254" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M485 1165L485 1079" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M485 1079L585 1079" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M738 1079L870 1079" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M870 1079L870 1165" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M648 1165L738 1165" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M833 1165L1020 1165" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M1338 1237L1338 1254" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1175 1165L1175 1079" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M1175 1079L1275 1079" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M1428 1079L1560 1079" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M1560 1079L1560 1165" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M1338 1165L1428 1165" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M1523 1165L1710 1165" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M1710 1165L1922 1165" fill="none" stroke="#165891" stroke-width="2.5"/>
+<path d="M1730 1237L1730 1254" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<path d="M1860 1237L1860 1254" fill="none" stroke="#142f40" stroke-width="2.1"/>
+<text x="55" y="59" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="700" fill="#142f40">04    /    Product detector, audio buffer and board filter</text>
+<text x="55" y="91" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#476071">Follow the two inputs from the right. The recovered audio travels left, then down through A2 to the external filter.</text>
+<text x="1940" y="54" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#006a68">SKY130    /    AM RECEIVER</text>
+<text x="1940" y="86" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#476071">05F     •     SERVICE DRAWINGS</text>
+<path transform="translate(1220 480) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1233" y="476" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q31</text>
+<text x="1233" y="494" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path transform="translate(1380 480) scale(1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1367" y="476" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q32</text>
+<text x="1367" y="494" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path transform="translate(1560 480) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1573" y="476" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q33</text>
+<text x="1573" y="494" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path transform="translate(1720 480) scale(1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1707" y="476" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q34</text>
+<text x="1707" y="494" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path transform="translate(1220.0 308.0) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-52.0 0H-24 M24 0H52.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1239.0" y="305.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R19</text>
+<text x="1239.0" y="324.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">100 kΩ</text>
+<path transform="translate(1560.0 295.0) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-39.0 0H-24 M24 0H39.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1579.0" y="292.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R20</text>
+<text x="1579.0" y="311.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">100 kΩ</text>
+<path d="M1207 232L1233 232" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="1220" y="224" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path d="M1547 232L1573 232" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="1560" y="224" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path d="M1137 136L1163 136" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="1150" y="128" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path transform="translate(1300 640) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1313" y="636" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q35</text>
+<text x="1313" y="654" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path transform="translate(1640 640) scale(1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1627" y="636" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q36</text>
+<text x="1627" y="654" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path transform="translate(1297.0 780.0) rotate(0)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-67.0 0H-24 M24 0H67.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1297.0" y="746.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R21</text>
+<text x="1297.0" y="765.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">1 MΩ</text>
+<path transform="translate(1790.0 590.0) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-50.0 0H-24 M24 0H50.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1809.0" y="587.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R22</text>
+<text x="1809.0" y="606.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">20 kΩ</text>
+<path d="M1777 529L1803 529" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="1790" y="521" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path transform="translate(1790.0 690.0) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-50.0 0H-24 M24 0H50.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1809.0" y="687.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R23</text>
+<text x="1809.0" y="706.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">20 kΩ</text>
+<path d="M1777 764L1803 764" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1781 769L1799 769" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1785 774L1795 774" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1895.0 690.0) rotate(90)" d="M-5 -15V15 M5 -15V15 M-50.0 0H-5 M5 0H50.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1914.0" y="687.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">C09</text>
+<text x="1914.0" y="706.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">5 pF</text>
+<path d="M1882 764L1908 764" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1886 769L1904 769" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1890 774L1900 774" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1470 925) scale(1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1457" y="921" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q38</text>
+<text x="1457" y="939" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M1457 989L1483 989" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1461 994L1479 994" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1465 999L1475 999" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1650 925) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="1663" y="921" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q37</text>
+<text x="1663" y="939" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path transform="translate(1650.0 856.0) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-27.0 0H-24 M24 0H27.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1669.0" y="853.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R24</text>
+<text x="1669.0" y="872.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">360 kΩ</text>
+<path d="M1637 815L1663 815" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="1650" y="807" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path d="M1637 989L1663 989" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1641 994L1659 994" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1645 999L1655 999" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1170.0 835.0) rotate(90)" d="M-5 -15V15 M5 -15V15 M-55.0 0H-5 M5 0H55.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1151.0" y="832.0" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">C10</text>
+<text x="1151.0" y="851.0" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">4 pF</text>
+<path d="M1157 914L1183 914" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1161 919L1179 919" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1165 924L1175 924" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1107.5 640.0) rotate(0)" d="M-5 -15V15 M5 -15V15 M-62.5 0H-5 M5 0H62.5" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1107.5" y="606.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">C08</text>
+<text x="1107.5" y="625.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">2 pF</text>
+<text x="1788" y="187" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#a34b12">CARRIER    ←    03</text>
+<text x="1668" y="995" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#006a68">ISOLATED IF    ←    03</text>
+<path transform="translate(1053.5 360.0) rotate(0)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-63.5 0H-24 M24 0H63.5" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1053.5" y="326.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R25</text>
+<text x="1053.5" y="345.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">2 MΩ</text>
+<path transform="translate(945.0 360.0) rotate(0)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-45.0 0H-24 M24 0H45.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="945.0" y="326.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R26</text>
+<text x="945.0" y="345.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">2 MΩ</text>
+<path transform="translate(990.0 408.5) rotate(90)" d="M-5 -15V15 M5 -15V15 M-48.5 0H-5 M5 0H48.5" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="1009.0" y="405.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">C11</text>
+<text x="1009.0" y="424.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">4 pF</text>
+<path d="M977 481L1003 481" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M981 486L999 486" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M985 491L995 491" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(726.0 408.5) rotate(90)" d="M-5 -15V15 M5 -15V15 M-48.5 0H-5 M5 0H48.5" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="745.0" y="405.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">C12</text>
+<text x="745.0" y="424.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">4 pF</text>
+<path d="M713 481L739 481" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M717 486L735 486" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M721 491L731 491" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(807.0 408.5) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-48.5 0H-24 M24 0H48.5" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="826.0" y="405.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R27</text>
+<text x="826.0" y="424.5" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">4 MΩ</text>
+<path d="M794 481L820 481" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M798 486L816 486" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M802 491L812 491" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(116 544) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="129" y="540" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q39</text>
+<text x="129" y="558" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M103 608L129 608" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M107 613L125 613" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M111 618L121 618" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(116.0 389.0) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-64.0 0H-24 M24 0H64.0" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="135.0" y="386.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R28</text>
+<text x="135.0" y="405.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">200 kΩ</text>
+<path d="M103 301L129 301" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="116" y="293" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path transform="translate(264 544) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="277" y="540" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q41</text>
+<text x="277" y="558" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M251 608L277 608" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M255 613L273 613" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M259 618L269 618" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(264 365) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H28" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<circle cx="241" cy="365" r="5" fill="#fffefa" stroke="#142f40" stroke-width="2"/>
+<text x="277" y="361" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q40</text>
+<text x="277" y="379" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">P</text>
+<path d="M251 301L277 301" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="264" y="293" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path transform="translate(400 365) scale(1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H28" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<circle cx="423" cy="365" r="5" fill="#fffefa" stroke="#142f40" stroke-width="2"/>
+<text x="387" y="361" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q45</text>
+<text x="387" y="379" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">P</text>
+<path transform="translate(620 365) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H28" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<circle cx="597" cy="365" r="5" fill="#fffefa" stroke="#142f40" stroke-width="2"/>
+<text x="633" y="361" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q46</text>
+<text x="633" y="379" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">P</text>
+<path d="M387 301L413 301" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="400" y="293" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path d="M607 301L633 301" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="620" y="293" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path transform="translate(400 535) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="413" y="531" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q42</text>
+<text x="413" y="549" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path transform="translate(620 535) scale(1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="607" y="531" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q43</text>
+<text x="607" y="549" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path transform="translate(507 733) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="520" y="729" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q44</text>
+<text x="520" y="747" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M494 797L520 797" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M498 802L516 802" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M502 807L512 807" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(875 244) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H28" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<circle cx="852" cy="244" r="5" fill="#fffefa" stroke="#142f40" stroke-width="2"/>
+<text x="888" y="240" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q47</text>
+<text x="888" y="258" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">P</text>
+<path d="M862 180L888 180" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="875" y="172" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#142f40">VDD</text>
+<path transform="translate(875 765) scale(-1 1)" d="M0 -40V-17H11 M0 40V17H11 M11 -23V-11 M11 -6V6 M11 11V23 M18 -22V22 M40 0H18" stroke="#142f40" fill="none" stroke-width="2.5"/>
+<text x="888" y="761" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">Q48</text>
+<text x="888" y="779" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#476071">N</text>
+<path d="M862 829L888 829" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M866 834L884 834" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M870 839L880 839" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(732.5 634.0) rotate(0)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-51.5 0H-24 M24 0H51.5" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="732.5" y="600.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">R29</text>
+<text x="732.5" y="619.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">4.7 kΩ</text>
+<path transform="translate(829.5 634.0) rotate(0)" d="M-5 -15V15 M5 -15V15 M-45.5 0H-5 M5 0H45.5" fill="none" stroke="#142f40" stroke-width="2.3"/>
+<text x="829.5" y="600.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#142f40">C13</text>
+<text x="829.5" y="619.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#142f40">5 pF</text>
+<text x="367" y="877" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#006a68">UNITY FEEDBACK</text>
+<text x="65" y="153" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#006a68">04A    AUDIO BUFFER</text>
+<text x="753" y="147" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#006a68">04B    DETECTOR LOW-PASS</text>
+<rect x="82" y="1080" width="60" height="60" rx="5" fill="#165891" stroke="none"/>
+<text x="112" y="1116" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="white">A2</text>
+<path transform="translate(216.0 1201.0) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-36.0 0H-24 M24 0H36.0" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="235.0" y="1198.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">Rterm</text>
+<text x="235.0" y="1217.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">100 kΩ</text>
+<path d="M203 1254L229 1254" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M207 1259L225 1259" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M211 1264L221 1264" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<text x="154" y="1149" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#165891">AUDIO PAD</text>
+<path transform="translate(407.5 1165.0) rotate(0)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-77.5 0H-24 M24 0H77.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="407.5" y="1131.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">RA1</text>
+<text x="407.5" y="1150.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">33.2 kΩ</text>
+<path transform="translate(566.5 1165.0) rotate(0)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-81.5 0H-24 M24 0H81.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="566.5" y="1131.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">RA2</text>
+<text x="566.5" y="1150.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">33.2 kΩ</text>
+<path transform="translate(648.0 1201.0) rotate(90)" d="M-5 -15V15 M5 -15V15 M-36.0 0H-5 M5 0H36.0" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="667.0" y="1198.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">CGA</text>
+<text x="667.0" y="1217.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">1.6 nF</text>
+<path d="M635 1254L661 1254" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M639 1259L657 1259" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M643 1264L653 1264" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(661.5 1079.0) rotate(0)" d="M-5 -15V15 M5 -15V15 M-76.5 0H-5 M5 0H76.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="661.5" y="1045.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">CFA</text>
+<text x="661.5" y="1064.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">3 nF</text>
+<path d="M738 1117l95 48 -95 48Z" fill="#fffefa" stroke="#165891" stroke-width="2.6"/>
+<text x="754" y="1171" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" fill="#165891">×1</text>
+<text x="739" y="1240" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#165891">XFA</text>
+<path transform="translate(1097.5 1165.0) rotate(0)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-77.5 0H-24 M24 0H77.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="1097.5" y="1131.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">RB1</text>
+<text x="1097.5" y="1150.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">33.2 kΩ</text>
+<path transform="translate(1256.5 1165.0) rotate(0)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-81.5 0H-24 M24 0H81.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="1256.5" y="1131.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">RB2</text>
+<text x="1256.5" y="1150.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">33.2 kΩ</text>
+<path transform="translate(1338.0 1201.0) rotate(90)" d="M-5 -15V15 M5 -15V15 M-36.0 0H-5 M5 0H36.0" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="1357.0" y="1198.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">CGB</text>
+<text x="1357.0" y="1217.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">130 pF</text>
+<path d="M1325 1254L1351 1254" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1329 1259L1347 1259" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1333 1264L1343 1264" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1351.5 1079.0) rotate(0)" d="M-5 -15V15 M5 -15V15 M-76.5 0H-5 M5 0H76.5" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="1351.5" y="1045.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">CFB</text>
+<text x="1351.5" y="1064.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">11 nF</text>
+<path d="M1428 1117l95 48 -95 48Z" fill="#fffefa" stroke="#165891" stroke-width="2.6"/>
+<text x="1444" y="1171" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" fill="#165891">×1</text>
+<text x="1429" y="1240" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#165891">XFB</text>
+<path transform="translate(1730.0 1201.0) rotate(90)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8 M-36.0 0H-24 M24 0H36.0" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="1749.0" y="1198.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">Rload</text>
+<text x="1749.0" y="1217.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">100 kΩ</text>
+<path d="M1717 1254L1743 1254" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1721 1259L1739 1259" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1725 1264L1735 1264" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path transform="translate(1860.0 1201.0) rotate(90)" d="M-5 -15V15 M5 -15V15 M-36.0 0H-5 M5 0H36.0" fill="none" stroke="#165891" stroke-width="2.3"/>
+<text x="1879.0" y="1198.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#165891">Cline</text>
+<text x="1879.0" y="1217.0" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" fill="#165891">100 pF</text>
+<path d="M1847 1254L1873 1254" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1851 1259L1869 1259" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<path d="M1855 1264L1865 1264" fill="none" stroke="#142f40" stroke-width="2.2"/>
+<circle cx="1922" cy="1165" r="5" fill="#fffefa" stroke="#165891" stroke-width="2"/>
+<text x="1742" y="1145" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#165891">FILTERED OUT</text>
+<text x="261" y="965" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#006a68">04C    EXTERNAL LOW-PASS</text>
+<text x="261" y="994" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">Two unity-gain follower models. Choose and verify the physical amplifiers before assembly.</text>
+<path d="M52 1285L1940 1285" fill="none" stroke="#c3d1d6" stroke-width="1.4"/>
+<text x="52" y="1319" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#476071">Use a high-impedance load. The board carries the audio filter. A loudspeaker amplifier is outside this design.</text>
+<text x="1940" y="1319" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#006a68">05F   /   4 of 4</text>
+<circle cx="116" cy="475" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="200" cy="544" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="202" cy="365" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="216" cy="1165" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="264" cy="434" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="334" cy="893" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="400" cy="448" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="470" cy="365" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="485" cy="1165" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="507" cy="607" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="620" cy="450" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="648" cy="1165" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="681" cy="634" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="726" cy="360" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="807" cy="360" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="870" cy="1165" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="875" cy="556" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="875" cy="634" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1150" cy="160" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1170" cy="640" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1170" cy="780" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1175" cy="1165" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1220" cy="360" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1300" cy="560" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1338" cy="1165" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1470" cy="710" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1560" cy="410" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1560" cy="1165" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1580" cy="925" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1640" cy="560" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1650" cy="883" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1730" cy="1165" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1750" cy="640" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1790" cy="200" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1790" cy="640" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+<circle cx="1860" cy="1165" r="4.7" fill="#142f40" stroke="none" stroke-width="2"/>
+</g>
+</svg>
