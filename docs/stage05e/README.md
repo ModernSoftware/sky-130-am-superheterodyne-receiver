@@ -2,7 +2,7 @@
 
 [Running guide](running.md) · [Editable IF bench](../../xschem/receiver_stage05e_step_tb.sch) · [Revised AGC](../../xschem/agc_s5e.sch) · [Bench measurements](fixture.json) · [05D receiver measurement](strong_settled.json)
 
-**The strong 05D station passes after settling.** The 05E candidate also recovers gain at high supply and improves cold distortion in the isolated IF chain. The complete receiver remains on the 05D circuit while the new cell is evaluated.
+**The strong 05D station passes after settling.** The 05E candidate also recovers gain at high supply and improves cold distortion in the isolated IF chain. The [full 05E radio](receiver/README.md) now uses the same cell. The original 05D radio remains available for comparisons.
 
 ![Full 05D radio over three time windows, cold IF distortion, and isolated carrier with fast transistors](comparison.svg)
 
@@ -30,7 +30,7 @@ The [05D bench](../stage05d/README.md) supplies the same two boosters, isolation
 2. **Narrow FB.** The NMOS across the first booster's feedback resistor changes from 1/3 µm to 0.5/3 µm. It needs more control voltage for the same shunt current. This motivated the low-supply tests below.
 3. **Increase the bias feed.** Widen FEED from 0.42 to 0.70 µm while keeping its length at 18 µm. It supplies the reference and sink mirror. This adjustment helps the control capacitor discharge when a stray current opposes recovery.
 
-At TT the estimated startup operating-point supply current for the isolated bench rises from 36.73 to 38.31 µA. The additional 10.54 µm² of gate area adds about 39.5 µm² under the [planning assumptions](../stage05d/area.json). Substitution in the full core would give about 71,033 µm² out of 75,150 µm². Actual fit depends on placement, matching, routing and extraction.
+At TT the estimated startup operating-point supply current for the isolated bench rises from 36.73 to 38.31 µA. The additional 10.54 µm² of gate area adds about 39.5 µm² under the [planning assumptions](../stage05d/area.json). The [full receiver inventory](receiver/README.md) gives about 71,033 µm² out of 75,150 µm². Actual fit depends on placement, matching, routing and extraction.
 
 ## Controlled comparisons
 
@@ -80,6 +80,6 @@ With the pinned models ngspice 44.2 logged source and drain conductance resets d
 
 The differences are small under this bias condition. These input values refer to IF_OUT. Comparing them directly with antenna EMF would skip the resonant gain, mixer and earlier IF network. A powered receiver noise or sensitivity claim also needs the effects of switching, frequency conversion, active gain control and detection.
 
-## Before changing the full radio
+## In the full radio
 
-Compare startup and settled audio on identical model builds, including the weak, strong, equal-adjacent and strong-neighbor cases. The 05D +20 dB neighbor at +9 kHz still dominates the desired audio. Both carriers see the same downstream gain. Check mismatch, control-node leakage, real IF loading and sustained fades before choosing a layout. The bench results alone cannot qualify silicon.
+The [receiver experiments](receiver/README.md) cover the loaded IF, the product detector and filtered audio. The [receiver guide](receiver/running.md) includes a quick review of those measurements and a separate Xschem flow. The original 05D bench, its long receiver result and this isolated 05E fixture remain reproducible.

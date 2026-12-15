@@ -13,18 +13,18 @@ CTRL = "xic1.xcore.xif.xagc.ctrl"
 SENSE = "xic1.xcore.xif.isolated"
 
 
-def setup(args, gui=False):
+def setup(args, gui=False, *, stage="stage05d", base=BASE, extra_ms=1, board_changes=None):
     p, signals, station, model, files, stop, nodes = board.setup(
-        args, gui, overrides=selectivity.overrides(False), extra_ms=1)
-    files = {k.replace("stage05b_", "stage05d_"): v for k, v in files.items()}
-    files["circuit.spice"] = BASE.read_text()
+        args, gui, overrides=selectivity.overrides(False) | (board_changes or {}), extra_ms=extra_ms)
+    files = {k.replace("stage05b_", stage + "_"): v for k, v in files.items()}
+    files["circuit.spice"] = base.read_text()
     nodes.extend([CTRL, SENSE])
-    body = files["stage05d_control.inc"].replace(
+    body = files[stage + "_control.inc"].replace(
         " i(VSUPPLY)", f" v({CTRL}) v({SENSE}) i(VSUPPLY)")
     if gui:
-        body = body.replace("receiver_stage05b_time.dat", "receiver_stage05d_time.dat")
+        body = body.replace("receiver_stage05b_time.dat", f"receiver_{stage}_time.dat")
         body = body.replace("linearize ", f"plot v({CTRL})\nplot v({SENSE})\nlinearize ")
-    files["stage05d_control.inc"] = body
+    files[stage + "_control.inc"] = body
     return p, signals, station, model, files, stop, nodes
 
 
@@ -43,7 +43,12 @@ def simulate(args):
         import check_stage05d as short
         model, files, stop, nodes = short.fixture(args, gui)
         stage, base, root = short.STAGE, short.BASE, WORK / args.analysis
-    if gui:
+    return acquire(args, stage, base, root, model, files, stop, nodes, receiver)
+
+
+def acquire(args, stage, base, root, model, files, stop, nodes, receiver):
+    """Share strict GUI readback and input-keyed batch caching across IF variants."""
+    if args.prepare_only or args.read_gui:
         files.pop("circuit.spice")
     if args.prepare_only:
         for name, contents in files.items():
@@ -86,6 +91,26 @@ def duration(ms):
     return "outside band" if ms is None else f"{ms:.1f} ms"
 
 
+def report_receiver(result, station):
+    a = result["audio"]
+    ctrl = result["agc"]
+    print(f'Control {ctrl["mean_control_v"]:.4f} V  |  '
+          f'drift {ctrl["control_change_mv_per_ms"]:+.2f} mV/ms  |  '
+          f'isolated IF {ctrl["isolated_pp_mv"]:.2f} mV pp')
+    if "stations" in a:
+        print(f'Filtered {a["stations"][station]["audio_peak_v"]*1000:.4f} mV peak')
+    if "harmonic_ratio_percent" in a:
+        print(f'H2–H5 {a["harmonic_ratio_percent"]:.2f}%')
+    if "strongest_other" in a:
+        other = a["strongest_other"]
+        margin = other["below_selected_db"]
+        direction = "below" if margin >= 0 else "above"
+        print(f'{other["hz"]} Hz is {abs(margin):.2f} dB {direction} the selected tone')
+    print(f'Pad screen {result["raw_pass"]}  |  Filtered receiver screen {result["pass"]}')
+    if "target_db" in result:
+        print(f'Meets {result["target_db"]} dB adjacent target: {result["meets_target"]}')
+
+
 def run(args):
     if args.netlist or args.check_netlist:
         for stage in ("stage05d", "stage05d_step"):
@@ -99,23 +124,7 @@ def run(args):
     if args.analysis == "receiver":
         p, signals, station = receiver
         result = analyze(data, args, p, signals, station, stop)
-        a = result["audio"]
-        ctrl = result["agc"]
-        print(f'Control {ctrl["mean_control_v"]:.4f} V  |  '
-              f'drift {ctrl["control_change_mv_per_ms"]:+.2f} mV/ms  |  '
-              f'isolated IF {ctrl["isolated_pp_mv"]:.2f} mV pp')
-        if "stations" in a:
-            print(f'Filtered {a["stations"][station]["audio_peak_v"]*1000:.4f} mV peak')
-        if "harmonic_ratio_percent" in a:
-            print(f'H2–H5 {a["harmonic_ratio_percent"]:.2f}%')
-        if "strongest_other" in a:
-            other = a["strongest_other"]
-            margin = other["below_selected_db"]
-            direction = "below" if margin >= 0 else "above"
-            print(f'{other["hz"]} Hz is {abs(margin):.2f} dB {direction} the selected tone')
-        print(f'Pad screen {result["raw_pass"]}  |  Filtered receiver screen {result["pass"]}')
-        if "target_db" in result:
-            print(f'Meets {result["target_db"]} dB adjacent target: {result["meets_target"]}')
+        report_receiver(result, station)
     else:
         from check_stage05d import analyze as measure
         result, trace = measure(data, args)
