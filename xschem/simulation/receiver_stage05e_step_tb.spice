@@ -1,0 +1,97 @@
+** sch_path: receiver_stage05e_step_tb.sch
+**.subckt receiver_stage05e_step_tb
+VSUPPLY VDD 0 {VDDVAL}
+BIF if_out 0 V = 0.65+v(amp)*(1+MODDEPTH*cos(2*pi*1000*time))*sin(2*pi*F0*time)
+XCIF net1 if_out stage03_cap CVAL={CI}
+XBOOST1 net1 boost1 VDD 0 bp if_boost_s3d
+XRBOOST1 boost1 net1 0 stage03_res RVAL={RG}
+XCGAIN net2 boost1 stage03_cap CVAL={CI}
+XRGAIN net3 net2 0 stage03_res RVAL={RGAIN}
+XBOOST2 net3 det_in VDD 0 bp if_boost_s3d
+XRBOOST2 det_in net3 0 stage03_res RVAL={RGBACK}
+XRISIN det_in net4 0 stage03_res RVAL={RISO}
+XISOBUF net4 isolated VDD 0 bp if_isolate_s3d
+XRISFB isolated net4 0 stage03_res RVAL={RISO}
+XBIAS bp VDD 0 if_bias_s3d
+XAGC isolated net1 boost1 bp VDD 0 agc_s5e
+**** begin user architecture code
+
+.include stage05e_step_params.inc
+.include stage05e_step_models.inc
+.temp {TEMP_C}
+.include stage05e_step_control.inc
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  if_boost_s3d.sym # of pins=5
+** sym_path: if_boost_s3d.sym
+** sch_path: if_boost_s3d.sch
+.subckt if_boost_s3d IN OUT VDD VGND BP
+*.iopin VDD
+*.iopin VGND
+*.ipin BP
+*.ipin IN
+*.opin OUT
+XP OUT BP VDD VDD sky130_fd_pr__pfet_01v8 w=4 l=2 ad=1.16 as=1.16 pd=8.58 ps=8.58 nf=1 m=1
+XN OUT IN VGND VGND sky130_fd_pr__nfet_01v8 w=4 l=2 ad=1.16 as=1.16 pd=8.58 ps=8.58 nf=1 m=1
+.ends
+
+
+* expanding   symbol:  if_isolate_s3d.sym # of pins=5
+** sym_path: if_isolate_s3d.sym
+** sch_path: if_isolate_s3d.sch
+.subckt if_isolate_s3d IN OUT VDD VGND BP
+*.iopin VDD
+*.iopin VGND
+*.ipin BP
+*.ipin IN
+*.opin OUT
+XP OUT BP VDD VDD sky130_fd_pr__pfet_01v8 w=4 l=2 ad=1.16 as=1.16 pd=8.58 ps=8.58 nf=1 m=4
+XN OUT IN VGND VGND sky130_fd_pr__nfet_01v8 w=20 l=2 ad=5.8 as=5.8 pd=40.58 ps=40.58 nf=1 m=1
+.ends
+
+
+* expanding   symbol:  if_bias_s3d.sym # of pins=3
+** sym_path: if_bias_s3d.sym
+** sch_path: if_bias_s3d.sch
+.subckt if_bias_s3d BP VDD VGND
+*.iopin VDD
+*.iopin VGND
+*.opin BP
+XREF VDD net1 VGND stage03_res RVAL={RIFREF}
+XN net1 net1 VGND VGND sky130_fd_pr__nfet_01v8 w=4 l=2 ad=1.16 as=1.16 pd=8.58 ps=8.58 nf=1 m=1
+XP BP BP VDD VDD sky130_fd_pr__pfet_01v8 w=4 l=2 ad=1.16 as=1.16 pd=8.58 ps=8.58 nf=1 m=1
+XS BP net1 VGND VGND sky130_fd_pr__nfet_01v8 w=4 l=2 ad=1.16 as=1.16 pd=8.58 ps=8.58 nf=1 m=1
+.ends
+
+
+* expanding   symbol:  agc_s5e.sym # of pins=6
+** sym_path: agc_s5e.sym
+** sch_path: agc_s5e.sch
+.subckt agc_s5e SENSE IP OP BP VDD VGND
+*.iopin VDD
+*.iopin VGND
+*.ipin BP
+*.ipin SENSE
+*.iopin OP
+*.iopin IP
+XFEED nb BP VDD VDD sky130_fd_pr__pfet_01v8 w=0.7 l=18 ad=0.203 as=0.203 pd=1.98 ps=1.98 nf=1 m=1
+XPR pb pb VDD VDD sky130_fd_pr__pfet_01v8 w=2 l=1.5 ad=0.58 as=0.58 pd=4.58 ps=4.58 nf=1 m=1
+XPS ctrl tap VDD VDD sky130_fd_pr__pfet_01v8 w=2 l=1.5 ad=0.58 as=0.58 pd=4.58 ps=4.58 nf=1 m=1
+XMIRROR nb nb VGND VGND sky130_fd_pr__nfet_01v8 w=20 l=0.5 ad=5.8 as=5.8 pd=40.58 ps=40.58 nf=1 m=8
+XREF pb nb VGND VGND sky130_fd_pr__nfet_01v8 w=0.5 l=5 ad=0.145 as=0.145 pd=1.58 ps=1.58 nf=1 m=5
+XSINK ctrl nb VGND VGND sky130_fd_pr__nfet_01v8 w=0.5 l=5 ad=0.145 as=0.145 pd=1.58 ps=1.58 nf=1 m=6
+XR tap pb VGND stage03_res RVAL=1e7
+XC tap SENSE stage03_cap CVAL=1e-12
+XFLOOR VDD floor_bias ctrl VGND sky130_fd_pr__nfet_01v8 w=0.5 l=10 ad=0.145 as=0.145 pd=1.58 ps=1.58
++ nf=1 m=1
+XTOP floor_bias VGND VDD VDD sky130_fd_pr__pfet_01v8 w=1 l=4 ad=0.29 as=0.29 pd=2.58 ps=2.58 nf=1
++ m=1
+XBOT VGND VGND floor_bias VDD sky130_fd_pr__pfet_01v8 w=0.5 l=6 ad=0.145 as=0.145 pd=1.58 ps=1.58
++ nf=1 m=1
+XH ctrl VGND stage03_cap CVAL=12e-12
+XFB OP ctrl IP VGND sky130_fd_pr__nfet_01v8 w=0.5 l=3 ad=0.145 as=0.145 pd=1.58 ps=1.58 nf=1 m=1
+.ends
+
+.end

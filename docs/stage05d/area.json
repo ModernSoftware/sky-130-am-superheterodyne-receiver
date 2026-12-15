@@ -1,0 +1,122 @@
+{
+  "capacitance_pf": 70.5,
+  "device_body_areas_um2": {
+    "MIM_m3": 35022.728864951685,
+    "xhigh_poly": 4173.175531069999,
+    "MOS_gate": 1269.06
+  },
+  "planning_assumptions": {
+    "poly_pitch_um": 1.2,
+    "poly_end_allowance_um": 4.16,
+    "MOS_gate_area_multiplier": 3,
+    "MIM_enclosure_multiplier": 1.1,
+    "routing_multiplier": 1.25
+  },
+  "planning_area_um2": 70993.70517960857,
+  "two_tiles_um2": 36000,
+  "four_tiles_um2": 75150,
+  "remaining_four_tile_planning_area_um2": 4156.2948203914275,
+  "warning": "Includes the oscillator and AGC. Estimated geometry and routing allowances only. Layout, matching, wrapper and signoff remain open.",
+  "agc_devices": [
+    {
+      "instance": "CORE/XIF/XAGC/XFEED",
+      "type": "MOS_gate",
+      "nominal": 0,
+      "width_um": 0.42,
+      "length_um": 18.0,
+      "count": 1.0,
+      "body_area_um2": 7.56
+    },
+    {
+      "instance": "CORE/XIF/XAGC/XPR",
+      "type": "MOS_gate",
+      "nominal": 0,
+      "width_um": 2.0,
+      "length_um": 1.5,
+      "count": 1.0,
+      "body_area_um2": 3.0
+    },
+    {
+      "instance": "CORE/XIF/XAGC/XPS",
+      "type": "MOS_gate",
+      "nominal": 0,
+      "width_um": 2.0,
+      "length_um": 1.5,
+      "count": 1.0,
+      "body_area_um2": 3.0
+    },
+    {
+      "instance": "CORE/XIF/XAGC/XMIRROR",
+      "type": "MOS_gate",
+      "nominal": 0,
+      "width_um": 20.0,
+      "length_um": 0.5,
+      "count": 8.0,
+      "body_area_um2": 80.0
+    },
+    {
+      "instance": "CORE/XIF/XAGC/XREF",
+      "type": "MOS_gate",
+      "nominal": 0,
+      "width_um": 0.5,
+      "length_um": 5.0,
+      "count": 5.0,
+      "body_area_um2": 12.5
+    },
+    {
+      "instance": "CORE/XIF/XAGC/XSINK",
+      "type": "MOS_gate",
+      "nominal": 0,
+      "width_um": 0.5,
+      "length_um": 5.0,
+      "count": 6.0,
+      "body_area_um2": 15.0
+    },
+    {
+      "instance": "CORE/XIF/XAGC/XR",
+      "type": "xhigh_poly",
+      "nominal": 10000000.0,
+      "width_um": 0.35,
+      "length_um": 1749.8971341999998,
+      "count": 1,
+      "body_area_um2": 612.4639969699999
+    },
+    {
+      "instance": "CORE/XIF/XAGC/XC",
+      "type": "MIM_m3",
+      "nominal": 1e-12,
+      "width_um": 22.196486980967965,
+      "length_um": 22.196486980967965,
+      "count": 1,
+      "body_area_um2": 492.68403429628034
+    },
+    {
+      "instance": "CORE/XIF/XAGC/XFLOOR",
+      "type": "MOS_gate",
+      "nominal": 0,
+      "width_um": 0.5,
+      "length_um": 10.0,
+      "count": 1.0,
+      "body_area_um2": 5.0
+    },
+    {
+      "instance": "CORE/XIF/XAGC/XH",
+      "type": "MIM_m3",
+      "nominal": 1.2e-11,
+      "width_um": 77.29489994829584,
+      "length_um": 77.29489994829584,
+      "count": 1,
+      "body_area_um2": 5974.501558017064
+    },
+    {
+      "instance": "CORE/XIF/XAGC/XFB",
+      "type": "MOS_gate",
+      "nominal": 0,
+      "width_um": 1.0,
+      "length_um": 3.0,
+      "count": 1.0,
+      "body_area_um2": 3.0
+    }
+  ],
+  "agc_area_um2": 12007.44089073085
+}

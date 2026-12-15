@@ -38,6 +38,17 @@ def check_agreement(dest, generated):
     expected = logical_netlist(dest.read_text())
     actual = logical_netlist(generated.read_text())
     if expected != actual:
+        # Xschem can reuse the -N filename when netlisting a child sheet.
+        def top(text):
+            match = re.search(r"(?m)^\*\*\.subckt\s+(\S+)", text)
+            return match[1] if match else None
+
+        want, got = top(expected), top(actual)
+        if want and got and want != got:
+            raise AssertionError(
+                f"Wrong top sheet in {generated.name}. Found {got}.sch, expected {want}.sch. "
+                f"Return to {want}.sch in Xschem, then netlist and simulate from there. "
+                "A new netlist alone cannot validate an older waveform.")
         diff = difflib.unified_diff(expected.splitlines(), actual.splitlines(),
                                     fromfile=str(dest), tofile=str(generated), n=2, lineterm="")
         raise AssertionError(f"Schematic/SPICE drift in {dest.name}\n" + "\n".join(diff))
