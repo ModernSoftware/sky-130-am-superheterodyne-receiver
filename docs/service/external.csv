@@ -1,0 +1,43 @@
+ref,sheet,instance,type,nominal_at_1_MHz,role,terminals_in_netlist_order
+Rcoil,1,XANT/RCOIL,R,25.13 Ω,loss model,XANT:net1 src
+Lant,1,XANT/L1,L,240 µH,part,ant XANT:net1
+Cant,1,XANT/CT,C,92.27 pF,variable,ant 0
+Cs,1,XANT/CS,C,8 pF,stray model,ant 0
+Ratt,1,XANT/RATT,R,100 MΩ,DX switch model,ant 0
+CRF,1,CRFEXT,C,10 nF,part,rf_in ant
+Ctune,1,XTANK/CT,C,114 pF,variable,pad 0
+Cboard,1,XTANK/CS,C,3 pF,stray model,pad 0
+Ltank,1,XTANK/L1,L,100 µH,part,pad XTANK:net1
+Rloss,1,XTANK/RLOSS,R,18.28 Ω,loss model,XTANK:net1 XTANK:net2
+Rtop,1,XTANK/RTOP,R,4.7 kΩ,part,vdd XTANK:net2
+Rbot,1,XTANK/RBOT,R,4.7 kΩ,part,XTANK:net2 0
+Cby,1,XTANK/CBY,C,4.7 nF,part,XTANK:net2 0
+T1,2,XT1,can_42if104,42IF104,part,tank_a net2 0 net6 0
+T2,2,XT2,can_42if106,42IF106,part,tank_b net7 0 net4 0
+T3,2,XT3,can_42if104,42IF104,part,tank_load net8 0 net9 0
+CC1,2,CC1,C,1.8 pF,part,tank_b tank_a
+CTA,2,CTA,C,176 pF,tuning model,tank_a 0
+CSA,2,CSA,C,3 pF,stray model,tank_a 0
+RDA,2,RDA,R,10 MΩ,damping,tank_a 0
+CTB,2,CTB,C,172.8 pF,tuning model,tank_b 0
+CSB,2,CSB,C,3 pF,stray model,tank_b 0
+RDB,2,RDB,R,10 MΩ,damping,tank_b 0
+CTL,2,CTL,C,172.5 pF,tuning model,tank_load 0
+CSL,2,CSL,C,3 pF,stray model,tank_load 0
+RDL,2,RDL,R,1 MΩ,damping,tank_load 0
+CB1,2,CB1,C,100 nF,part,net1 net2
+CLINK,2,CLINK,C,100 pF,part,net3 net4
+CB3,2,CB3,C,100 nF,part,net5 tank_load
+Rterm,4,RTERM,R,100 kΩ,termination,audio 0
+RA1,4,XLP/RA1,R,33.2 kΩ,filter,XLP:net1 audio
+RA2,4,XLP/RA2,R,33.2 kΩ,filter,XLP:net2 XLP:net1
+CGA,4,XLP/CGA,C,1.6 nF,filter,XLP:net2 0
+CFA,4,XLP/CFA,C,3 nF,filter,XLP:mid XLP:net1
+XFA,4,XLP/XFA,follower_s5b,unity,follower model,XLP:net2 XLP:mid 0
+RB1,4,XLP/RB1,R,33.2 kΩ,filter,XLP:net3 XLP:mid
+RB2,4,XLP/RB2,R,33.2 kΩ,filter,XLP:net4 XLP:net3
+CGB,4,XLP/CGB,C,130 pF,filter,XLP:net4 0
+CFB,4,XLP/CFB,C,11 nF,filter,filtered XLP:net3
+XFB,4,XLP/XFB,follower_s5b,unity,follower model,XLP:net4 filtered 0
+Rload,4,RLOAD,R,100 kΩ,test load,filtered 0
+Cline,4,CLINE,C,100 pF,test load,filtered 0

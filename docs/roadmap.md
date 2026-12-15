@@ -1,6 +1,6 @@
 # Receiver stages and retained history
 
-Keep each stage branch after merging. Stage 01 and Stage 02 were merged through PR #1 and PR #2. PR #3 merged Stage 03d. Its controlled-LO bench remains on `stage/03-gain-bias`. PR #4 merged the physical oscillator experiment on `stage/04-local-oscillator`. PR #6 merged Stage 05B into Stage 05 on `stage/05-rf-integration`. PR #5 merged both into `main`. PR #7 merged Stage 05C from `stage/05c-if-selectivity`. Stage 05D uses `stage/05d-agc`. Stage 05E builds on it in `stage/05e-agc-margins`, followed by the full radio in `stage/05e-receiver`. PRs #10, #9 and #8 merged these in order. The schematic baseline is on `stage/05f-receiver-freeze`.
+Keep each stage branch after merging. Stage 01 and Stage 02 were merged through PR #1 and PR #2. PR #3 merged Stage 03d. Its controlled-LO bench remains on `stage/03-gain-bias`. PR #4 merged the physical oscillator experiment on `stage/04-local-oscillator`. PR #6 merged Stage 05B into Stage 05 on `stage/05-rf-integration`. PR #5 merged both into `main`. PR #7 merged Stage 05C from `stage/05c-if-selectivity`. Stage 05D uses `stage/05d-agc`. Stage 05E builds on it in `stage/05e-agc-margins`, followed by the full radio in `stage/05e-receiver`. PRs #10, #9 and #8 merged these in order. PR #11 merged the [frozen 05F schematic](stage05f/README.md) from `stage/05f-receiver-freeze`. See the [service drawings and parts lists](service/README.md).
 
 | Stage | Goal and evidence required before moving on |
 |---|---|
@@ -18,10 +18,12 @@ Keep each stage branch after merging. Stage 01 and Stage 02 were merged through 
 | Next decision | Choose a separate discrete bench experiment or a Magic floorplan study. Use 05F as the reference for either. Before committing to silicon, check the large passives, alignment, startup, noise, leakage, mismatch and device stress. |
 | 06 — layout and tapeout | Shuttle-specific wrapper, Magic placement/routing, DRC, Netgen LVS, extraction, post-layout simulations, terminal stress and final pin/area/power checks; then real GDS/LEF and submission metadata. |
 
-The minimum practical area is the goal, with four tiles as the user's ceiling. Stage 03d's planning estimate is about 54,800 µm², leaving about 20,400 µm² against the existing four-tile planning rectangle. This is not a demonstrated layout fit; the current estimate does not support one or two tiles. The [Stage 04 estimate](stage04/README.md) including the oscillator is 58,986 µm². The Stage 05 antenna and shunt are external. The Stage 05E estimate is about 71,033 µm² including the AGC, leaving about 4,117 µm² of planning headroom.
+Four tiles are the first layout target. Consider six only if a physical trial shows why the smaller layout cannot meet the design constraints. Stage 03d's planning estimate is about 54,800 µm², leaving about 20,400 µm² against the existing four-tile planning rectangle. This is not a demonstrated layout fit; the current estimate does not support one or two tiles. The [Stage 04 estimate](stage04/README.md) including the oscillator is 58,986 µm². The Stage 05 antenna and shunt are external. The Stage 05E estimate is about 71,033 µm² including the AGC, leaving about 4,117 µm² of planning headroom.
 
 No negative supply or separate virtual-ground pin is needed. The six analog connections remain RF, the LO/tank interface, audio and three IF nodes. Supplies are separate. The new external RF coupling capacitor uses the existing RF pin; moving other internal capacitors outside generally requires access to their internal nodes.
 
 “Receiver pipeline” describes the signal flow, but bias, loading and feedback couple the blocks. Therefore each circuit change must be checked in the accumulated receiver as well as in its focused bench. No empty or fictitious layout/GDS files are supplied at this stage.
 
-The AM receiver remains the current priority. Separate SKY130 preparation experiments are deferred until later.
+## Pending physical study
+
+Start with the [05F four-tile allocation](service/four-tiles.svg) and compare it with the [earlier Stage 04 reservations](stage04/area.svg). The latter predate the AGC. Follow the [placement and verification sequence](../README.md#pending-stages) before deciding on a shuttle. The schematic phase ends at 05F. Keep subsequent hardware experiments separate so the original cases stay reproducible.

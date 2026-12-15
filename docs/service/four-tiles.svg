@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1580" height="975" viewBox="0 0 1580 975">
+<title>05F four-tile planning study</title>
+<rect x="0" y="0" width="1580" height="975" rx="0" fill="#fffefa" stroke="none"/>
+<text x="54" y="64" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="40" font-weight="700" fill="#142f40">Four-tile floorplan study</text>
+<text x="54" y="109" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="400" fill="#476071">05F     /     2 × 2 planning envelope     /     area allocation before placement</text>
+<path d="M54 138L1520 138" fill="none" stroke="#c3d1d6" stroke-width="2.2"/>
+<text x="565" y="192" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" fill="#142f40">334 µm</text>
+<rect x="64" y="216" width="1002" height="675" rx="0" fill="#e5ebed" stroke="#142f40"/>
+<g transform="translate(33 553) rotate(-90)"><text x="0" y="0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" fill="#142f40">225 µm</text></g>
+<rect x="73" y="225" width="223.9972999296569" height="168.30459260736197" rx="0" fill="#fae3c7" stroke="#fffefa"/>
+<text x="184.99864996482845" y="301.152296303681" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" fill="#142f40">Oscillator</text>
+<text x="184.99864996482845" y="336.152296303681" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" fill="#476071">4,189 µm²</text>
+<rect x="73" y="393.304592607362" width="223.9972999296569" height="168.80883186860342" rx="0" fill="#fae3c7" stroke="#fffefa"/>
+<text x="184.99864996482845" y="469.7090085416637" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" fill="#142f40">RF mixer</text>
+<text x="184.99864996482845" y="504.7090085416637" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" fill="#476071">4,201 µm²</text>
+<rect x="296.9972999296569" y="225" width="321.62081111162536" height="337.11342447596536" rx="0" fill="#e4d9ef" stroke="#fffefa"/>
+<text x="457.80770548546957" y="385.55671223798265" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" fill="#142f40">AGC</text>
+<text x="457.80770548546957" y="420.55671223798265" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" fill="#476071">12,047 µm²</text>
+<rect x="618.6181110412822" y="225" width="143.92165643862043" height="337.11342447596536" rx="0" fill="#f2d0af" stroke="#fffefa"/>
+<text x="690.5789392605924" y="385.55671223798265" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" fill="#142f40">Limiter</text>
+<text x="690.5789392605924" y="420.55671223798265" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" fill="#476071">5,391 µm²</text>
+<rect x="73" y="572.5391152374955" width="689.5397674799026" height="309.46088476250446" rx="0" fill="#cae7e5" stroke="#fffefa"/>
+<text x="417.7698837399513" y="719.2695576187477" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" fill="#142f40">IF gain and bias</text>
+<text x="417.7698837399513" y="754.2695576187477" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" fill="#476071">23,710 µm²</text>
+<rect x="762.5397674799026" y="225" width="294.46023252009735" height="484.1337334403129" rx="0" fill="#d1e4f5" stroke="#fffefa"/>
+<text x="909.7698837399513" y="459.06686672015644" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" fill="#142f40">Product detector</text>
+<text x="909.7698837399513" y="494.06686672015644" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" fill="#476071">15,840 µm²</text>
+<rect x="762.5397674799026" y="709.1337334403129" width="294.46023252009735" height="172.86626655968703" rx="0" fill="#d1e4f5" stroke="#fffefa"/>
+<text x="909.7698837399513" y="787.5668667201564" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" fill="#142f40">Audio</text>
+<text x="909.7698837399513" y="822.5668667201564" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" fill="#476071">5,656 µm²</text>
+<text x="1112" y="241" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#476071">Planning rectangle</text>
+<text x="1112" y="284" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" font-weight="700" fill="#006a68">75,150 µm²</text>
+<text x="1112" y="349" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#476071">Core with allowances</text>
+<text x="1112" y="392" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" font-weight="700" fill="#006a68">71,033 µm²</text>
+<text x="1112" y="457" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#476071">Unallocated estimate</text>
+<text x="1112" y="500" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" font-weight="700" fill="#006a68">4,117 µm²   /   5.5%</text>
+<path d="M1112 534L1520 534" fill="none" stroke="#c3d1d6" stroke-width="2.2"/>
+<text x="1112" y="585" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="700" fill="#142f40">Place first in Magic</text>
+<text x="1112" y="628" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="400" fill="#476071">C15  •  12 pF AGC hold</text>
+<text x="1112" y="660" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="400" fill="#476071">About 77.3 µm square</text>
+<text x="1112" y="692" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="400" fill="#476071"></text>
+<text x="1112" y="724" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="400" fill="#476071">R10, R12, R13, R18, R31</text>
+<text x="1112" y="756" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="400" fill="#476071">10 MΩ each, about 1.75 mm</text>
+<text x="1112" y="788" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="400" fill="#476071">of poly to fold per resistor.</text>
+<text x="1112" y="820" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="400" fill="#476071"></text>
+<text x="1112" y="852" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="400" fill="#476071">Check contacts, guards, routing</text>
+<text x="1112" y="884" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="400" fill="#476071">and shuttle keepouts.</text>
+<text x="65" y="942" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#476071">Block areas are proportional. Grey shows the residual budget. Positions, gaps and pad locations are unverified.</text>
+</svg>
