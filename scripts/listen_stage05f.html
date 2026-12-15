@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AM listening bench · Modern Software</title>
+<style>
+:root{color-scheme:light;--paper:#f5f3eb;--ink:#102f35;--muted:#4d6669;--teal:#006860;--line:#c7d1c9;--orange:#ffb760;--mono:ui-monospace,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+button,a,input{accent-color:var(--teal);font:inherit}
+button,a{cursor:pointer;color:inherit}
+button{border:0;background:none;padding:0}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #d67922;outline-offset:3px}
+main{max-width:1120px;margin:auto;padding:0 30px 32px}
+header,.flex,.tools,.row,.deck,.transport,.legend,.toggle{display:flex;align-items:center}
+header,.row,.deck,.legend{justify-content:space-between;gap:16px}
+header{padding:21px 0;border-bottom:1px solid var(--line)}
+.cap{font:700 12px/1.4 var(--mono);letter-spacing:1.35px;text-transform:uppercase}
+.flex,.tools,.toggle{gap:12px}
+.tools{flex-wrap:wrap}
+h1,h2,p{margin:0}
+h1{font:normal clamp(36px,5vw,52px)/1.12 Georgia,serif;letter-spacing:-1.6px}
+.deck{margin:26px 0}
+.deck p{margin-top:6px;color:var(--muted);font-size:15px}
+#tour,#play,#download{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:6px;padding:12px 16px;font-weight:650;font-size:14px;white-space:nowrap;text-decoration:none}
+#tour{background:var(--teal);color:white}
+#tour:hover{background:#00514d}
+#download{border:1px solid #97aaa6}
+#download:hover,.scene:hover{background:#e6ede6}
+.grid{display:grid;grid-template-columns:260px minmax(0,1fr);gap:26px}
+aside{padding-top:4px}
+aside>.cap{margin:0 0 14px 6px;color:var(--muted)}
+.scene{display:grid;grid-template-columns:30px 1fr;width:100%;gap:7px;text-align:left;padding:15px 12px;border-top:1px solid var(--line);font-weight:650}
+.scene small{display:block;font-size:13px;font-weight:400;color:var(--muted);margin-top:4px}
+.scene .cap{padding-top:4px;color:var(--teal)}
+.scene[aria-pressed=true]{background:#d7e8de;border-color:transparent;border-radius:6px;box-shadow:inset 4px 0 var(--teal)}
+.scene[aria-pressed=true]+.scene{border-color:transparent}
+#box{background:var(--ink);color:#fffefa;padding:24px 27px 23px;border-radius:12px}
+#tag{color:#92d8c4}
+#lamp{color:var(--orange);text-align:right}
+h2{font-size:26px;line-height:1.2;letter-spacing:-.6px;font-weight:600;margin-top:7px}
+#screen{position:relative;height:205px;margin-top:10px}
+canvas{width:100%;height:100%;display:block}
+.legend{color:#a6ceca;font:12px var(--mono);flex-wrap:wrap}
+#readout{color:#ffcf91}
+.transport{gap:14px;margin-top:21px;border-top:1px solid #38575a;padding-top:17px}
+#play{background:var(--orange);min-width:112px;color:#102f35}
+#play:hover{background:#ffd094}
+#progress{min-width:40px;flex:1;accent-color:#ffd59d;cursor:pointer;margin:0}
+#clock{font:13px var(--mono);color:#e5f3f0}
+#loop{color:#b4d7d3;border:1px solid #628386;border-radius:5px;font-size:13px;padding:7px 10px}
+#loop[aria-pressed=true]{background:#badfce;color:var(--ink)}
+#loop:disabled{opacity:.5;cursor:default}
+#clips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.clip{flex:1;white-space:nowrap;border:1px solid #9eb4ae;font-size:14px;font-weight:600;padding:11px;border-radius:6px}
+.clip:hover,.clip[aria-pressed=true]{background:#d7e8de;color:#00534d;border-color:#006860}
+#caption{min-height:54px;margin-top:13px;font-size:15px;color:#375658}
+#caption b{color:var(--ink)}
+details{padding:14px 0;border-top:1px solid var(--line);margin-top:16px;font-size:14px;color:#375658}
+summary{cursor:pointer;font-weight:650;color:var(--ink)}
+details p{margin-top:9px;max-width:92ch}
+#transcript li{margin-bottom:10px}
+#transcript button{color:var(--teal);text-decoration:underline;margin-right:9px;font:14px var(--mono)}
+footer{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:13px}
+#alert{color:#a4370c}
+@media(max-width:850px){
+  .deck{align-items:flex-start;flex-direction:column}
+  .grid{grid-template-columns:1fr;gap:14px}
+  aside{display:flex;flex-wrap:wrap;gap:6px}
+  .scene{display:block;flex:1;text-align:center;padding:9px;font-size:14px;white-space:nowrap;border:1px solid var(--line);border-radius:6px}
+  .scene .cap,.scene small,aside>.cap{display:none}
+  #box{padding:18px}
+}
+@media(max-width:540px){
+  main{padding:0 13px 24px}
+  header{padding:14px 0}
+  .deck{margin:16px 0;gap:12px}
+  .cap{font-size:10px}
+  h2{font-size:21px}
+  #screen{height:168px}
+  #box{padding:14px}
+  .tools{gap:6px}
+  #tour,#download{padding:10px;font-size:13px}
+  #play{min-width:0;padding:9px;font-size:13px}
+  #clock{font-size:11px}
+  .transport{gap:8px;margin-top:13px;padding-top:13px}
+  .legend{gap:7px;font-size:11px}
+  .clip{padding:9px;font-size:13px}
+  footer{flex-direction:column}
+}
+</style>
+<main>
+<header>
+  <div class="cap flex"><svg aria-hidden="true" width="38" height="25" viewBox="0 0 38 25"><path d="M0 13H6L10 5L15 21L21 2L27 19L31 13H38" fill="none" stroke="#006860" stroke-width="3" stroke-linejoin="round"/></svg>Modern Software</div>
+  <div class="cap">SKY130 &nbsp; / &nbsp; 05F</div>
+</header>
+<div class="deck">
+  <div><h1>AM listening bench</h1><p>Start at low volume. Hear what changes between the chip and the board.</p></div>
+  <div class="tools"><button id="tour">▶ Narrated tour · 1:19</button><a id="download" download="05f-tour.mp3">↓ Save MP3</a></div>
+</div>
+<div class="grid">
+  <aside aria-label="Experiments"><div class="cap">Choose an experiment</div><div id="scenes" style="display:contents"></div></aside>
+  <section aria-label="Audio player">
+    <div id="box">
+      <div class="row cap"><span id="tag"></span><span id="lamp">Ready</span></div>
+      <h2 id="title"></h2>
+      <div id="screen"><canvas id="spectrum" role="img" aria-label="Spectrum of the chosen sample. Horizontal scale in kilohertz, vertical scale in decibels relative to the peak."></canvas></div>
+      <div class="legend"><span>Sample spectrum · dB re peak</span><span id="readout"></span></div>
+      <div class="transport">
+        <button id="play">▶ Play</button>
+        <input id="progress" aria-label="Seek" type="range" min="0" step="0.001" value="0">
+        <span id="clock"></span>
+        <button id="loop" aria-pressed="false">Loop</button>
+      </div>
+    </div>
+    <div id="clips" aria-label="Play a sample"></div>
+    <p id="caption" aria-live="polite"></p>
+    <p role="alert" id="alert"></p>
+    <noscript>Open the companion 05f-tour.mp3 file to hear the narrated tour.</noscript>
+  </section>
+</div>
+<details>
+  <summary>Signal path and measurement notes</summary>
+  <p>The reference is a generated 1 kHz sine. The receiver tone clips repeat 2 ms from 05F transistor simulations at a common playback gain. Each uses all 40 saved amplitude and phase pairs through 20 kHz. A2 is the demodulated audio before the two external filters. A 10 kHz carrier separation makes a beat at 10 kHz. The neighbor itself carries a 3.5 kHz tone.</p>
+  <p>The speech example uses a separate, faster model. The voice and its neighbor pass through frequency responses from ngspice with ideal frequency translation, ideal envelope detection and fixed bias. The board then processes that waveform in a new ngspice transient. The four voice clips share their own gain. This example does not measure nonlinear gain control or receiver sensitivity.</p>
+  <p>The graph shows each sample’s spectrum before MP3 encoding, normalized to its own peak. It stays on the associated sample during narration. The numbers below it use the simulation data. Select a sample for direct playback. Loop repeats one sample. Use the tour button or transcript to hear the spoken explanations.</p>
+</details>
+<details><summary>Transcript and chapter links</summary><ol id="transcript"></ol></details>
+<footer><span>1,000 kHz dial &nbsp; · &nbsp; 455 kHz IF &nbsp; · &nbsp; DX</span><span>11 clips &nbsp; / &nbsp; Offline player</span></footer>
+</main>
+<script>
+'use strict';
+const cues = __CUES__;
+const mp3 = 'data:audio/mpeg;base64,__AUDIO__';
+const scenes = [
+  ['One station','Source and receiver',[0,1],'1 MHz · one station'],
+  ['+10 kHz','Equal strength',[2,3],'1,010 kHz neighbor'],
+  ['+9 kHz','Equal strength',[4,5],'1,009 kHz neighbor'],
+  ['Strong neighbor','+9 kHz, 20 dB stronger',[6],'1,009 kHz · +20 dB'],
+  ['Speech','Four listening points',[7,8,9,10],'Voice model · +10 kHz']
+];
+const notes = [
+  'The 1 kHz tone used to modulate the wanted station. Its playback level matches the nominal receiver output.',
+  'The receiver recovers a 1 kHz tone from a single 1 MHz station. Try the original tone for comparison.',
+  'Listen for a high whistle above the 1 kHz note. The two stations beat at 10 kHz. If that is hard to hear, try +9 kHz.',
+  'The board reduces the 10 kHz beat from 416.3 to 4.21 µV peak. The strongest remaining unwanted line is now at 3.5 kHz.',
+  'The neighbor’s 3.5 kHz modulation mixes with the 9 kHz spacing. Listen for the difference at 5.5 kHz.',
+  'The 5.5 kHz component falls. The wanted tone now leads the strongest other line by 32.48 dB.',
+  'The 3.5 kHz neighbor wins by 7.09 dB. It lies inside the audio passband, so the board cannot remove it.',
+  'The source voice, band-limited for AM. Choose Audio pad to hear the simulated interference.',
+  'A second station at 1,010 kHz adds a whistle. The speech path uses a linearized radio and ideal detector.',
+  'The first Sallen-Key section reduces the whistle. The voice also sounds softer at high frequencies.',
+  'The second section restores upper speech frequencies and further reduces the whistle.'
+];
+const $ = id => document.getElementById(id);
+const player = new Audio();
+player.preload = 'auto';
+player.src = mp3;
+player.volume = .64;
+$('download').href = mp3;
+const total = cues.at(-1).end + .38;
+const fmt = t => Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+let index = 2, tour = false, loop = false, ended = false;
+const group = () => scenes.findIndex(s => s[2].includes(index));
+const start = () => tour ? 0 : cues[index].clip;
+const stop = () => tour ? total : cues[index].end;
+function graph() {
+  const canvas = $('spectrum'), c = canvas.getContext('2d');
+  const w = canvas.clientWidth,h = canvas.clientHeight,d = window.devicePixelRatio || 1;
+  canvas.width = Math.round(w*d); canvas.height = Math.round(h*d); c.scale(d,d);
+  const left = 31, width = w-left-17, y = db => 12 - db*(h-41)/70, x = f => left + width*f/12;
+  c.font = '11px monospace'; c.lineWidth=1;
+  function line(a,b,u,v){c.beginPath();c.moveTo(a,b);c.lineTo(u,v);c.stroke();}
+  c.strokeStyle='#315259';c.fillStyle='#add0ca';
+  c.textAlign='right';
+  for(let db=0;db>=-60;db-=20){line(left,y(db),w-16,y(db));c.fillText(db,left-8,y(db)+4);}
+  c.textAlign='center';
+  for(let f=0;f<=12;f+=2){line(x(f),12,x(f),h-29);c.fillText(f===12?'12k':f+'k',x(f),h-9);}
+  const levels=cues[index].db;
+  const gradient=c.createLinearGradient(0,0,0,h);
+  gradient.addColorStop(0,'#75ebcd80');gradient.addColorStop(1,'#75ebcd03');
+  c.beginPath(); c.moveTo(x(0),y(-70));
+  levels.forEach((db,i)=>c.lineTo(x(i/40),y(db)));
+  c.lineTo(x(12),y(-70)); c.fillStyle=gradient; c.fill();
+  c.strokeStyle='#83eed2'; c.lineWidth=1.7;c.stroke();
+  const marker = [2,3,8,9,10].includes(index) ? 10 : [4,5].includes(index) ? 5.5 : index===6 ? 3.5 : null;
+  if(marker){
+    const xx=x(marker), yy=y(levels[40*marker]);
+    c.strokeStyle=c.fillStyle='#ffbb65'; c.lineWidth=1;c.setLineDash([3,4]);
+    line(xx,12,xx,h-29); c.setLineDash([]); c.beginPath();c.arc(xx,yy,3.7,0,Math.PI*2);c.fill();
+    c.textAlign=marker>7?'right':'left';c.fillText(marker+' kHz',xx+(marker>7?-7:7),22);
+  }
+}
+function button(parent,cls,content,action){
+  const b=document.createElement('button'); b.className=cls;b.innerHTML=content;b.onclick=action;parent.append(b);return b;
+}
+function render(){
+  const g=group(),sample=cues[index];
+  $('tag').textContent=scenes[g][3];
+  $('title').textContent=sample.title;
+  $('loop').disabled=tour;
+  $('loop').setAttribute('aria-pressed',!tour && loop);
+  $('readout').textContent=sample.margin!=null ?
+    (g===1 ? sample.beat+' µV at 10 kHz' : sample.mv+' mV peak')+'  ·  '+sample.margin.toFixed(2)+' dB margin' :
+    sample.reduction!=null ? '10 kHz down '+sample.reduction+' dB from pad' :
+    index===0 ? '1 kHz sine' : 'Speech experiment';
+  Array.from($('scenes').children).forEach((b,i)=>b.setAttribute('aria-pressed',g===i));
+  $('clips').replaceChildren();
+  for(const i of scenes[g][2]){
+    const b=button($('clips'),'clip','▶ &nbsp;'+cues[i].title,()=>jump(i,false));
+    b.setAttribute('aria-pressed',!tour && i===index);
+  }
+  $('caption').textContent=tour?sample.text:notes[index];
+  $('progress').max=stop()-start();
+  graph(); update();
+}
+function update(){
+  const running=!player.paused && !ended;
+  $('play').textContent=running?'Ⅱ Pause':ended?'↻ Replay':'▶ Play';
+  $('tour').textContent=tour?(ended?'↻ Replay tour':running?'Ⅱ Pause tour':'▶ Resume tour'):'▶ Narrated tour · '+fmt(total);
+  $('lamp').textContent=tour?'Tour  '+String(index+1).padStart(2,'0')+' / 11':running?'Playing':ended?'End':'Sample';
+  const length=Math.round((stop()-start())*1000)/1000;
+  const elapsed=ended?length:Math.max(0,Math.min(length,player.currentTime-start()));
+  $('clock').textContent=fmt(elapsed)+' / '+fmt(length);
+  $('progress').value=elapsed;
+}
+function play(){
+  ended=false;
+  $('alert').textContent='';
+  player.play().catch(e=>{if(e.name!=='AbortError')$('alert').textContent='Playback failed. Save the MP3 to play it in your audio app.'});
+}
+function jump(i,asTour){
+  index=i; tour=asTour;ended=false;
+  player.currentTime=tour?cues[i].start:start();
+  render();play();
+}
+function toggle(){
+  if(!player.paused){player.pause();return;}
+  if(ended||player.currentTime<start()||player.currentTime>=stop())player.currentTime=start();
+  play();
+}
+function check(){
+  if(tour){
+    const i=cues.findLastIndex(c=>player.currentTime>=c.start);
+    if(i>=0 && index!==i){index=i;render();}
+  }else if(!player.paused && player.currentTime>=stop()){
+    if(loop){player.currentTime=start();}
+    else{ended=true;player.pause();player.currentTime=stop();}
+  }
+  update();
+}
+scenes.forEach(([label,note,items],i)=>{
+  button($('scenes'),'scene','<span class="cap">0'+(i+1)+'</span><span>'+label+'<small>'+note+'</small></span>',()=>jump(items[0],false));
+});
+cues.forEach((cue,i)=>{
+  const li=document.createElement('li');
+  button(li,'',fmt(cue.start),()=>jump(i,true));
+  li.append(cue.text);$('transcript').append(li);
+});
+$('play').onclick=toggle;
+$('tour').onclick=()=>{if(tour&&!ended)toggle();else jump(0,true)};
+$('progress').oninput=()=>{ended=false;player.currentTime=start()+Number($('progress').value);check()};
+$('loop').onclick=()=>{loop=!loop;render()};
+player.onended=()=>{ended=true;update()};
+player.onplay=player.onpause=update;
+player.ontimeupdate=check;
+player.onloadedmetadata=()=>{if(player.paused && player.currentTime===0 && !tour)player.currentTime=start();};
+window.addEventListener('resize',graph);
+setInterval(()=>{if(!player.paused)check()},50);
+render();
+</script>
+</html>

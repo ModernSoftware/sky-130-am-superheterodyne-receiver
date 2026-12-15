@@ -4,11 +4,19 @@ An open-source medium-wave radio designed for six TinyTapeout analog connections
 
 **Stage 05F is the frozen schematic reference for physical experiments.** At a 1 MHz dial setting the simulated receiver recovers a 1 kHz tone at **3.918 mV peak** with **0.34% H2–H5**. It meets the project targets in **13 of 16** full-receiver cases. All three misses involve a stronger station just 9 kHz away. The design has yet to be laid out, fabricated or measured on a bench.
 
-[Full circuit](docs/service/receiver.svg) · [Printable schematic](docs/service/receiver.pdf) · [Parts lists](#parts-and-connections) · [Run the radio](#run-the-radio) · [Results](#receiver-results) · [Stage index](#stage-index) · [Four-tile plan](#pending-stages)
+[Listen](#listen-to-the-receiver) · [Full circuit](docs/service/receiver.svg) · [Printable schematic](docs/service/receiver.pdf) · [Parts lists](#parts-and-connections) · [Run the radio](#run-the-radio) · [Results](#receiver-results) · [Stage index](#stage-index) · [Four-tile plan](#pending-stages)
 
 [![The complete 05F radio with wired external networks, MOS circuits, AGC and audio filter. Read clockwise from the upper left.](docs/service/receiver.svg)](docs/service/receiver.svg)
 
 Open the **[vector drawing](docs/service/receiver.svg)** at full size to trace a wire, or print the **[four service sheets](docs/service/receiver.pdf)** in landscape. Read clockwise from the top left. Dots join wires. Crossings without dots stay separate. Blue components belong to the board. The [drawing guide](docs/service/README.md) maps each reference to its netlist instance.
+
+## Listen to the receiver
+
+**[Narrated MP3 · 1 min 19 s](docs/listen/05f-tour.mp3?raw=true)** · [Offline player](docs/listen/radio.html) · [Listening guide and custom audio](docs/listen/README.md)
+
+Start at low volume. Open `docs/listen/radio.html` from a checkout or use **Download raw file** on GitHub and open the saved HTML in a browser. The audio and spectra are built in. Choose **Narrated tour** or switch between **Audio pad** and **Filtered output** under **+10 kHz**. The whistle falls from 416.3 to 4.21 µV peak. Try **+9 kHz** for a lower whistle at 5.5 kHz.
+
+The tone comparisons replay the saved 05F transistor simulations. At **0:45**, a voice identifies *Modern Software Radio*. Hear it at the source, at the chip output and after each filter section. This speech experiment uses a simplified receiver model followed by an ngspice simulation of the board.
 
 ## How the radio works
 
