@@ -1,0 +1,23 @@
+{
+  "baseline": "05F",
+  "source_05e": "2064fbb7f76da9901ef8e5442ef6acbb85eaabf6",
+  "netlist_sha256": "54e461f568eb6b84f6fa2912a0531136f7bfb147f82d47e4a887ac8b9ed72a74",
+  "passive_wrappers_sha256": "8c22e4565c9104a361ab0f3b173035dfae192aea073326feffd932398f30acf1",
+  "upstream_model_commit": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+  "config_sha256": {
+    "stage03d": "3292e8f00416b3dd42059e0f97ca8a872e17a6b87760be69b954149c5b2c4f63",
+    "stage04": "8c35db8552e3fb48876f3e69faf80f06cbf18ee9df904ae707eefb3398d21244",
+    "rf_signals": "8bf70e7f776282c2cf68c0de0f93ff995b16fc5cc3ebfac981aee800c1a1edfb",
+    "stage05": "ede81387dafa5dfa5bd3d5b5e07c027a9da213ac6fa2ac70a44efa0d7e9922f0",
+    "stage05b": "a8f134b54ee887ef40cc80fbadf54c9c2dbf63fe22cb4ead9f89c8f10ae22e7f",
+    "stage05c": "0b153ea5ce262cab5335c523dd9a686c3ec33fca6aa8c1d29cb544a2165479ad"
+  },
+  "audio_changes_f": {
+    "CFA": 3e-09,
+    "CGA": 1.6e-09
+  },
+  "audio_rc_tolerance": {
+    "resistor": 0.001,
+    "capacitor": 0.01
+  }
+}

@@ -2,7 +2,11 @@
 
 An open-source TinyTapeout receiver project with a MOS receiver on chip and tuned passive components off chip. We are building and verifying it in stages.
 
-**The Stage 05E receiver now uses the revised AGC.** [Explore the six-pin radio](xschem/receiver_stage05e_tb.sch), [compare the full receiver measurements](docs/stage05e/receiver/README.md) or [listen to the saved runs](docs/stage05e/receiver/running.md). The review runs without a new simulation. In the strong, cold receiver test, [two external capacitor changes](docs/stage05e/receiver/README.md#a-two-capacitor-board-experiment) reduce settled audio H2–H5 from 5.28% to 4.65%. Strong neighbors at 9 kHz remain a limitation.
+**Stage 05F freezes the schematic for hardware planning.** The [six-pin receiver](docs/stage05f/README.md) retains the 05E chip and the original three Australian IF transformers. Two external audio capacitors bring the settled −20 °C result from 5.28% to 4.65% H2–H5. Strong neighbors 9 kHz away remain a limitation. Use `python scripts/review_stage05f.py` to inspect [the full results](docs/stage05f/results.csv) without a new simulation.
+
+![Final strong-station distortion and 9 kHz interference](docs/stage05f/comparison.svg)
+
+**Stage 05E integrated the revised AGC.** [Explore the six-pin radio](xschem/receiver_stage05e_tb.sch), [compare the full receiver measurements](docs/stage05e/receiver/README.md) or [listen to the saved runs](docs/stage05e/receiver/running.md). The review runs without a new simulation. In the strong, cold receiver test, [two external capacitor changes](docs/stage05e/receiver/README.md#a-two-capacitor-board-experiment) reduce settled audio H2–H5 from 5.28% to 4.65%. Strong neighbors at 9 kHz remain a limitation.
 
 ![Strong station from the loaded IF through to filtered audio](docs/stage05e/receiver/strong.svg)
 
@@ -59,4 +63,4 @@ This requires ngspice on PATH. Use `--pdk-library` for your installed SKY130A li
 
 The audio output carries a DC bias and is intended for a **high-impedance amplifier input**, not an 8 Ω speaker. Through Stage 05C the receiver has fixed IF gain. Stage 05D introduces experimental IF gain control. Stages 01/02 use ideal on-chip R/C. Stage 03 instantiates PDK devices; area, variation, segmented layout, extracted parasitics and shuttle compatibility still require signoff.
 
-Stage 05B merged into Stage 05 through PR #6. PR #5 brought both into `main`. PR #7 merged Stage 05C into `main`. Stage 05D starts from that merge on `stage/05d-agc`. Keep the stage branches after merging.
+Stage 05B merged into Stage 05 through PR #6. PR #5 brought both into `main`. PR #7 merged Stage 05C into `main`. PR #10 merged the 05E receiver into the AGC branch, #9 merged it into 05D and #8 brought the stack into `main`. Keep the stage branches after merging.
